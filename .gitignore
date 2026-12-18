@@ -5,3 +5,5 @@ Thumbs.db
 .impeccable/review/
 .impeccable/reference/
 .impeccable/hook.cache.json
+data/vivo.json
+__pycache__/

@@ -1,5 +1,5 @@
 /* Trasfondo: al cambiar archivos de la app, sube este número. */
-const CACHE = "trasfondo-v2";
+const CACHE = "trasfondo-v3";
 const BASE = [
   "./",
   "index.html",
@@ -29,8 +29,8 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
 
-  // La edición: primero la red (para tener lo más nuevo), y si no hay señal, la guardada.
-  if (url.pathname.endsWith("/data/edicion.json")) {
+  // La edición y lo de "Al minuto": primero la red (lo más nuevo); sin señal, lo guardado.
+  if (url.pathname.endsWith("/data/edicion.json") || url.pathname.endsWith("/data/vivo.json")) {
     e.respondWith(
       fetch(e.request).then((r) => {
         const copia = r.clone();

@@ -26,6 +26,7 @@
   <symbol id="i-mapa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></symbol>
   <symbol id="i-ojo" viewBox="0 0 24 24"><path d="M12 4 21.5 20h-19z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
   <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-minuto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
   <symbol id="i-enlace" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5 11 13M17 13.5v5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5"/></symbol>
 </svg>
 
@@ -39,6 +40,15 @@
 
 <main id="vista-hoy" class="feed" tabindex="-1" aria-label="Noticias de hoy"></main>
 
+<section id="vista-minuto" class="panel" hidden aria-label="Al minuto">
+  <div class="panel-cuerpo">
+    <h1 class="panel-titulo">Al minuto</h1>
+    <p class="minuto-estado" id="minuto-estado"></p>
+    <nav class="filtros minuto-filtros" id="minuto-filtros" aria-label="Secciones de Al minuto"></nav>
+    <div id="lista-minuto"></div>
+  </div>
+</section>
+
 <section id="vista-mapa" class="panel" hidden aria-label="Mapa del mundo">
   <div class="panel-cuerpo">
     <h1 class="panel-titulo">Dónde está pasando</h1>
@@ -51,6 +61,7 @@
     </div>
     <p class="mapa-nota">Desliza el mapa a los lados. Toca un punto para ver su noticia.</p>
     <ul class="lista" id="lista-mapa"></ul>
+    <div id="bloque-sismos"></div>
   </div>
 </section>
 
@@ -63,6 +74,7 @@
 
 <nav class="tabs" aria-label="Vistas">
   <button type="button" class="tab" data-vista="hoy" aria-current="page"><svg><use href="#i-hoy"/></svg><span>Hoy</span></button>
+  <button type="button" class="tab" data-vista="minuto"><svg><use href="#i-minuto"/></svg><span>Al minuto</span></button>
   <button type="button" class="tab" data-vista="mapa"><svg><use href="#i-mapa"/></svg><span>Mapa</span></button>
   <button type="button" class="tab" data-vista="guardado"><svg><use href="#i-guardar"/></svg><span>Guardado</span></button>
 </nav>

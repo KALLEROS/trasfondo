@@ -11,7 +11,7 @@ const LLAVE_GUARDADO = "trasfondo.guardado";
 const LLAVE_GUSTOS = "trasfondo.gustos";
 
 const $ = (s, r = document) => r.querySelector(s);
-const estado = { edicion: null, mundo: null, filtro: "todo", vista: "hoy", activa: null };
+const estado = { edicion: null, mundo: null, vivo: null, filtro: "todo", filtroMinuto: "todo", vista: "hoy", activa: null, sismo: null };
 
 const leer = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const escribir = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
@@ -20,6 +20,16 @@ let gustos = leer(LLAVE_GUSTOS, {});
 
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fechaCorta = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "short" }).replace(".", "");
+const ZONA = "America/Mexico_City";
+function hace(iso) {
+  if (!iso) return "";
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 2) return "ahora";
+  if (min < 60) return `hace ${min} min`;
+  const h = Math.round(min / 60);
+  if (h < 24) return `hace ${h} h`;
+  return new Date(iso).toLocaleDateString("es-MX", { day: "numeric", month: "short", timeZone: ZONA }).replace(".", "");
+}
 const icono = (id) => `<svg aria-hidden="true"><use href="#i-${id}"/></svg>`;
 
 function aviso(texto) {
@@ -194,6 +204,62 @@ function abrirTrasfondo(id) {
   $("#hoja-cerrar").focus();
 }
 
+/* ---------- Al minuto (fase 2) ---------- */
+async function cargarVivo() {
+  try {
+    const r = await fetch("data/vivo.json", { cache: "no-cache" });
+    if (!r.ok) return;
+    estado.vivo = await r.json();
+  } catch { return; }
+  if (estado.vista === "minuto") pintarMinuto();
+  if (estado.vista === "mapa") pintarMapa();
+}
+
+function pintarMinuto() {
+  const v = estado.vivo;
+  const caja = $("#lista-minuto");
+  if (!v) {
+    $("#minuto-estado").textContent = "";
+    $("#minuto-filtros").innerHTML = "";
+    caja.innerHTML = `<ul class="lista"><li class="vacio">${icono("minuto")}Aquí aparecen los titulares de todo el mundo, cada 30 minutos. Todavía no llegan: revisa tu conexión.</li></ul>`;
+    return;
+  }
+  const secciones = estado.edicion.secciones;
+  $("#minuto-estado").innerHTML = `<b>Actualizado ${esc(hace(v.actualizado))}.</b> ${esc(v.nota)}`;
+  const presentes = Object.keys(secciones).filter((k) => v.titulares.some((t) => t.seccion === k));
+  if (estado.filtroMinuto !== "todo" && !presentes.includes(estado.filtroMinuto)) estado.filtroMinuto = "todo";
+  $("#minuto-filtros").innerHTML = [["todo", "Todo"], ...presentes.map((k) => [k, secciones[k]])]
+    .map(([k, n]) => `<button type="button" class="filtro" data-fmin="${k}" aria-pressed="${k === estado.filtroMinuto}">${esc(n)}</button>`).join("");
+  const grupos = (estado.filtroMinuto === "todo" ? presentes : [estado.filtroMinuto])
+    .map((k) => [k, v.titulares.filter((t) => t.seccion === k).slice(0, estado.filtroMinuto === "todo" ? 5 : 14)]);
+  caja.innerHTML = grupos.map(([k, lista]) => `
+    <h2 class="grupo-titulo">${esc(secciones[k])}</h2>
+    <ul class="titulares">${lista.map((t) => `<li><a class="titular" href="${esc(t.enlace)}" target="_blank" rel="noopener noreferrer">
+      <span><b>${esc(t.titulo)}</b><small>${esc(t.fuente)} · ${esc(hace(t.fecha))}${t.idioma !== "es" ? `<span class="idioma">${esc(t.idioma.toUpperCase())}</span>` : ""}</small></span>
+      ${t.foto ? `<img src="${esc(t.foto)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
+    </a></li>`).join("")}</ul>`).join("");
+  caja.querySelectorAll("img").forEach((img) => img.addEventListener("error", () => img.remove(), { once: true }));
+}
+
+const RUMBOS = { N: "norte", S: "sur", E: "este", W: "oeste", NE: "noreste", NW: "noroeste", SE: "sureste", SW: "suroeste" };
+function lugarSismo(t) {
+  // El USGS escribe en inglés ("76 km SSW of Ende, Indonesia"); se pasa a español lo más común.
+  return t
+    .replace(/^(\d+) km ([NSEW]{1,3}) of /, (_, km, r) => `A ${km} km al ${RUMBOS[r] || RUMBOS[r.slice(-2)] || r} de `)
+    .replace(/^(North|South|East|West)(east|west)? of /i, (m) => ({ north: "Al norte de ", south: "Al sur de ", east: "Al este de ", west: "Al oeste de " }[m.split(" ")[0].toLowerCase()] || m))
+    .replace(/ region$/i, " (región)")
+    .replace(/\b(Japan|Philippines|Mexico|Peru|Papua New Guinea|Turkey|Iran|Taiwan|Russia|Greece|Italy|Fiji|New Zealand|Solomon Islands|Afghanistan|Pakistan|Mid-Atlantic Ridge|Kermadec Islands|South Sandwich Islands|Northern Mariana Islands|Dominican Republic|Haiti|Panama|Spain|Morocco|Algeria|Tajikistan|Kyrgyzstan|Kazakhstan|Myanmar|Antarctica)\b/g, (p) => PAISES[p] || p);
+}
+const PAISES = {
+  Japan: "Japón", Philippines: "Filipinas", Mexico: "México", Peru: "Perú", "Papua New Guinea": "Papúa Nueva Guinea",
+  Turkey: "Turquía", Iran: "Irán", Taiwan: "Taiwán", Russia: "Rusia", Greece: "Grecia", Italy: "Italia", Fiji: "Fiyi",
+  "New Zealand": "Nueva Zelanda", "Solomon Islands": "Islas Salomón", Afghanistan: "Afganistán", Pakistan: "Pakistán",
+  "Mid-Atlantic Ridge": "Dorsal mesoatlántica", "Kermadec Islands": "Islas Kermadec", "South Sandwich Islands": "Islas Sandwich del Sur",
+  "Northern Mariana Islands": "Islas Marianas del Norte", "Dominican Republic": "República Dominicana", Haiti: "Haití", Panama: "Panamá",
+  Spain: "España", Morocco: "Marruecos", Algeria: "Argelia", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Kazakhstan: "Kazajistán",
+  Myanmar: "Birmania", Antarctica: "Antártida"
+};
+
 /* ---------- Mapa ---------- */
 function proyectar(lat, lon) {
   const m = estado.mundo;
@@ -236,12 +302,26 @@ function pintarMapa() {
   $("#lista-mapa").innerHTML = lista.map((n) => `<li data-fila="${esc(n.id)}"><button type="button" data-ir="${esc(n.id)}"><i class="punto-${n.estado}"></i><span><b>${esc(n.titulo)}</b><small>${esc(n.lugar)} · ${ESTADOS[n.estado]}</small></span></button></li>`).join("");
 
   const cuenta = (e) => lista.filter((n) => n.estado === e).length;
-  const usd = estado.edicion.indicadores.find((x) => x.id === "usd");
+  const vivo = estado.vivo;
+  let usd = estado.edicion.indicadores.find((x) => x.id === "usd");
+  if (vivo?.dolar) usd = { valor: vivo.dolar.valor.toFixed(2), fecha: fechaCorta(vivo.dolar.fecha) };
+  const sismos = vivo?.sismos || [];
   $("#indicadores").innerHTML = `
     <div><b>${esc(usd.valor)}</b><span>Dólar · ${esc(usd.fecha)}</span></div>
     <div><b>${lista.length}</b><span>Noticias</span></div>
-    <div><b>${cuenta("desarrollo")}</b><span>En desarrollo</span></div>
-    <div><b>${cuenta("disputado") + cuenta("falso")}</b><span>En duda</span></div>`;
+    <div><b>${cuenta("disputado") + cuenta("falso")}</b><span>En duda</span></div>
+    <div><b>${vivo ? sismos.length : "–"}</b><span>Sismos · 24 h</span></div>`;
+
+  // Sismos: aros cuyo tamaño crece con la magnitud. Debajo, la lista con enlace a la fuente.
+  $("#mapa-marcas").insertAdjacentHTML("afterbegin", sismos.map((q, i) => {
+    const p = proyectar(q.lat, q.lon);
+    const d = Math.round(Math.max(12, 6 + (q.mag - 4) * 8));
+    return `<button type="button" class="marca-sismo${q.mag >= 6 ? " fuerte" : ""}" data-sismo="${i}" style="left:${(p.x * 100).toFixed(2)}%;top:${(p.y * 100).toFixed(2)}%;width:${d}px;height:${d}px" aria-label="Sismo de magnitud ${q.mag}: ${esc(lugarSismo(q.lugar))}"></button>`;
+  }).join(""));
+  $("#bloque-sismos").innerHTML = vivo ? `
+    <h2 class="sismos-titulo">Sismos de las últimas 24 horas</h2>
+    <p class="mapa-nota">Magnitud 4.5 o más en el mundo y 4 o más en México. Fuentes: USGS y SSN de la UNAM. Actualizado ${esc(hace(vivo.actualizado))}.</p>
+    ${sismos.length ? `<ul class="lista" id="lista-sismos">${sismos.map((q, i) => `<li data-fila-sismo="${i}"><a class="sismo" href="${esc(q.enlace)}" target="_blank" rel="noopener noreferrer"><span class="mag">${q.mag.toFixed(1)}</span><span><b>${esc(lugarSismo(q.lugar))}</b><small>${esc(hace(q.fecha))} · ${new Date(q.fecha).toLocaleTimeString("es-MX", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: ZONA })} CDMX${q.prof_km != null ? ` · ${q.prof_km} km de profundidad` : ""}${q.tsunami ? " · aviso de tsunami" : ""} · ${esc(q.fuente)}</small></span></a></li>`).join("")}</ul>` : `<p class="vacio">Sin sismos fuertes en las últimas 24 horas.</p>`}` : "";
 }
 
 function resaltarEnMapa(id) {
@@ -265,6 +345,7 @@ function mostrarVista(v) {
   $("#vista-hoy").hidden = v !== "hoy";
   $("#vista-mapa").hidden = v !== "mapa";
   $("#vista-guardado").hidden = v !== "guardado";
+  $("#vista-minuto").hidden = v !== "minuto";
   $("#barra").classList.toggle("oculta", v !== "hoy");
   document.querySelectorAll(".tab").forEach((t) => { if (t.dataset.vista === v) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current"); });
   if (v === "mapa") {
@@ -275,6 +356,7 @@ function mostrarVista(v) {
     if (estado.activa) resaltarEnMapa(estado.activa);
   }
   if (v === "guardado") pintarGuardado();
+  if (v === "minuto") pintarMinuto();
 }
 
 /* ---------- Eventos ---------- */
@@ -291,6 +373,13 @@ function conectar() {
       return;
     }
     if (b.dataset.vista) return mostrarVista(b.dataset.vista);
+    if (b.dataset.fmin) { estado.filtroMinuto = b.dataset.fmin; pintarMinuto(); return; }
+    if (b.dataset.sismo) {
+      document.querySelectorAll(".marca-sismo").forEach((m) => m.classList.toggle("activa", m === b));
+      document.querySelectorAll("#lista-sismos li").forEach((li) => li.classList.toggle("activa", li.dataset.filaSismo === b.dataset.sismo));
+      document.querySelector(`#lista-sismos li[data-fila-sismo="${b.dataset.sismo}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      return;
+    }
     if (b.dataset.ir) return irANoticia(b.dataset.ir);
     if (b.dataset.mapa) { estado.activa = b.dataset.mapa; return resaltarEnMapa(b.dataset.mapa); }
     if (b.id === "hoja-cerrar") return $("#hoja").close();
@@ -327,6 +416,10 @@ function conectar() {
   });
 
   let t;
+  // "Al minuto" se refresca al volver a la app y cada 10 minutos con la app abierta.
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") cargarVivo(); });
+  setInterval(cargarVivo, 10 * 60 * 1000);
+
   window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (estado.vista === "mapa") pintarMapa(); }, 150); });
 }
 
@@ -347,7 +440,9 @@ async function iniciar() {
   pintarBarra();
   pintarFeed();
   const ancla = decodeURIComponent(location.hash.slice(1));
-  if (ancla) irANoticia(ancla);
+  if (ancla === "al-minuto") mostrarVista("minuto");
+  else if (ancla) irANoticia(ancla);
+  cargarVivo();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 
