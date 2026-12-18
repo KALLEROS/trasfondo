@@ -1,5 +1,5 @@
 /* Trasfondo: al cambiar archivos de la app, sube este número. */
-const CACHE = "trasfondo-v1";
+const CACHE = "trasfondo-v2";
 const BASE = [
   "./",
   "index.html",

@@ -1,8 +1,15 @@
 {
   "edicion": "2026-12-18T07:00:00-06:00",
-  "nota": "Primera edición, armada a mano el 18 de diciembre de 2026 con noticias del 10 al 17 de diciembre. Cada dato viene de las fuentes enlazadas.",
+  "nota": "Primera edición, armada a mano el 18 de diciembre de 2026. Casi todo es de la semana del 10 al 17 de diciembre; las notas marcadas como contexto son anteriores y siguen pesando hoy.",
   "indicadores": [
-    {"id": "usd", "nombre": "Dólar", "valor": "19.87", "unidad": "pesos", "fecha": "16 dic", "fuente": "Banxico vía Uno TV"}
+    {
+      "id": "usd",
+      "nombre": "Dólar",
+      "valor": "19.87",
+      "unidad": "pesos",
+      "fecha": "16 dic",
+      "fuente": "Banxico vía Uno TV"
+    }
   ],
   "secciones": {
     "geo": "Geopolítica",
@@ -19,7 +26,7 @@
     {
       "id": "cie-019",
       "seccion": "cie",
-      "titulo": "La IA encuentra cientos de estudios científicos con datos sacados de un generador de números al azar",
+      "titulo": "La IA halla cientos de papers con datos sacados de un generador de números al azar",
       "resumen": "Dos revisiones independientes marcaron cientos de papers cuyos \"datos\" coinciden con números que una computadora produce al azar. Uno es de un premio Nobel.",
       "estado": "confirmado",
       "ojo": "Que un estudio esté marcado no prueba fraude: falta que cada caso se revise a mano. Los grupos que lo hallaron no acusan a nadie todavía.",
@@ -27,22 +34,47 @@
       "lugar": "Brisbane y Estados Unidos",
       "lat": 40.7,
       "lon": -74.0,
-      "foto": {"url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04116-6/d41586-026-04116-6_54104068.jpg", "credito": "Nature"},
+      "foto": {
+        "url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04116-6/d41586-026-04116-6_54104068.jpg",
+        "credito": "IMAGO/Westlight vía Alamy, en Nature"
+      },
       "trasfondo": {
         "como": "Las computadoras no generan números realmente al azar: usan una fórmula que parte de una \"semilla\". Con la misma semilla, la fórmula siempre da la misma lista. Derik Kauffman (Blacklight Science) y Dan Elton (Metascience Observatory) buscaron esas listas conocidas dentro de los datos publicados. Kauffman revisó cerca de un millón de papers y marcó unos 500; Elton revisó Europe PMC, unos 8 millones de trabajos, y marcó cerca de 390. Unos 150 aparecen en las dos listas. La revista con más casos fue Nature Communications.",
         "implica": "Es una forma barata y repetible de cazar datos inventados, y Elton publicó su programa para que cualquiera la use. Golpea la confianza en revistas de primer nivel, que suelen tomarse como prueba de verdad. También muestra el otro lado: la IA que ayuda a fabricar papers falsos ahora ayuda a detectarlos.",
         "puntos": [
-          {"quien": "Los investigadores", "dice": "No acusan de mala conducta: dicen que algunos casos pueden tener otra explicación y piden revisar cada uno. De 34 casos que Elton revisó a mano, en 33 sí había un problema."},
-          {"quien": "Las revistas", "dice": "Al menos un estudio marcado ya está en proceso de retractación; las demás revistas no han dado una respuesta general."},
-          {"quien": "Escépticos", "dice": "El método solo atrapa a quien usó generadores comunes sin cambiar nada; quien invente datos con más cuidado no aparece."}
+          {
+            "quien": "Los investigadores",
+            "dice": "No acusan de mala conducta: dicen que algunos casos pueden tener otra explicación y piden revisar cada uno. De 34 casos que Elton revisó a mano, en 33 sí había un problema."
+          },
+          {
+            "quien": "Las revistas",
+            "dice": "Al menos un estudio marcado ya está en proceso de retractación; las demás revistas no han dado una respuesta general."
+          },
+          {
+            "quien": "Escépticos",
+            "dice": "El método solo atrapa a quien usó generadores comunes sin cambiar nada; quien invente datos con más cuidado no aparece."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Nature", "url": "https://www.nature.com/articles/d41586-026-04116-6"},
-        {"nombre": "Science", "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators"},
-        {"nombre": "Gizmodo", "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018"},
-        {"nombre": "Blog de Dan Elton", "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"}
-      ]
+        {
+          "nombre": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04116-6"
+        },
+        {
+          "nombre": "Science",
+          "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators"
+        },
+        {
+          "nombre": "Gizmodo",
+          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018"
+        },
+        {
+          "nombre": "Blog de Dan Elton",
+          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+        }
+      ],
+      "ojoVisible": true
     },
     {
       "id": "geo-207",
@@ -55,26 +87,47 @@
       "lugar": "Estrecho de Ormuz",
       "lat": 26.6,
       "lon": 56.3,
-      "foto": {"url": "https://maritime-executive.com/media/images/article/UKMTO-Fujairah-Strike-Mar-16-2026-2.373b0b.jpg", "credito": "The Maritime Executive (foto de archivo, marzo 2026)"},
+      "foto": {
+        "url": "https://maritime-executive.com/media/images/article/UKMTO-Fujairah-Strike-Mar-16-2026-2.373b0b.jpg",
+        "credito": "The Maritime Executive (foto de archivo, marzo 2026)"
+      },
       "trasfondo": {
         "como": "El conflicto entre Estados Unidos, Israel e Irán empezó a finales de febrero de 2026. Desde entonces hay ataques intermitentes a barcos en Ormuz, con un pacto de paz provisional a mediados de junio que no los detuvo. Entre el 4 y el 7 de diciembre se reportaron seis petroleros atacados frente a Fujairah, Dibba y Khor Fakkan, entre ellos el indio Desh Viraat, que se incendió.",
         "implica": "Por Ormuz pasaba cerca de una quinta parte del petróleo y gas licuado del mundo. Cada ataque sube el precio del barril y del seguro de los barcos, y eso termina en gasolina, transporte y precios en México.",
         "puntos": [
-          {"quien": "Estados Unidos (CENTCOM)", "dice": "Sostiene que Irán no controla el estrecho y responde con ataques propios."},
-          {"quien": "Irán", "dice": "Presenta sus acciones como respuesta a los ataques y sanciones de Estados Unidos e Israel."},
-          {"quien": "Navieras y aseguradoras", "dice": "El centro de información marítima JMIC mantiene la amenaza en nivel severo."}
+          {
+            "quien": "Estados Unidos (CENTCOM)",
+            "dice": "Sostiene que Irán no controla el estrecho y responde con ataques propios."
+          },
+          {
+            "quien": "Irán",
+            "dice": "Presenta sus acciones como respuesta a los ataques y sanciones de Estados Unidos e Israel."
+          },
+          {
+            "quien": "Navieras y aseguradoras",
+            "dice": "El centro de información marítima JMIC mantiene la amenaza en nivel severo."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "gCaptain", "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"},
-        {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz"},
-        {"nombre": "The Maritime Executive", "url": "https://maritime-executive.com/article/attack-on-tanker-reported-off-fujairah-after-strikes-on-oil-terminal"}
+        {
+          "nombre": "gCaptain",
+          "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
+        },
+        {
+          "nombre": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz"
+        },
+        {
+          "nombre": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/attack-on-tanker-reported-off-fujairah-after-strikes-on-oil-terminal"
+        }
       ]
     },
     {
       "id": "ia-041",
       "seccion": "ia",
-      "titulo": "Trump rebautizó la IA como \"superinteligencia\", pero solo dentro del gobierno de EE. UU.",
+      "titulo": "Trump rebautizó la IA como \"superinteligencia\", solo en su gobierno",
       "resumen": "En septiembre firmó una orden para que el gobierno federal diga \"Super Intelligence\" en vez de \"Artificial Intelligence\". No hay ningún acuerdo mundial.",
       "estado": "confirmado",
       "ojo": "Lo que circula como \"ya se acordó en todo el mundo\" es falso: solo aplica a documentos del gobierno federal de EE. UU., y la ley sigue usando \"inteligencia artificial\".",
@@ -82,22 +135,49 @@
       "lugar": "Washington",
       "lat": 38.9,
       "lon": -77.0,
-      "foto": {"url": "https://image.cnbcfm.com/api/v1/image/108369843-1790714143425-gettyimages-2297772865-kbd15194_ma2yjhl4.jpeg?v=1790714187&w=1920&h=1080", "credito": "Getty Images vía CNBC"},
+      "foto": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108369843-1790714143425-gettyimages-2297772865-kbd15194_ma2yjhl4.jpeg?v=1790714187&w=1920&h=1080",
+        "credito": "Getty Images vía CNBC",
+        "foco": "18% 30%"
+      },
       "trasfondo": {
         "como": "Trump lo anunció en su discurso ante la Asamblea General de la ONU: dijo que la palabra \"artificial\" hace ver falsa a la inteligencia. Antes hizo una encuesta en redes, donde \"Super Intelligence\" ganó con 65% frente a \"Superior Intelligence\". Al día siguiente firmó la orden ejecutiva.",
         "implica": "El cambio es de nombre y de mensaje: presenta a la IA como algo superior y la carrera tecnológica como algo que EE. UU. debe ganar. En la práctica no cambia leyes ni reglas de seguridad. Dio 60 días a su asesor científico, Michael Kratsios, para decidir si el nuevo término reemplaza la definición legal; no encontré el resultado de esa revisión.",
         "puntos": [
-          {"quien": "Casa Blanca", "dice": "Habla de \"inaugurar la era de la superinteligencia\" y ordena a las agencias usar el nuevo término."},
-          {"quien": "CNBC", "dice": "Señala que el texto de la orden no declara de forma explícita el cambio de nombre; solo usa el término en el título."},
-          {"quien": "Sen. Mark Warner (demócrata)", "dice": "Cambiar el nombre no atiende los riesgos de sistemas de IA cada vez más poderosos."}
+          {
+            "quien": "Casa Blanca",
+            "dice": "Habla de \"inaugurar la era de la superinteligencia\" y ordena a las agencias usar el nuevo término."
+          },
+          {
+            "quien": "CNBC",
+            "dice": "Señala que el texto de la orden no declara de forma explícita el cambio de nombre; solo usa el término en el título."
+          },
+          {
+            "quien": "Sen. Mark Warner (demócrata)",
+            "dice": "Cambiar el nombre no atiende los riesgos de sistemas de IA cada vez más poderosos."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Casa Blanca", "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/"},
-        {"nombre": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/09/30/trump-signs-order-renaming-ai-to-super-intelligence--heres-what-it-says/"},
-        {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/09/29/trump-ai-super-intelligence.html"},
-        {"nombre": "The Hill", "url": "https://thehill.com/homenews/administration/6104142-trump-renames-ai-super-intelligence/"}
-      ]
+        {
+          "nombre": "Casa Blanca",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/"
+        },
+        {
+          "nombre": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/09/30/trump-signs-order-renaming-ai-to-super-intelligence--heres-what-it-says/"
+        },
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/2026/09/29/trump-ai-super-intelligence.html"
+        },
+        {
+          "nombre": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6104142-trump-renames-ai-super-intelligence/"
+        }
+      ],
+      "contexto": true,
+      "ojoVisible": true
     },
     {
       "id": "geo-206",
@@ -109,26 +189,47 @@
       "lugar": "Manila",
       "lat": 14.6,
       "lon": 121.0,
-      "foto": {"url": "https://media.nationthailand.com/uploads/images/md/2026/12/8meD0n18sd0QpdYSgSOa.webp", "credito": "Nation Thailand"},
+      "foto": {
+        "url": "https://media.nationthailand.com/uploads/images/md/2026/12/8meD0n18sd0QpdYSgSOa.webp",
+        "credito": "Nation Thailand"
+      },
       "trasfondo": {
         "como": "La Cámara la acusó en mayo de 2026 y el juicio en el Senado empezó en julio. En octubre se retiraron tres de los cuatro cargos; quedó uno: unos 817 millones de pesos filipinos en riqueza sin explicar. En septiembre el tribunal cambió cómo se cuenta la mayoría necesaria: se necesitaban 14 votos de 20 senadores habilitados.",
         "implica": "Termina su aspiración a la presidencia en 2028 y golpea a la familia Duterte, uno de los grupos políticos más fuertes del país. Es la primera condena en juicio político desde la del presidente de la Suprema Corte en 2012.",
         "puntos": [
-          {"quien": "Su defensa", "dice": "Dijo que respeta el veredicto, aunque antes sostenía que lo único justo era absolverla."},
-          {"quien": "Los fiscales de la Cámara", "dice": "Prometen seguir con la rendición de cuentas."},
-          {"quien": "Sen. Alan Peter Cayetano", "dice": "Se abstuvo y llamó al proceso un juicio nulo."}
+          {
+            "quien": "Su defensa",
+            "dice": "Dijo que respeta el veredicto, aunque antes sostenía que lo único justo era absolverla."
+          },
+          {
+            "quien": "Los fiscales de la Cámara",
+            "dice": "Prometen seguir con la rendición de cuentas."
+          },
+          {
+            "quien": "Sen. Alan Peter Cayetano",
+            "dice": "Se abstuvo y llamó al proceso un juicio nulo."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Inquirer", "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"},
-        {"nombre": "Nation Thailand", "url": "https://www.nationthailand.com/news/asean/40074767"},
-        {"nombre": "GMA News", "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"}
+        {
+          "nombre": "Inquirer",
+          "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+        },
+        {
+          "nombre": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/asean/40074767"
+        },
+        {
+          "nombre": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"
+        }
       ]
     },
     {
       "id": "geo-205",
       "seccion": "geo",
-      "titulo": "EE. UU. planea mandar cientos de soldados a Guantánamo; Cuba teme una invasión",
+      "titulo": "EE. UU. alista tropas en Guantánamo; Cuba teme una invasión",
       "resumen": "Según NBC News, el Pentágono enviará tropas a la base para ejercicios. No lo confirma ni lo niega; Cuba advierte que podría ser el preludio de un ataque.",
       "estado": "desarrollo",
       "ojo": "No se ha ordenado ninguna operación contra Cuba. Lo de la invasión es la lectura del gobierno cubano.",
@@ -136,19 +237,37 @@
       "lugar": "Bahía de Guantánamo, Cuba",
       "lat": 19.9,
       "lon": -75.1,
-      "foto": {"url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-troops-guantanamo-exercises.jpg", "credito": "The Defense Post"},
+      "foto": {
+        "url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-troops-guantanamo-exercises.jpg",
+        "credito": "The Defense Post"
+      },
       "trasfondo": {
         "como": "Estados Unidos mantiene una campaña de presión para sacar del poder al gobierno cubano. En junio, el secretario de Defensa, Pete Hegseth, visitó la base y dijo que estaban preparados para \"cualquier contingencia\". La base tiene unos 3,000 militares.",
         "implica": "Una escalada en Cuba tocaría de cerca a México: migración, turismo en el Caribe y la relación con Washington. Fuentes citadas por NBC dicen que el plan puede cambiar y que las tropas podrían no ir.",
         "puntos": [
-          {"quien": "Pentágono", "dice": "Lo llama parte rutinaria de mantener la preparación militar."},
-          {"quien": "Gobierno de Cuba", "dice": "Advierte que el despliegue puede anticipar una invasión."}
+          {
+            "quien": "Pentágono",
+            "dice": "Lo llama parte rutinaria de mantener la preparación militar."
+          },
+          {
+            "quien": "Gobierno de Cuba",
+            "dice": "Advierte que el despliegue puede anticipar una invasión."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"},
-        {"nombre": "ABC7", "url": "https://abc7.com/story/us-plans-send-additional-troops-guantanamo-bay-exercises-sources/20168743/"},
-        {"nombre": "The Defense Post", "url": "https://thedefensepost.com/2026/12/16/us-guantanamo-bay-exercises/"}
+        {
+          "nombre": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"
+        },
+        {
+          "nombre": "ABC7",
+          "url": "https://abc7.com/story/us-plans-send-additional-troops-guantanamo-bay-exercises-sources/20168743/"
+        },
+        {
+          "nombre": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/16/us-guantanamo-bay-exercises/"
+        }
       ]
     },
     {
@@ -162,26 +281,47 @@
       "lugar": "Washington",
       "lat": 38.9,
       "lon": -77.0,
-      "foto": {"url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22d078bdd39-1797443704.jpg?resize=1920%2C1440", "credito": "AP vía Al Jazeera"},
+      "foto": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22d078bdd39-1797443704.jpg?resize=1920%2C1440",
+        "credito": "AP vía Al Jazeera"
+      },
       "trasfondo": {
         "como": "La primera ley de transparencia la firmó Trump en noviembre de 2025 y ordenaba liberar los archivos del Departamento de Justicia. El Congreso acusó al Departamento de esquivarla, así que aprobó una segunda versión: 419 a 4 en la Cámara el 1 de diciembre de 2026 y por unanimidad en el Senado al día siguiente. Esta permite demandar si no se cumple.",
         "implica": "Si entra en vigor, habría más documentos públicos sobre la red de Jeffrey Epstein y sus contactos. Que republicanos y demócratas votaran casi juntos muestra la presión política; una encuesta citada dice que 71% de los republicanos apoya liberar todo.",
         "puntos": [
-          {"quien": "Congreso", "dice": "Rep. Thomas Massie, autor de la ley, contaba en público los días del plazo de Trump."},
-          {"quien": "Departamento de Justicia", "dice": "Llamó a la ley defectuosa."},
-          {"quien": "Trump", "dice": "Dijo que la iba a revisar."}
+          {
+            "quien": "Congreso",
+            "dice": "Rep. Thomas Massie, autor de la ley, contaba en público los días del plazo de Trump."
+          },
+          {
+            "quien": "Departamento de Justicia",
+            "dice": "Llamó a la ley defectuosa."
+          },
+          {
+            "quien": "Trump",
+            "dice": "Dijo que la iba a revisar."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation"},
-        {"nombre": "Bloomberg Government", "url": "https://news.bgov.com/bloomberg-government-news/new-epstein-disclosure-bill-passes-senate-heads-to-trumps-desk"},
-        {"nombre": "GV Wire (Reuters)", "url": "https://gvwire.com/2026/12/16/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action/"}
+        {
+          "nombre": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation"
+        },
+        {
+          "nombre": "Bloomberg Government",
+          "url": "https://news.bgov.com/bloomberg-government-news/new-epstein-disclosure-bill-passes-senate-heads-to-trumps-desk"
+        },
+        {
+          "nombre": "GV Wire (Reuters)",
+          "url": "https://gvwire.com/2026/12/16/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action/"
+        }
       ]
     },
     {
       "id": "ia-042",
       "seccion": "ia",
-      "titulo": "OpenAI lanza GPT-6.3 Astra: ve video, oye audio y puede trabajar 24 horas seguidas",
+      "titulo": "OpenAI lanza GPT-6.3 Astra, capaz de trabajar 24 horas seguidas",
       "resumen": "El nuevo modelo insignia de OpenAI llegó el 11 de diciembre a ChatGPT, Codex y su API, con un \"modo persistente\" para tareas de hasta un día.",
       "estado": "confirmado",
       "ojo": "Las cifras de rendimiento son de la propia OpenAI.",
@@ -189,25 +329,43 @@
       "lugar": "San Francisco",
       "lat": 37.8,
       "lon": -122.4,
-      "foto": {"url": "https://www.androidheadlines.com/wp-content/uploads/2026/12/OpenAI-GPT-6.3-Astra-featured.jpg", "credito": "Android Headlines"},
+      "foto": {
+        "url": "https://www.androidheadlines.com/wp-content/uploads/2026/12/OpenAI-GPT-6.3-Astra-featured.jpg",
+        "credito": "Android Headlines"
+      },
       "trasfondo": {
         "como": "Su antecesor, GPT-6.2 Astra, tuvo una recepción de mixta a mala, y OpenAI aceleró esta versión para recuperar clientes. Llega en un diciembre con lanzamientos de casi todas las grandes empresas de IA.",
         "implica": "Que un modelo trabaje solo durante horas acerca a la IA a hacer proyectos completos, no solo responder preguntas. OpenAI lo clasificó como riesgo \"crítico\" en ciberseguridad y puso restricciones más duras, que también pueden bloquear trabajo legítimo.",
         "puntos": [
-          {"quien": "OpenAI", "dice": "Dice que supera a la competencia en 7 de 9 pruebas que publicó y triplica los límites de uso para suscriptores."},
-          {"quien": "Críticos", "dice": "Las pruebas las eligió y midió la propia empresa; faltan comparaciones independientes."}
+          {
+            "quien": "OpenAI",
+            "dice": "Dice que supera a la competencia en 7 de 9 pruebas que publicó y triplica los límites de uso para suscriptores."
+          },
+          {
+            "quien": "Críticos",
+            "dice": "Las pruebas las eligió y midió la propia empresa; faltan comparaciones independientes."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra/"},
-        {"nombre": "VentureBeat", "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"},
-        {"nombre": "SD Times", "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/"}
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "nombre": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        },
+        {
+          "nombre": "SD Times",
+          "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/"
+        }
       ]
     },
     {
       "id": "ia-043",
       "seccion": "ia",
-      "titulo": "Meta lanza Muse Video 2: clips de hasta 30 segundos con sonido, dentro de Instagram y WhatsApp",
+      "titulo": "Meta lanza Muse Video 2: clips de 30 segundos con sonido",
       "resumen": "El modelo de video de Meta genera clips con audio sincronizado a partir de texto, fotos o un video, y llega a sus apps y a otras plataformas.",
       "estado": "confirmado",
       "ojo": "El primer lugar en la tabla de Arena es independiente, pero Meta no publicó sus propias pruebas.",
@@ -215,20 +373,41 @@
       "lugar": "Menlo Park",
       "lat": 37.5,
       "lon": -122.2,
-      "foto": {"url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200", "credito": "Meta"},
+      "foto": {
+        "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+        "credito": "Imagen promocional de Meta, hecha con IA"
+      },
       "trasfondo": {
         "como": "Es la segunda versión de la familia Muse, de Meta Superintelligence Labs. Hace clips de 4 a 30 segundos en 720p, permite escribir la escena toma por toma y continuar o editar un video existente. Cuesta alrededor de 0.08 dólares por segundo en plataformas como fal.",
         "implica": "Pone generación de video con sonido al alcance de miles de millones de usuarios de Instagram y WhatsApp. Para quien hace clips, abre otra herramienta; para todos, más video falso difícil de distinguir. Meta le pone una marca invisible (Content Seal) para identificarlo.",
         "puntos": [
-          {"quien": "Meta", "dice": "Lo presenta como herramienta para contar historias en sus apps."},
-          {"quien": "Arena.ai", "dice": "Lo puso en el primer lugar de su tabla de video."},
-          {"quien": "Primeros usuarios", "dice": "Reportan deformaciones en movimientos rápidos."}
+          {
+            "quien": "Meta",
+            "dice": "Lo presenta como herramienta para contar historias en sus apps."
+          },
+          {
+            "quien": "Arena.ai",
+            "dice": "Lo puso en el primer lugar de su tabla de video."
+          },
+          {
+            "quien": "Primeros usuarios",
+            "dice": "Reportan deformaciones en movimientos rápidos."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Meta", "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"},
-        {"nombre": "TestingCatalog", "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"},
-        {"nombre": "fal", "url": "https://fal.ai/learn/devs/muse-image-2-and-muse-video-2"}
+        {
+          "nombre": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "nombre": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+        },
+        {
+          "nombre": "fal",
+          "url": "https://fal.ai/learn/devs/muse-image-2-and-muse-video-2"
+        }
       ]
     },
     {
@@ -242,19 +421,37 @@
       "lugar": "Ciudad de México",
       "lat": 19.4,
       "lon": -99.1,
-      "foto": {"url": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/17/6b23e345f17c5.png", "credito": "Excélsior"},
+      "foto": {
+        "url": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/17/6b23e345f17c5.png",
+        "credito": "Excélsior"
+      },
       "trasfondo": {
         "como": "México y Estados Unidos revisan el T-MEC y discuten aranceles. Washington acusa a México de sobreproducción manufacturera; Sheinbaum lo niega y pidió sacar ese tema de la negociación. También defendió a Pemex ante un escenario pesimista de S&P y dijo que su presupuesto para 2027 será bastante menor que el de 2026.",
         "implica": "El T-MEC define buena parte del empleo y las exportaciones del país. Sheinbaum también dijo que aún no decide quién sustituirá a Jonathan Heath en la junta de Banxico, una pieza clave para las tasas de interés.",
         "puntos": [
-          {"quien": "Gobierno de México", "dice": "Más inversión pública y privada empujará el crecimiento en 2027."},
-          {"quien": "S&P", "dice": "Ve un escenario pesimista para Pemex."}
+          {
+            "quien": "Gobierno de México",
+            "dice": "Más inversión pública y privada empujará el crecimiento en 2027."
+          },
+          {
+            "quien": "S&P",
+            "dice": "Ve un escenario pesimista para Pemex."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Infobae (EFE)", "url": "https://www.infobae.com/america/agencias/2026/12/17/sheinbaum-anticipa-una-aceleracion-economica-en-mexico-en-2027/"},
-        {"nombre": "El Financiero", "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/claudia-sheinbaum-mananera-temas-hoy-17-de-diciembre-de-2026-en-vivo/"},
-        {"nombre": "La Jornada", "url": "https://www.jornada.com.mx/2026/12/17/economia/019n1eco"}
+        {
+          "nombre": "Infobae (EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/sheinbaum-anticipa-una-aceleracion-economica-en-mexico-en-2027/"
+        },
+        {
+          "nombre": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/claudia-sheinbaum-mananera-temas-hoy-17-de-diciembre-de-2026-en-vivo/"
+        },
+        {
+          "nombre": "La Jornada",
+          "url": "https://www.jornada.com.mx/2026/12/17/economia/019n1eco"
+        }
       ]
     },
     {
@@ -267,19 +464,37 @@
       "lugar": "San Salvador",
       "lat": 13.7,
       "lon": -89.2,
-      "foto": {"url": "https://cdn.latribuna.hn/wp-content/uploads/2026/12/Bukele-insiste-a-las-pandillas-en-Haiti-en-que-_pueden-huir-pero-no-esconderse_-La-Tribuna.webp", "credito": "La Tribuna"},
+      "foto": {
+        "url": "https://cdn.latribuna.hn/wp-content/uploads/2026/12/Bukele-insiste-a-las-pandillas-en-Haiti-en-que-_pueden-huir-pero-no-esconderse_-La-Tribuna.webp",
+        "credito": "La Tribuna"
+      },
       "trasfondo": {
         "como": "En julio de 2026 su partido reformó la Constitución para permitirle otro periodo, y en diciembre de 2025 Bukele dijo estar abierto a gobernar diez años más. A inicios de diciembre anunció la toma de una central eléctrica y un cuartel en Haití; el 11 dijo a las pandillas de allá que \"pueden huir, pero no esconderse\".",
         "implica": "Su modelo de seguridad, con juicios masivos a pandilleros, es popular en El Salvador y se exporta como ejemplo en la región, México incluido. Los críticos lo ven como una concentración de poder sin contrapesos.",
         "puntos": [
-          {"quien": "Bukele y su partido", "dice": "El apoyo popular justifica seguir en el cargo."},
-          {"quien": "Críticos y organizaciones de derechos humanos", "dice": "La reelección indefinida y los juicios masivos debilitan la democracia."}
+          {
+            "quien": "Bukele y su partido",
+            "dice": "El apoyo popular justifica seguir en el cargo."
+          },
+          {
+            "quien": "Críticos y organizaciones de derechos humanos",
+            "dice": "La reelección indefinida y los juicios masivos debilitan la democracia."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "La Tribuna", "url": "https://www.latribuna.hn/2026/12/11/bukele-insiste-a-las-pandillas-en-haiti-en-que-pueden-huir-pero-no-esconderse/"},
-        {"nombre": "Prensa Libre", "url": "https://www.prensalibre.com/tema/el-salvador/"},
-        {"nombre": "WTOP (AP)", "url": "https://wtop.com/national/2026/07/el-salvadors-ruling-party-clears-the-way-for-bukeles-3rd-term/"}
+        {
+          "nombre": "La Tribuna",
+          "url": "https://www.latribuna.hn/2026/12/11/bukele-insiste-a-las-pandillas-en-haiti-en-que-pueden-huir-pero-no-esconderse/"
+        },
+        {
+          "nombre": "Prensa Libre",
+          "url": "https://www.prensalibre.com/tema/el-salvador/"
+        },
+        {
+          "nombre": "WTOP (AP)",
+          "url": "https://wtop.com/national/2026/07/el-salvadors-ruling-party-clears-the-way-for-bukeles-3rd-term/"
+        }
       ]
     },
     {
@@ -294,19 +509,38 @@
       "lat": 19.4,
       "lon": -99.1,
       "foto": null,
-      "cifra": {"valor": "19.87", "unidad": "pesos por dólar", "fecha": "16 dic 2026"},
+      "cifra": {
+        "valor": "19.87",
+        "unidad": "pesos por dólar",
+        "fecha": "16 dic 2026"
+      },
       "trasfondo": {
         "como": "Banxico bajó su tasa a 7.00% en diciembre de 2025 y pausó los recortes en febrero de 2026. Jonathan Heath, el miembro de la junta que más votaba por no recortar, deja su lugar, y la presidenta aún no decide quién lo sustituye.",
         "implica": "Quien llegue puede inclinar a Banxico a bajar o subir tasas, y eso mueve créditos, ahorro y el precio del dólar. BBVA Research publicó el 15 de diciembre que Banxico debería dejar atrás su inclinación a recortar.",
         "puntos": [
-          {"quien": "BBVA Research", "dice": "Banxico debería ser más cauto con los recortes."},
-          {"quien": "Gobierno de México", "dice": "Aún no hay nombre para la junta de Banxico."}
+          {
+            "quien": "BBVA Research",
+            "dice": "Banxico debería ser más cauto con los recortes."
+          },
+          {
+            "quien": "Gobierno de México",
+            "dice": "Aún no hay nombre para la junta de Banxico."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "Uno TV", "url": "https://www.unotv.com/dolar-hoy/el-dolar-inicia-la-jornada-en-19-87-pesos-conoce-su-precio-este-16-de-diciembre/"},
-        {"nombre": "BBVA Research", "url": "https://www.bbvaresearch.com/publicaciones/mexico-banxico-deberia-dejar-atras-su-sesgo-dovish/"},
-        {"nombre": "Imagen del Golfo", "url": "https://imagendelgolfo.mx/liveblogs/lo-mejor-de-la-conferencia-mananera-de-claudia-sheinbaum-hoy-17-de-diciembre-lb202612170001.html"}
+        {
+          "nombre": "Uno TV",
+          "url": "https://www.unotv.com/dolar-hoy/el-dolar-inicia-la-jornada-en-19-87-pesos-conoce-su-precio-este-16-de-diciembre/"
+        },
+        {
+          "nombre": "BBVA Research",
+          "url": "https://www.bbvaresearch.com/publicaciones/mexico-banxico-deberia-dejar-atras-su-sesgo-dovish/"
+        },
+        {
+          "nombre": "Imagen del Golfo",
+          "url": "https://imagendelgolfo.mx/liveblogs/lo-mejor-de-la-conferencia-mananera-de-claudia-sheinbaum-hoy-17-de-diciembre-lb202612170001.html"
+        }
       ]
     },
     {
@@ -320,18 +554,33 @@
       "lugar": "Los Ángeles",
       "lat": 34.0,
       "lon": -118.2,
-      "foto": {"url": "https://gamesbeat.com/wp-content/uploads/2026/11/GTAVI-16.jpg", "credito": "Rockstar Games vía GamesBeat"},
+      "foto": {
+        "url": "https://gamesbeat.com/wp-content/uploads/2026/11/GTAVI-16.jpg",
+        "credito": "Rockstar Games vía GamesBeat"
+      },
       "trasfondo": {
         "como": "La ceremonia fue el 10 de diciembre en el Peacock Theater. GTA 6 salió en noviembre de 2026 tras años de espera. Dirección de Arte se la llevó el remake de Zelda: Ocarina of Time.",
         "implica": "Confirma a GTA 6 como el juego del año en ventas y crítica, y mantiene alto el interés por su contenido en redes. En la misma gala se anunció un remaster de The Simpsons: Hit & Run.",
         "puntos": [
-          {"quien": "Otros ganadores", "dice": "The Blood of Dawnwalker (mejor RPG), Phantom Blade Zero (acción) y Mina the Hollower (independiente)."}
+          {
+            "quien": "Otros ganadores",
+            "dice": "The Blood of Dawnwalker (mejor RPG), Phantom Blade Zero (acción) y Mina the Hollower (independiente)."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "VGC", "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"},
-        {"nombre": "NPR", "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"},
-        {"nombre": "GamesBeat", "url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/"}
+        {
+          "nombre": "VGC",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
+        },
+        {
+          "nombre": "NPR",
+          "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
+        },
+        {
+          "nombre": "GamesBeat",
+          "url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/"
+        }
       ]
     },
     {
@@ -345,19 +594,37 @@
       "lugar": "Cines de todo el mundo",
       "lat": 34.1,
       "lon": -118.3,
-      "foto": {"url": "https://d.latintimes.com/en/full/596042/dune-part-three-uk-premiere-london.jpg", "credito": "Latin Times (estreno de Dune 3 en Londres)"},
+      "foto": {
+        "url": "https://d.latintimes.com/en/full/596042/dune-part-three-uk-premiere-london.jpg",
+        "credito": "Latin Times (estreno de Dune 3 en Londres)"
+      },
       "trasfondo": {
         "como": "Warner eligió la fecha para Dune 3 desde 2024. Disney movió Avengers: Doomsday desde mayo a esta misma fecha porque necesitaba más tiempo. Dune se quedó con las salas IMAX el fin de semana de estreno.",
         "implica": "Las preventas favorecen a Avengers por unas cinco veces. Se espera que Doomsday gane el fin de semana con holgura y que Dune tenga mejor calificación del público.",
         "puntos": [
-          {"quien": "BoxOfficePro", "dice": "Calcula de 370 a 400 millones en EE. UU. para Doomsday y de 85 a 100 para Dune."},
-          {"quien": "Otras proyecciones", "dice": "Más conservadoras: unos 300 millones en EE. UU. para Doomsday y 90 para Dune."}
+          {
+            "quien": "BoxOfficePro",
+            "dice": "Calcula de 370 a 400 millones en EE. UU. para Doomsday y de 85 a 100 para Dune."
+          },
+          {
+            "quien": "Otras proyecciones",
+            "dice": "Más conservadoras: unos 300 millones en EE. UU. para Doomsday y 90 para Dune."
+          }
         ]
       },
       "fuentes": [
-        {"nombre": "BoxOfficePro", "url": "https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"},
-        {"nombre": "Business Today", "url": "https://www.businesstoday.com.my/2026/12/16/avengers-doomsday-and-dune-part-three-are-set-for-a-major-box-office-showdown/"},
-        {"nombre": "Latin Times", "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"}
+        {
+          "nombre": "BoxOfficePro",
+          "url": "https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+        },
+        {
+          "nombre": "Business Today",
+          "url": "https://www.businesstoday.com.my/2026/12/16/avengers-doomsday-and-dune-part-three-are-set-for-a-major-box-office-showdown/"
+        },
+        {
+          "nombre": "Latin Times",
+          "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
+        }
       ]
     }
   ]

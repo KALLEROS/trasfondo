@@ -39,7 +39,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;strok
 .barra > *{pointer-events:auto}
 .barra-fila{display:flex;justify-content:space-between;align-items:baseline;padding:0 16px 8px}
 .marca{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:.06em;text-transform:uppercase}
-.edicion{font-size:12px;color:var(--gris);font-variant-numeric:tabular-nums}
+.edicion{font-size:12px;color:#C9CED6;font-variant-numeric:tabular-nums;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 .filtros{display:flex;gap:6px;overflow-x:auto;padding:0 16px;scrollbar-width:none}
 .filtros::-webkit-scrollbar{display:none}
 .filtro{flex:none;font-size:13px;font-weight:600;padding:6px 12px;min-height:32px;border-radius:999px;border:1px solid rgba(243,242,239,.22);background:rgba(10,10,11,.35);color:var(--hueso);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .18s,color .18s,border-color .18s}
@@ -56,7 +56,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;strok
 .nota-cifra small{display:block;font-size:20px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);margin-top:10px}
 .nota-codigo{font-family:var(--display);font-weight:700;font-size:min(30vw,150px);letter-spacing:.02em;color:var(--pizarra);margin-top:-18vh}
 .nota-velo{position:absolute;inset:auto 0 0;height:72%;background:linear-gradient(rgba(10,10,11,0),rgba(10,10,11,.55) 38%,rgba(10,10,11,.94) 82%,var(--vacio))}
-.nota-velo-top{position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(rgba(10,10,11,.55),rgba(10,10,11,0))}
+.nota-velo-top{position:absolute;inset:0 0 auto;height:240px;background:linear-gradient(rgba(10,10,11,.78),rgba(10,10,11,.35) 55%,rgba(10,10,11,0))}
 
 .sellos{position:absolute;left:16px;top:calc(98px + var(--seguro-arriba));z-index:2;display:flex;gap:8px;align-items:center}
 .ojo-pill{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:5px 11px 5px 9px;border-radius:999px;border:1.5px solid rgba(243,242,239,.7);background:rgba(10,10,11,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.09em;text-transform:uppercase}
@@ -68,12 +68,18 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;strok
 .e-desarrollo{background:var(--dev)}
 .e-disputado{background:var(--dis)}
 .e-falso{background:var(--falso)}
-.posicion{position:absolute;right:16px;top:calc(102px + var(--seguro-arriba));z-index:2;font-size:12px;font-weight:600;color:var(--gris);font-variant-numeric:tabular-nums}
+.pista{position:absolute;right:5px;top:calc(150px + var(--seguro-arriba));height:120px;width:3px;border-radius:3px;background:rgba(243,242,239,.28);z-index:2;overflow:hidden}
+.pista i{position:absolute;left:0;right:0;border-radius:3px;background:var(--hueso)}
 
 .nota-texto{position:absolute;left:16px;right:84px;bottom:20px;z-index:2}
-.nota-seccion{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--arena)}
-.nota-titulo{font-size:clamp(22px,6.6vw,28px);line-height:1.12;font-weight:800;letter-spacing:-.012em;margin:6px 0 8px;text-wrap:balance}
-.nota-resumen{font-size:15px;line-height:1.42;color:#E3E2DE;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nota-fuente{font-size:13px;font-weight:700;color:var(--arena)}
+.nota-titulo{font-size:clamp(26px,6.9vw,30px);line-height:1.12;font-weight:800;letter-spacing:-.012em;margin:6px 0 8px;text-wrap:balance}
+.nota-resumen{font-size:15px;line-height:1.42;color:#E3E2DE;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.nota-resumen.abierto{display:block;-webkit-line-clamp:unset}
+.credito{display:block;margin-top:2px}
+.hoja-resumen{font-size:17px!important;line-height:1.5!important;color:var(--hueso)!important;margin-top:12px;font-weight:500}
+.nota.en-vista .sellos{animation:estampa .42s var(--sale)}
+@keyframes estampa{0%{transform:scale(1.35) rotate(-4deg);opacity:0}60%{transform:scale(.96) rotate(0);opacity:1}100%{transform:none}}
 .nota-meta{font-size:12px;color:var(--gris);margin-top:8px}
 .nota-leer{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--arena);color:var(--vacio);font-weight:800;font-size:15px;box-shadow:0 4px 16px rgba(0,0,0,.35);transition:transform .15s var(--sale),background .15s}
 .nota-leer svg{width:20px;height:20px;stroke-width:2}
@@ -83,7 +89,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;strok
 .riel button{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:60px;min-height:56px;justify-content:center;font-size:11px;font-weight:600;color:var(--hueso);text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .riel svg{width:30px;height:30px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.5));transition:transform .2s var(--sale)}
 .riel button[aria-pressed="true"] svg{fill:var(--hueso)}
-.riel button[aria-pressed="true"].sirve svg{fill:var(--ok);stroke:var(--ok)}
+.riel button[aria-pressed="true"].sirve svg{fill:var(--hueso);stroke:var(--hueso)}
 .riel button:active svg{transform:scale(.88)}
 
 .nota-final{display:flex;flex-direction:column;justify-content:center;padding:0 28px;background:var(--vacio)}

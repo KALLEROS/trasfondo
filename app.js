@@ -56,26 +56,31 @@ function htmlNota(n, i, total) {
   if (n.cifra) {
     fondo = `<div class="nota-sin-foto"><div class="nota-cifra">${esc(n.cifra.valor)}<small>${esc(n.cifra.unidad)}</small></div></div>`;
   } else if (n.foto) {
-    fondo = `<img class="nota-foto" src="${esc(n.foto.url)}" alt="" referrerpolicy="no-referrer" ${i > 1 ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`;
+    const foco = n.foto.foco ? ` style="object-position:${esc(n.foto.foco)}"` : "";
+    fondo = `<img class="nota-foto" src="${esc(n.foto.url)}" alt="" referrerpolicy="no-referrer"${foco} ${i > 1 ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`;
   } else {
     fondo = `<div class="nota-sin-foto"><div class="nota-codigo">${esc(n.id.toUpperCase())}</div></div>`;
   }
-  const credito = n.foto ? ` · Foto: ${esc(n.foto.credito)}` : "";
+  const credito = n.foto ? `<span class="credito">Foto: ${esc(n.foto.credito)}</span>` : "";
   const g = guardado.has(n.id);
   const s = gustos[n.id] === 1;
+  const verOjo = n.ojo && (n.ojoVisible || n.estado !== "confirmado");
+  const nombres = n.fuentes.map((f) => f.nombre);
+  const segun = nombres.length > 2 ? `${nombres.slice(0, 2).join(", ")} y ${nombres.length - 2} más` : nombres.join(" y ");
+  const cuando = (n.contexto ? "Contexto · " : "") + fechaCorta(n.fecha);
   return `<article class="nota" id="${esc(n.id)}" data-id="${esc(n.id)}" aria-roledescription="noticia" aria-label="${i + 1} de ${total}: ${esc(n.titulo)}">
     ${fondo}
     <div class="nota-velo-top"></div><div class="nota-velo"></div>
     <div class="sellos">
       <button type="button" class="sello e-${n.estado}" data-accion="trasfondo" aria-label="Estado: ${ESTADOS[n.estado]}. Ver trasfondo">${ESTADOS[n.estado]}</button>
-      ${n.ojo ? `<button type="button" class="ojo-pill" data-accion="trasfondo" aria-label="Ojo: esta noticia tiene un matiz. Ver trasfondo">${icono("ojo")}Ojo</button>` : ""}
+      ${verOjo ? `<button type="button" class="ojo-pill" data-accion="trasfondo" aria-label="Ojo: esta noticia tiene un matiz. Ver trasfondo">${icono("ojo")}Ojo</button>` : ""}
     </div>
-    <span class="posicion">${i + 1} / ${total}</span>
+    <div class="pista" aria-hidden="true"><i style="top:${((i / total) * 100).toFixed(2)}%;height:${(100 / total).toFixed(2)}%"></i></div>
     <div class="nota-texto">
-      <div class="nota-seccion">${esc(seccion)}</div>
+      <div class="nota-fuente">Según ${esc(segun)}</div>
       <h2 class="nota-titulo">${esc(n.titulo)}</h2>
-      <p class="nota-resumen">${esc(n.resumen)}</p>
-      <div class="nota-meta">${esc(n.lugar)} · ${fechaCorta(n.fecha)}${credito}</div>
+      <p class="nota-resumen" data-accion="expandir">${esc(n.resumen)}</p>
+      <div class="nota-meta">${esc(seccion)} · ${esc(n.lugar)} · ${cuando}${credito}</div>
       <button type="button" class="nota-leer" data-accion="trasfondo">${icono("capas")}Ver trasfondo</button>
     </div>
     <div class="riel">
@@ -168,7 +173,8 @@ function abrirTrasfondo(id) {
   $("#hoja-cuerpo").innerHTML = `
     <span class="sello e-${n.estado}">${ESTADOS[n.estado]}</span>
     <h2 id="hoja-titulo">${esc(n.titulo)}</h2>
-    <div class="lugar">${esc(estado.edicion.secciones[n.seccion])} · ${esc(n.lugar)} · ${fechaCorta(n.fecha)}</div>
+    <div class="lugar">${esc(estado.edicion.secciones[n.seccion])} · ${esc(n.lugar)} · ${n.contexto ? "Contexto · " : ""}${fechaCorta(n.fecha)}</div>
+    <p class="hoja-resumen">${esc(n.resumen)}</p>
     ${n.ojo ? `<div class="ojo e-${n.estado}">${icono("ojo")}<p>${esc(n.ojo)}</p></div>` : ""}
     <h3>Cómo se llegó aquí</h3><p>${esc(t.como)}</p>
     <h3>Qué implica</h3><p>${esc(t.implica)}</p>
@@ -274,6 +280,8 @@ function mostrarVista(v) {
 /* ---------- Eventos ---------- */
 function conectar() {
   document.addEventListener("click", (e) => {
+    const resumen = e.target.closest(".nota-resumen");
+    if (resumen) { resumen.classList.toggle("abierto"); return; }
     const b = e.target.closest("button");
     if (!b) return;
     if (b.dataset.filtro) {
@@ -299,6 +307,8 @@ function conectar() {
 
   const obs = new IntersectionObserver((entradas) => {
     entradas.forEach((en) => {
+      // El sello "se estampa" cada vez que una noticia entra a la pantalla.
+      en.target.classList.toggle("en-vista", en.isIntersecting);
       if (en.isIntersecting && en.target.dataset.id) {
         estado.activa = en.target.dataset.id;
         history.replaceState(null, "", `#${en.target.dataset.id}`);
