@@ -1,17 +1,20 @@
-# Trasfondo, fase 2: cada 30 minutos junta titulares, sismos y dólar
-# (scripts/titulares.py) y vuelve a publicar la app en GitHub Pages.
-# También corre cuando se sube un cambio, y a mano desde la pestaña Actions.
+# Trasfondo: publica la app en GitHub Pages.
+# - Fase 2: cada 30 minutos junta titulares, sismos y dólar (scripts/titulares.py)
+#   y los deja también en la rama datos-vivo para que el agente los lea.
+# - Fase 3: el agente editor sube cada edición a la rama claude/ediciones;
+#   aquí se publica la más nueva entre esa rama y main.
+# Corre cada 30 min, cuando se sube algo a main o a claude/ediciones, y a mano.
 name: Al minuto
 
 on:
   schedule:
     - cron: "*/30 * * * *"
   push:
-    branches: [main]
+    branches: [main, claude/ediciones]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,9 +31,43 @@ jobs:
       url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Juntar titulares, sismos y dólar
         run: python3 scripts/titulares.py
+
+      - name: Dejar los titulares en la rama datos-vivo (para el agente)
+        run: |
+          tmp=$(mktemp -d)
+          cp data/vivo.json "$tmp/"
+          cd "$tmp"
+          git init -q -b datos-vivo
+          git add vivo.json
+          git -c user.name="trasfondo-bot" -c user.email="actions@users.noreply.github.com" commit -q -m "Titulares $(date -u +%FT%RZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" datos-vivo
+
+      - name: Usar la edición más nueva (agente o main)
+        run: |
+          if git fetch -q origin claude/ediciones 2>/dev/null; then
+            git show FETCH_HEAD:data/edicion.json > /tmp/agente.json || exit 0
+            python3 - <<'EOF'
+          import json, shutil, sys
+          from datetime import datetime
+          sys.path.insert(0, "scripts")
+          from validar_edicion import problemas_de
+          a = json.load(open("/tmp/agente.json", encoding="utf-8"))
+          m = json.load(open("data/edicion.json", encoding="utf-8"))
+          if datetime.fromisoformat(a["edicion"]) <= datetime.fromisoformat(m["edicion"]):
+              print("Se queda la edición de main:", m["edicion"])
+          elif problemas_de(a):
+              print("La edición del agente NO pasa la revisión; se queda la de main:", problemas_de(a)[:5])
+          else:
+              shutil.copy("/tmp/agente.json", "data/edicion.json")
+              print("Se publica la edición del agente:", a["edicion"])
+          EOF
+          fi
 
       - uses: actions/configure-pages@v5
 
