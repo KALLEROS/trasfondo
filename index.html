@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0B">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Noticiero personal: lo que mueve al mundo, con trasfondo y qué tan cierto es.">
+<title>Trasfondo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icono-180.png">
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/antonio-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-guardar" viewBox="0 0 24 24"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></symbol>
+  <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M21 3.5 10.5 13.5M21 3.5l-6.5 17-4-7-7-4z"/></symbol>
+  <symbol id="i-sirve" viewBox="0 0 24 24"><path d="M7.5 10.5v10h-4v-10zM7.5 10.5l4.5-7c1.7 0 2.7 1.2 2.4 2.9l-.7 3.6h5.4c1.3 0 2.2 1.2 1.9 2.4l-1.8 6.8c-.3 1-1.2 1.8-2.3 1.8H7.5"/></symbol>
+  <symbol id="i-capas" viewBox="0 0 24 24"><path d="M12 3.5 21 8l-9 4.5L3 8zM3 12.5l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></symbol>
+  <symbol id="i-hoy" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 9h6M9 13h6"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></symbol>
+  <symbol id="i-ojo" viewBox="0 0 24 24"><path d="M12 4 21.5 20h-19z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-enlace" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5 11 13M17 13.5v5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5"/></symbol>
+</svg>
+
+<header class="barra" id="barra">
+  <div class="barra-fila">
+    <span class="marca">Trasfondo</span>
+    <span class="edicion" id="edicion"></span>
+  </div>
+  <nav class="filtros" id="filtros" aria-label="Secciones"></nav>
+</header>
+
+<main id="vista-hoy" class="feed" tabindex="-1" aria-label="Noticias de hoy"></main>
+
+<section id="vista-mapa" class="panel" hidden aria-label="Mapa del mundo">
+  <div class="panel-cuerpo">
+    <h1 class="panel-titulo">Dónde está pasando</h1>
+    <div class="indicadores" id="indicadores"></div>
+    <div class="mapa" id="mapa">
+      <div class="mapa-lamina" id="mapa-lamina">
+        <canvas id="mapa-lienzo" aria-hidden="true"></canvas>
+        <div class="mapa-marcas" id="mapa-marcas"></div>
+      </div>
+    </div>
+    <p class="mapa-nota">Desliza el mapa a los lados. Toca un punto para ver su noticia.</p>
+    <ul class="lista" id="lista-mapa"></ul>
+  </div>
+</section>
+
+<section id="vista-guardado" class="panel" hidden aria-label="Guardado">
+  <div class="panel-cuerpo">
+    <h1 class="panel-titulo">Guardado</h1>
+    <ul class="lista" id="lista-guardado"></ul>
+  </div>
+</section>
+
+<nav class="tabs" aria-label="Vistas">
+  <button type="button" class="tab" data-vista="hoy" aria-current="page"><svg><use href="#i-hoy"/></svg><span>Hoy</span></button>
+  <button type="button" class="tab" data-vista="mapa"><svg><use href="#i-mapa"/></svg><span>Mapa</span></button>
+  <button type="button" class="tab" data-vista="guardado"><svg><use href="#i-guardar"/></svg><span>Guardado</span></button>
+</nav>
+
+<dialog class="hoja" id="hoja" aria-labelledby="hoja-titulo">
+  <div class="hoja-asa" aria-hidden="true"></div>
+  <button type="button" class="hoja-cerrar" id="hoja-cerrar" aria-label="Cerrar trasfondo"><svg><use href="#i-cerrar"/></svg></button>
+  <div class="hoja-cuerpo" id="hoja-cuerpo"></div>
+</dialog>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

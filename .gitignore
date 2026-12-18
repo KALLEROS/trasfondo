@@ -1,0 +1,7 @@
+.claude/settings.local.json
+.impeccable/config.local.json
+Thumbs.db
+.DS_Store
+.impeccable/review/
+.impeccable/reference/
+.impeccable/hook.cache.json
