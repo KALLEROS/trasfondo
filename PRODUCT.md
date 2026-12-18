@@ -12,7 +12,7 @@ delegated: PWA estática (HTML, CSS y JavaScript sin framework, `manifest.webman
 
 ## Users
 
-Una sola persona: el dueño, en México, de habla hispana. Lo lee en su teléfono en ratos sueltos del día y de la noche (también trabaja de noche en un bar). Quiere estar al día de lo que mueve al mundo sin ver diez canales, y entender el trasfondo, no solo el titular.
+Una sola persona: el dueño, en México, de habla hispana. Lo lee en su teléfono en ratos sueltos del día y de la noche. Quiere estar al día de lo que mueve al mundo sin ver diez canales, y entender el trasfondo, no solo el titular.
 
 ## Product Purpose
 
@@ -33,13 +33,13 @@ Referencias que ya consume: los canales de YouTube Wefre News y Benjamín Corder
 - Funciones confirmadas: mapa mundial, indicadores, alertas push para lo urgente, resumen diario en audio, compartir en WhatsApp/Instagram, guardar y calificar.
 - Motor mixto: titulares cada 30 min gratis; trasfondo con IA 3 veces al día (7:00, 14:00 y 21:00, hora de CDMX).
 - X: sin API de pago; entra por un buzón (compartir desde la app de X) o por revisión a petición.
-- Uso personal, no comercial. Repositorio privado.
+- Uso personal, no comercial. Repositorio público en GitHub, publicado con GitHub Pages (decisión del dueño, 18 dic 2026).
 - Las fotos son reales, de la fuente y con crédito; nunca generadas con IA.
 - La sección de bolsa informa, no recomienda inversiones.
 
 ## Brand Commitments
 
-Nombre de trabajo: "Trasfondo" (propuesto, no confirmado). Estilo elegido por el dueño: "centro de mando": mapa mundial al frente, indicadores y secciones como paneles. Español de México, directo y sin jerga.
+Nombre de trabajo: "Trasfondo" (propuesto, no confirmado). Estilo elegido por el dueño: "Como Reels" (feed vertical, una noticia por pantalla; antes había elegido "centro de mando"). Español de México, directo y sin jerga.
 
 ## Evidence on Hand
 
