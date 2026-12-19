@@ -1,0 +1,1328 @@
+{
+ "actualizado": "2026-12-19T12:07-06:00",
+ "nota": "Titulares tal como los publican las fuentes. Todavía sin trasfondo ni verificación de Trasfondo.",
+ "dolar": {
+  "valor": 19.99,
+  "fecha": "2026-12-18",
+  "fuente": "Banco Central Europeo (vía Frankfurter)"
+ },
+ "sismos": [
+  {
+   "mag": 5.7,
+   "lugar": "252 km SE of Masohi, Indonesia",
+   "lat": -5.06,
+   "lon": 130.42,
+   "prof_km": 10,
+   "fecha": "2026-12-19T06:03+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": "green"
+  },
+  {
+   "mag": 5.6,
+   "lugar": "244 km N of Saipan, Northern Mariana Islands",
+   "lat": 17.41,
+   "lon": 145.96,
+   "prof_km": 113,
+   "fecha": "2026-12-18T22:28+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": "green"
+  },
+  {
+   "mag": 5.5,
+   "lugar": "56 km S of Champerico, Guatemala",
+   "lat": 13.78,
+   "lon": -91.91,
+   "prof_km": 35,
+   "fecha": "2026-12-19T04:56+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": "green"
+  },
+  {
+   "mag": 5.5,
+   "lugar": "central Mid-Atlantic Ridge",
+   "lat": 0.78,
+   "lon": -26.54,
+   "prof_km": 10,
+   "fecha": "2026-12-18T19:42+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": "green"
+  },
+  {
+   "mag": 5.3,
+   "lugar": "45 km SSE of Champerico, Guatemala",
+   "lat": 13.89,
+   "lon": -91.82,
+   "prof_km": 35,
+   "fecha": "2026-12-19T04:12+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 5.1,
+   "lugar": "100 km W of El Aguilar, Argentina",
+   "lat": -23.19,
+   "lon": -66.67,
+   "prof_km": 203,
+   "fecha": "2026-12-18T22:38+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 5,
+   "lugar": "central Mid-Atlantic Ridge",
+   "lat": 1.07,
+   "lon": -26.43,
+   "prof_km": 10,
+   "fecha": "2026-12-18T23:00+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 5,
+   "lugar": "57 km WSW of Puerto Madero, Mexico",
+   "lat": 14.55,
+   "lon": -92.93,
+   "prof_km": 86,
+   "fecha": "2026-12-18T22:11+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.9,
+   "lugar": "294 km E of Levuka, Fiji",
+   "lat": -18.11,
+   "lon": -177.9,
+   "prof_km": 525,
+   "fecha": "2026-12-19T14:43+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.9,
+   "lugar": "17 km WSW of Charikar, Afghanistan",
+   "lat": 34.95,
+   "lon": 69.0,
+   "prof_km": 10,
+   "fecha": "2026-12-18T23:21+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.6,
+   "lugar": "43 km SE of Astypálaia, Greece",
+   "lat": 36.28,
+   "lon": 26.7,
+   "prof_km": 128,
+   "fecha": "2026-12-19T08:30+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.6,
+   "lugar": "16 km S of Nyaungdon, Burma (Myanmar)",
+   "lat": 16.9,
+   "lon": 95.66,
+   "prof_km": 10,
+   "fecha": "2026-12-19T04:00+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.6,
+   "lugar": "117 km SSW of Labuan, Indonesia",
+   "lat": -7.36,
+   "lon": 105.42,
+   "prof_km": 18,
+   "fecha": "2026-12-18T20:02+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "45 km S of Jurm, Afghanistan",
+   "lat": 36.46,
+   "lon": 70.89,
+   "prof_km": 211,
+   "fecha": "2026-12-19T14:13+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "170 km ESE of Kimbe, Papua New Guinea",
+   "lat": -6.18,
+   "lon": 151.54,
+   "prof_km": 10,
+   "fecha": "2026-12-19T08:22+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "44 km SSE of Champerico, Guatemala",
+   "lat": 13.95,
+   "lon": -91.7,
+   "prof_km": 35,
+   "fecha": "2026-12-19T05:42+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "123 km SW of Puerto Madero, Mexico",
+   "lat": 13.93,
+   "lon": -93.22,
+   "prof_km": 10,
+   "fecha": "2026-12-18T22:05+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.2,
+   "lugar": "132 km al SUROESTE de HUIXTLA, CHIS",
+   "lat": 14.316,
+   "lon": -93.356,
+   "prof_km": null,
+   "fecha": "2026-12-19T15:31+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.316&longitud=-93.356&prf=10.0 km&ma=4.2&fecha=2026-12-19&hora=09:31:24&loc=132 km al SUROESTE de  HUIXTLA, CHIS&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.1,
+   "lugar": "119 km al SUROESTE de CD HIDALGO, CHIS",
+   "lat": 13.946,
+   "lon": -92.965,
+   "prof_km": null,
+   "fecha": "2026-12-19T12:22+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=13.946&longitud=-92.965&prf=10.0 km&ma=4.1&fecha=2026-12-19&hora=06:22:04&loc=119 km al SUROESTE de  CD HIDALGO, CHIS&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.1,
+   "lugar": "135 km al SUROESTE de HUIXTLA, CHIS",
+   "lat": 14.313,
+   "lon": -93.386,
+   "prof_km": null,
+   "fecha": "2026-12-19T09:36+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.313&longitud=-93.386&prf=10.0 km&ma=4.1&fecha=2026-12-19&hora=03:36:42&loc=135 km al SUROESTE de  HUIXTLA, CHIS&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.0,
+   "lugar": "123 km al SUROESTE de HUIXTLA, CHIS",
+   "lat": 14.351,
+   "lon": -93.272,
+   "prof_km": null,
+   "fecha": "2026-12-19T09:20+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.351&longitud=-93.272&prf=10.0 km&ma=4.0&fecha=2026-12-19&hora=03:20:11&loc=123 km al SUROESTE de  HUIXTLA, CHIS&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  }
+ ],
+ "titulares": [
+  {
+   "seccion": "ia",
+   "titulo": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
+   "enlace": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
+   "fuente": "Xataka",
+   "idioma": "es",
+   "fecha": "2026-12-19T18:01+00:00",
+   "foto": "https://i.blogs.es/f9d775/pyramides_d-abousir/1024_2000.jpeg"
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina",
+   "enlace": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
+   "fuente": "Genbeta",
+   "idioma": "es",
+   "fecha": "2026-12-19T18:01+00:00",
+   "foto": "https://i.blogs.es/ff140a/reforma-bano/1024_2000.jpeg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Irán afirma que cuatro petroleros explotaron tras chocar contra minas en el estrecho de Ormuz",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnVhTkJzenJxemZld1Z1dmxydVUxdmZ6MG05ZDZid3FMM1RZZjduWGhsSkc4bV9LUjJzSnduVVBra3RBdlRFRlZwYWVnaU1peWpOWUVQSGNwMkJTN2tRYXRfdTQzR0tLQ09BWmVfcUw2VnFELXBFaWhkMDhuSFQ2ZXlrVzFvZE1IMHFlYjBNMFhWU3htMmluMnNvdFAtc05WdzI3TDZodzRvU25vam5wb3BlQ1RVMTVjMlQ0d2VCTU5Ha1NzUU1B0gHMAUFVX3lxTE1GWldKUTdycllZNGRhTDdmWUNybmRybWZhN1V2ZUZUUGZTbHNCbGlHakhuMFRPSG82d2hxVV95WXBjRVJEX2Nnbk92RlhFbElKcjBzX29IbWFmRzJaV3lxMFhlUFF4N1JtREEwcUF1c3ZURjQ5cVcwX2EwWEJHUG9UV2ROV1ZoRG03S01UM19JZmFoN3dyQnJIUXlSZE96S1Q0THhkZnBNemZva2gxdzhkbVR0bWNtTFRqaW1pSEU3Y0J0ZUMyWWhJaWNIeA?oc=5",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "La caída del peso mexicano: cómo el dólar y los mercados globales lo llevaron a mínimos históricos",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWUp5bmFsNDlUek5MM1hFd3c5RWQweEh1N0VzOWZoQlhRVXh0d1ljQXhDbXJNbGpaV2JlR3hpUmlhR3BNazdFT1lVSHdfaTZPRm5fTHFIY0lBT2pkbXBnREFjYktqaHdOLUlFWjJST2I0LUJnb1pXcjJldW5xMFFwQUkwRjh6M1JUWVRmUTJidVVsa3BYMnViMy1mOWZXUGRLcGZsU21uOHNmRnpvRW5WVjV0dkxYSjU1ZWg1aW1zdjV6TjFBY282eUpMTHFDZURMTkRxa0x4dUxDZU90OHJfWmUwRWc?oc=5",
+   "fuente": "Revista GENTE",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Las bombas y las rentas congeladas",
+   "enlace": "https://www.eleconomista.com.mx/opinion/bombas-rentas-congeladas-20261219-849866.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:55+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "‘No destruyó ninguna familia’: Empresario relacionado con Belinda aclara rumores de supuesta infidelidad",
+   "enlace": "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/santiago-campos-empresario-relacionado-con-belinda-aclara-rumores-de-supuesta-infidelidad/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:55+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/q1AqvhTYOyimUY-AuDcgrutRBM4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HMXQAGT5TZBBJCSHRXD774F7XQ.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Manchester City vence 2-1 al Hull con un doblete de Haaland",
+   "enlace": "https://www.eleconomista.com.mx/deportes/manchester-city-vence-2-1-hull-doblete-haaland-20261219-849864.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:53+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/19/6b26c3d3a70ae.jpeg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "2027: luces y sombras",
+   "enlace": "https://www.eleconomista.com.mx/opinion/2027-luces-sombras-20261219-849865.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:52+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Pizzaballa en Gaza por Navidad: Visitas y encuentros con toda la comunidad",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMTlvSk1TZ0JEMUFyVjFDc3J2c01LanJzYkk4ekFzdFRWTnV6TFVoZm4zRDRHa3l6SFY5VnZsQTF2VmJEcmRIdEl2RWo2a3Bic1k0aDMxemNWU2VjbkxPSWg3WGtlLUEycW9OQ0NFMnNhNk9KOHdCSndOeWthb3JhMmd1aGJNZnZUVFJyanhXYVZ4WkM4QXdFQ25HOEttSVZpdVdEVHdKUHdWUzVyMzg0X25acDQ3cDJ1TUpn?oc=5",
+   "fuente": "Vatican News",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:47+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Muerte de la canguro Paquita: Mauricio Kuri llama a regular el uso de pirotecnia en Querétaro",
+   "enlace": "https://www.elfinanciero.com.mx/estados/2026/12/19/muerte-de-la-canguro-paquita-mauricio-kuri-llama-a-regular-el-uso-de-pirotecnia-en-queretaro/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:47+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nEqdoXNejN08xgyEJd95Jr6UYsI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EJS5LVEG4RBKLBQCHSYRMBMQBI.png"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "¿México está preparado para El Niño?",
+   "enlace": "https://www.eleconomista.com.mx/opinion/mexico-preparado-nino-20261219-849863.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:43+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Mexicanos reclutados para la guerra entre Rusia y Ucrania: ¿qué se sabe de los 79 casos denunciados?",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdW12YVdRRE91ajZDX1ZCUm9FQU1DOFlZQjlsc0RxMTR6ZTJ6bDhIYm84cXpTWVhzeFhCay14SHFpLU5lVGVnR2hZRHVzYUdfLXV6RlA0bTNwU3RzTlBzZVB4RlNRRGZTUjZ2SVhmLWJmbkt5UDJFX0MxbUg1N0d6dG1QNmtheWY2dG5mZ3pDLW5SQUk?oc=5",
+   "fuente": "Yahoo",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:37+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "¿Y la austeridad? Lorena Cuéllar aumenta su sueldo 53%: ganará más de 171 mil pesos",
+   "enlace": "https://www.elfinanciero.com.mx/estados/2026/12/19/y-la-austeridad-lorena-cuellar-aumenta-su-sueldo-53-ganara-mas-de-171-mil-pesos/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:35+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/u6ApIdTtox7VtDrtGjl0DoTM00o=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QATSU4VDI5GBTG4TPGAQDPKRU4.jpg"
+  },
+  {
+   "seccion": "ia",
+   "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
+   "enlace": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
+   "fuente": "Xataka",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:31+00:00",
+   "foto": "https://i.blogs.es/363fc3/valdecarros-2024/1024_2000.jpeg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Rumania acusa a Rusia de ataques a tres buques en el mar Negro",
+   "enlace": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793?maca=spa-rss-sp-top-547-rdf",
+   "fuente": "DW",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Mujeres buscadoras: la lucha por encontrar a quienes faltan",
+   "enlace": "https://www.dw.com/es/mujeres-buscadoras-la-lucha-por-encontrar-a-quienes-faltan/a-80266847?maca=spa-rss-sp-top-547-rdf",
+   "fuente": "DW",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:29+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Trump advierte al líder de Corea del Sur que las tropas de EEUU se retirarán si no hay un acuerdo comercial",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTnI0VE9NckZkVHpiV0FIa3ZrSHVhRUM3UkRsSXB0b0pURG1qVHpGTDJsSXdhLV9NTFF3SHFsVDM5LWQyekRUYlJIM1h0eWhWa3Z4aEVnUzFBVXR1YTNxSFBMRXcyeFVqTzd2X0hmcFdYRFdZXzBJaWwwbkdHbmRrZ3JJYjcyZHB4elRDOFZzSWNjVFV6YWNnaHZXa2NYMUwxLWw4eFZRY3lhbnkzMlJ1UDBtODFZN1hjdFVIYTBQOHBEaUpxTVRJalVrVEhBUlk4?oc=5",
+   "fuente": "Univision",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:21+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "“Duerman bien en Navidad”: cofundador de Anthropic advierte que la IA cambiará todo en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjhBMWRpM3BNYWc5MHJFUnRQV1BiYWdqNExHOF9YSjRWOUdPbFBKT28xQ0RMQU5fVUFEbzRJbnNidXZ3NXg3SVNhTW14Nm9oTmlrX2RfVTZuWS1vdExVSmlVSk04RV9vVXdPNmIxMEU0a0JORWFLaWtQNVdNVmYtc1FvSEVNbzdJQ2t1Z0NkMUFRRmhQODJuRU1DZXd2Qmk4WTVpazNodUc5eUlVT3RfOFdSYThtbnQwWERwVWY2WDBRdUk1Mm1BOFFidlN2SHY5WkVuSERIcmtjbG1nck9leFNB?oc=5",
+   "fuente": "ViveUSA.mx",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:21+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Este juego cuenta con un 96% de críticas positivas y tienes 24 horas para conseguirlo gratis. El regalo de Epic Games es una joya de la ciencia ficción",
+   "enlace": "https://www.3djuegos.com/juegos/1000xresist/noticias/este-juego-cuenta-96-criticas-positivas-tienes-24-horas-para-conseguirlo-gratis-regalo-epic-games-joya-ciencia-ficcion",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:20+00:00",
+   "foto": "https://i.blogs.es/66a6cc/proyecto-nuevo-12-1-/1024_2000.jpeg"
+  },
+  {
+   "seccion": "ia",
+   "titulo": "OpenAI lanza aplicación de ChatGPT para Apple Watch con asistentes personales Dots",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS0FEOEdtVkxjNUdCdklia3A0d2d4WjBjSHVkeFpvUFNSR19ubGxIeTNlTEdZNThJU3NkV1RSUllSOWZqMHBqYWR6Z0ZyUkQ0YmNNX3RSdDczbmQxSnZhUnkxdmRPaHJVTWxPOTJJdzlJekR3SS1UcjhITFdCc2U4cDdKa0otU0Qwak1ucFdqRUV0VW54SWUxVlk0cTI1dFN3RkhpS0N5S1NHc3VEZHJ5bDV5ZnNhS0dkYzFqS1Y4b3LSAbQBQVVfeXFMTW16TWFaOE8zYlVZcXhiUV9uWi1xcTIzQjhuNUtVZzAxMHp5RS1QTmliS0pld1BNdFh0emx2c0ZESHNyT2VVX3lraVVrTlNORjlMeWxETExVMXRJX0xTYzhybl80SmhiOVg4ak9FRUI0Y2NUVTZCeVpvNjN4cDQ5cUV2UXBFQWp1S09raEN5ZTNLZEVSZkhVMURMZF93R2pkcENINU53RzFsUk1mRUdub3lRbkFV?oc=5",
+   "fuente": "eltiempomx.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Mientras en México usan la IA para vigilar a alumnos, en El Salvador Grok impartirá clases: así es el acuerdo entre Musk y Bukele",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnluWEFpekxUODNPS09BWndHWC1TTHZYWHJJejNOVjY0cTNTanhJZGZLLXhxVVc4X0hHd1RYWVg4eE8xRmFDc2d6TGY3a3NnLWEwU3d2MFpXRnpubExESTlYVmlWYUhXTkxXYXRvcFdIYnh2MTN0XzQtaTJrLXdQb2k0Q0lRMEN4MGdnRlp1SGhvbWttU2RkVmRTR3hQMzZHS2JFWXlGRVp6SkJNNThFT2hkb0R0bXktR1k1Ri0tVXZkSHp6UThlbndSV2Q?oc=5",
+   "fuente": "Xataka México",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Tres exinvestigadores de OpenAI juran que el informe sobre Hugging Face está incompleto",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVEtajJmb0RoSjM5M044MFROLXYzeUdhNEdtX1NJcUxhNGR6NGhRRlhrWEV1VERzWlgtZ0lRTTdJbE5RV3JyU2JMTWhVQWtnMVFzdWY2UnYwZWhIVS1GeTBuY3BjQkl1Rjh2VlJxN1FjR0tKbGpiblVsSXVwWGhWQUVqZFhIbGNLR3A2TnRsVmhoZS1wb2pmUU8xWlFaaFpfenc?oc=5",
+   "fuente": "Pasquale Pillitteri",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:13+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Irán amenaza a Estados Unidos con mayores pérdidas si Trump reanuda la guerra",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnkzYnU5aUF1OGhRQ2ZTQlhrYUUtZ0s1UnBjV1AwWnY2WlBQUEQydFVaakJYWTZjaTB6Nkc0SENmOVVjSDZnekpjV3Y2bDFBX0ZGV21fNFM0NTN5YkRzZDFGSW1SUVM0YWRRdElKT2xyS004UGc0dHA4UlpsUzRPT1NNdF9fYTROZDJzQXE4YUtORXQxaW9YanlSc1lXMlJrc29Hai1nbDJOYWpYdUZqWWFsalBfQdIBuwFBVV95cUxQYktMaF9POVVmRlR0bzVnbE94dzNLUWJkUTdQTHZyN2NTbXBlREY0VFM2cC1wVnpab2xQdXhGb2JUWWNmMV9FVEVvY1kwcHBrV21PcjZjS1FEcDdjSnp0b0hFV09oYy1oRUJxd25mM2RIT0htOENQcHZOdmR6eEZXVG9YdGJ6WnA2c3RtbndFbi1FeUtRUTJvR3kwTFRtNUdEdG1WZXZhUE00OUhIMEdScm1UUTFIUld2T2w4?oc=5",
+   "fuente": "Excélsior",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:07+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "¡Terremoto despierta al sur de California! Sismo sacude cerca de Los Ángeles HOY 19 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVBZOHkwSWZuMkhiako2N1NZdXRfMnVvTkJ4QTdhVHhrby1xU1FkZWVUbUJydS1wVGlkU3BvSGFFcUJ4WVBubFluOENFLVEyWHk5Nnd0RkVydXIzRWtoa1JfZVE4N2tBN29SWldMa0FienA3d0pwMGVTcjV3cnZFTUNIbTlaYVVMWE5aNW9Cb1pmQmduamFwbnFiZnZ4eTQ5TVdQanNmTXhLajNqWnU3Yjl1Vmh1YzNORVlBWTE1RnZyQ2EwZ2oyYWJzRW5USm9k?oc=5",
+   "fuente": "TV Azteca",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:07+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
+   "enlace": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
+   "fuente": "Expansión",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:07+00:00",
+   "foto": "https://cdn-3.expansion.mx/dims4/default/9bd9c61/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb0%2F6d%2Fe5b2909944908f988cc8d045d1e4%2Fley-de-rentas-justas-cdmx-efectos.jpg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Plenaria del Senado fue citada este domingo a las 8 de la noche para anunciar la votación de la reforma tributaria y ley de ajuste fiscal",
+   "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbGkwd1hMOEZTQUF2a3hmNmxvVUl2d3ZvRTJIem4yOWdZZlpXdzVuVXo0U0VyTU1QdVRPcHk2OHNyVW5kVnEtX0dNbjF2ZTJwYjc0UXRTdnpxcEtYRjZpV2l3MWhmOWxMYkZvOG1Kc2Q5dzZIWUd0OWhPTm96eGdCek1VbWQzRjBPSkdERGdtaXpTOE1CSlNGX1hSazdsSnVKZGVMOGVWbExrb05uUTQwZzhxY0VxMHNLcGdxaWpwWFk5QWRNXzBwc3Joa3ZsLWNYN0dyLWJqVlFxcHZxWHlRNVZqZEo2UW1OTURqdWR3ZVJaX1pjTzZfZUxJLXUzMWlRVUl1V0JmTFhTZW1USldZ0gGqAkFVX3lxTE83NEdxNGhDSjAyaXBEOUZrZDZsY0VGa0EwekNVZkJYZHV0TE51czhtZDRKMXFwVFppZVdHZXk2YzM3dUlDa19MMmtqUlNRZGQ0eUlLRFFRdWpHVTNnSWEyOG5LV2diSUQzcW5jcnVELWVqLWN0enNPXzRvel9WTU96V3Jqc2xybk0zajA3WU82ekJWb1BZdjBJMWZOUG1fcl9EeV8zZllpbThBVUhzaHFUU0d2RWV1S1Vxc0JhR19vWHdqTmxmdXFydGVXc25hWkNOeVNxNGFTNXZqQ012Wm5pY282eFk4bC1KSDdmUTZWNURXMkxzU2VRXzVRR05hZ1RZUThady1JSzdkYkZXX2VKZ3R1cXFBRGpaNUFPcGN0V2dGUENOemljaGc?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:05+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
+   "enlace": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
+   "fuente": "Xataka",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:01+00:00",
+   "foto": "https://i.blogs.es/b46942/xataka-opinion-ciudades-parques-tematicos-navidad/1024_2000.jpeg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "La última locura de los creadores de Vampire Survivors es un juego multijugador que puedes descargar gratis si te das prisa",
+   "enlace": "https://www.vidaextra.com/aventura-plataformas/ultima-locura-creadores-vampire-survivors-juego-multijugador-que-puedes-descargar-gratis-te-das-prisa",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:01+00:00",
+   "foto": "https://i.blogs.es/750f6b/vampire-party/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Skydance apuesta por los videojuegos: en marcha las adaptaciones de 'Halo' y 'Warcraft' al cine y la televisión",
+   "enlace": "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:01+00:00",
+   "foto": "https://i.blogs.es/789ccc/captura-de-pantalla-2026-12-19-a-las-17.46.07/1024_2000.jpeg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Últimas noticias | 19 diciembre 2026 - Tarde",
+   "enlace": "https://es.euronews.com/video/2026/12/19/ultimas-noticias-19-diciembre-2026-tarde",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Ubuntu ya se prepara para una amenaza que todavía no existe, pero preocupa a toda la industria",
+   "enlace": "https://hipertextual.com/seguridad/ubuntu-24-04-lts-criptografia-postcuantica/",
+   "fuente": "Hipertextual",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:00+00:00",
+   "foto": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/ubuntu-sudo.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Bolsa Mexicana sube 2.40% y rompe racha de dos semanas con pérdidas",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2JGYkJORVlpa2RDZHZqOWY4cnRnUk9vRWFtcTI3T0dyekdLbzlRdF9ZVllYNElFdkVDR3REczBWYTlOaWRKM2MxTzhudk9TeHJOdzUycEtLNnZTaldVaTV2Vl9QSXhQNFlMMy01Vkd1WnU0RzgyUTJ5YTM2SnEwbzZLWlVfU0lISERobGdDbXh1TGFIckVLVkR1OTh3OGJzNFdmaUpSRnI?oc=5",
+   "fuente": "Potosinoticias.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T17:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Ya es oficial: Entran en vigor nuevas reglas de Banxico para transferencias por celular, ya no se necesitará la CLABE",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSUtHZk40Ylk5RVFGR2lENS1BYy1iV2ZMVjdwQkxZYnVFTmRjWGJHbVVEcXBMczdjSEdhTW1TSmN2QlY3TE5hLXdfRlk3OHlycHRDVUtPd285NGw5ZWM0LW16U3pTUWxPeWNFUHVvUjNVYVo1akRPYk5DRTBaU1BRNTJCOGIzYk40djRJX3BKTUZaUzhVQzRWOVBacVJxbDJRWVZjai1kUFZDbVBaaUhWUmZpdVFYRmVPbkdXNG1BMlhhd2pqZHhrcHdTNUJBcVlKY1I4aHMzRm5tRnpzbnprcWRzN3Y3WlVyMkNkSHQxQmVWc1kw0gGPAkFVX3lxTE1YV1pjRnhsQmJ2TENFalRYNkxVb2RhZkxDWmtjSzdZVTg1WUJhbDA2Snl5R0hGb0t4TXhGOTlPdFdUYWsxRGJkYmxJYTlnejRWN2hHM1dNT25XNGl6MEJ4dmppQ1VjcUF3dU8xVURWQzExTE1TLTYweVpVVTdzdnluX2JjQzZsbElGMEJjMEpiemxsRjhFSEljZlp1alFJc0ZjLWFub3BNYXg5YmM2MUVYZlhnSVMyVXk0V0xpajJsXzdxYUd4V3VRdndPT2IyYUhwb19WV3pOTlZha0hKNmd0RG95UENwZl80TmlYNl9wUzJTUHZvTEZuaDBUU2lDQUlOYkNPUlFvQkltZG54UUk?oc=5",
+   "fuente": "El Imparcial",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:55+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Israel autorizó entrada a Gaza de egipcios que construirán un proyecto de vivienda emiratí",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMDJDcE9RNFRYTFhPa3lTTVlwR1JnZFJHS0hjbDg4eDc2UFppY2x3ejk1Y0wyTGYxRWxYajhLYWNhWnZDUkJDSFR4ZkFJRnh3Y3kybEhtMHZZWVNPbjY0enA5YmFnaTZub3Z4VEFtV00xYWxBQ0VVbm5idktaN1J6M1JzTW80UURmb0hMaVFoUU9kM1Vsb3BVLWM5Tm9yeW83Y3hNTVdhT0FRZk5ET3J3cko2LW9MbF9mbzdJMW9Na202enRxNVJXSzR3?oc=5",
+   "fuente": "Enlace Judío",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:54+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
+   "enlace": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania",
+   "fuente": "France 24",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:53+00:00",
+   "foto": "https://s.france24.com/media/display/f8ab8e3c-fbc4-11f1-afa3-216aed18483f/w:1024/p:16x9/ES-20261219-100257-100454-CS.jpg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Haití: despiden a dos soldados salvadoreños mientras continúan los combates en Puerto Príncipe",
+   "enlace": "https://www.france24.com/es/video/20261219-hait%C3%AD-despiden-a-dos-soldados-salvadore%C3%B1os-mientras-contin%C3%BAan-los-combates-en-puerto-pr%C3%ADncipe",
+   "fuente": "France 24",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:51+00:00",
+   "foto": "https://s.france24.com/media/display/759abafc-fbc6-11f1-838f-216aed18483f/w:1024/p:16x9/ES-20261219-100909-101026-CS.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Continúa el Juego del Sacrificio: Se anuncia fecha de estreno de la temporada 4 de ‘Jujutsu Kaisen’",
+   "enlace": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/19/jujutsu-kaisen-temporada-4-fecha-de-estreno-y-nuevo-trailer-del-anime/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:51+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/CMEcyBy71-2bnmXCKd_rLB_BHSU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EMBMZ5AM7VAAPGQYMW3HITMIOE.jpg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Estados Unidos: protestas en Los Ángeles contra la presencia del ICE en aeropuertos",
+   "enlace": "https://www.france24.com/es/video/20261219-estados-unidos-protestas-en-los-%C3%A1ngeles-contra-la-presencia-del-ice-en-aeropuertos",
+   "fuente": "France 24",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:49+00:00",
+   "foto": "https://s.france24.com/media/display/4c61eb6e-fbbd-11f1-996f-216aed18483f/w:1024/p:16x9/ES-20261219-081021-081200-CS.jpg"
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Von der Leyen define 2027 como el año de la asociación Kazajistán-UE",
+   "enlace": "https://es.euronews.com/2026/12/19/von-der-leyen-define-2027-como-el-ano-de-la-asociacion-kazajistan-ue",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:44+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "MITNC: la licencia que veta a Anthropic de tu código",
+   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVNoSWFuOU9NQ2luWW9pNFFiZlotbmctVlNDQlB3dEtOdmRVY29hVmhidzlzZzBUanAxdThTXzY1T3FPTlJiTXR3dDdhZjUzM1ZiczBKNTRQOHk1UHVuQThUaUR1dVFZQlJKM3ZmVmp6WHp6SzNIQ0hzQ0FEVnNCdmtNU3Q0eTUyOUE?oc=5",
+   "fuente": "El Ecosistema Startup",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:39+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Caso Epstein: Trump vetó una ley y el Congreso revirtió su decisión",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbkt1c2Y5T0NEY2F6Q0ZRUWp1WjJaZFdjbnRnS0ZBdG5MTWw2bThnak5uTG0tbnM5ZnRmWHIzTzhmdFlYRTd2VUctb0V5Qi1nby12UHlIREdFN01mTEZhY21sY2g0M2lXVDlQcU8tRC1KRFhsWXFmSkM0eERUWmE4NEhERW93MEFmdzI3bHhfYUlGbkk2MHFqZkloRVIzanhIZVQ2MWpRTmU1aUtn?oc=5",
+   "fuente": "DefOnline",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:35+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic bloquea la investigación sobre el preentrenamiento en el próximo Claude Opus",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGtTUTEzN0h3X0kzcldzNnRIdUlMRkJMYlpTME95bFp1b2M3VHI2OE51enl2VDcwU0NCdThqamFaU1hPbHl6UndHR2hfX3MtOFVJSThKNFBBQmlJaVFycUZPNHUyQl9XcWtBQXcyUUQtQW1jVGczQkZGdi1OSzJRb01BVnE5em5VelRqc29pWENISy1YdndNT0x1MHU0UHVaVmU0UUZEVFY1WWh3RkNnX053OG1QeVk0?oc=5",
+   "fuente": "Meteora Web",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:34+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "El rover soviético Lunojod 1 quedó abandonado en la Luna en 1971: en 2010, los científicos lo localizaron disparando un láser a su reflector, que seguía funcionando",
+   "enlace": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPY0NlZDhPM1VtM0ktdVBOMXVJbUtZaWZ1NEhMMTJjTEJ2ZjFlSVR6OGtHZFF6TE5OYnp0LVBnWUd4X1pFYXZKWHpWNExMNWs0aDNfQU9qQXBPS280amh1dy1yaUhuNTlIWk1uV3AwQXB1WHZobV92QnBfQ3R0Wl9EZ0k4Y2cwLWhVcEVKN19DRU9QajkzWFpORHg3amdFakFaeU1qdG5JdW9INGh2eUk4Y1JHMThac1JHWG56dWxsdzVrLXE5N05wZldfeWlreF9DVjFpUzl1ZlotSXltM0xvOGE0S1NJZHdlak0xSFRJYW5DSGVXZWZPZEFpdUN5S2pwLWozXy1NeUUyMTVsdW9yS25PSjlSX1BkUnc0VjcyeDFHYjd6SnNUOGFiOTQ5WDlSRC1YT1Z3?oc=5",
+   "fuente": "Futura, le média qui explore le monde",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:33+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos",
+   "enlace": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos",
+   "fuente": "Xataka",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:31+00:00",
+   "foto": "https://i.blogs.es/5869bd/1026570349_d7f8de6134_b/1024_2000.jpeg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele /Ofrece el regreso voluntario a militares salvadoreños desplegados en Haití",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmk3SWlqWEJQSEJnZ0J5NFVFMkR5M0Q5RHFFSThDWnZRNktzc0REVF8yWEwwS0NGdFRVLW05QndyeDBnVmpPUENGaXh1akpQb2JiVDNiWkk4SDVKcVAyWE96dS1HbmRlU0w2YTY2V2FUN1BJeVN0U1h3X014YWpHaVg4Y1BFajJ5Yi05bjJHWnVWTVRidnlfTUFKQmYzYTNnbUI1VFNYZFBRSE81NllMeDBFVnVNYmlXSnVFVjUtQmY4Q1hfX3o4?oc=5",
+   "fuente": "laprensa.com.uy",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:28+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic sube 12% y supera por primera vez los 2 billones en bolsa",
+   "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XXzVrMkVlTURNaktFalFtc0xHT2VVVlZTcWYyLWl0b2FPZUJjaTF5TElHNXFDUThBYk5tSDlSYkQ1TjZ4OG1SbmNVcWIySVBsMTN6YnRzWTU4THpBM3Fmd2xaSGVNU0k?oc=5",
+   "fuente": "BitFinanzas",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:08+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Precio del dólar HOY 19 de diciembre: Peso mexicano pierde terreno frente al billete verde",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ085d2pWZ3V3bnFEdnE3d044MDNaYkZLOEQyY2xieExGWjRnYzFRb2ExTW1peFpURGViYTNUc0hzTEJ0R2pQRTlRUEUya1BXREpneDBDa2NxZDJuRktuRlo2c29mTzZ2cFdreUNrWUZtNENCaHNLbjlyZzFjZ1ZtYzk5bmZ0aHhOeHZuSGlFTUtidGprTzN5NGZtYjlGLTFLOGlSRmJMbjgydV9Fajd0X3RxVnZ4YmFadzlQQzd3ZjhmdmtjaW9YcFhJdw?oc=5",
+   "fuente": "Proyecto Puente",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:07+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic supera los 2 billones de dólares en Wall Street",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDg4RVhHVFBvd2l4VTRCT004NHlTWlF1NWdrYzlfLVd1eDRGbE9rQTJ1b05NRXJMekhsem1ZSmtmSUVVb25GUVZBYVpYM09mc3B4OEV6aTQwOWl6eXA2UFBYVkFRNWszTmZhRE9GVF9YNnlIQXdrbDE3ZWxoVjhJeg?oc=5",
+   "fuente": "tribunanoticias.mx",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:03+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
+   "enlace": "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
+   "fuente": "Genbeta",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:01+00:00",
+   "foto": "https://i.blogs.es/1c8d57/idental/1024_2000.jpeg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Una de cal y otra de arena para el anime de Jujutsu Kaisen: la cuarta temporada pinta brutal, pero habrá que ser pacientes para su estreno",
+   "enlace": "https://www.vidaextra.com/series/cal-otra-arena-para-anime-jujutsu-kaisen-cuarta-temporada-pinta-brutal-habra-que-ser-pacientes-para-su-estreno",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2026-12-19T16:01+00:00",
+   "foto": "https://i.blogs.es/c259f4/jujutsu/1024_2000.jpeg"
+  },
+  {
+   "seccion": "eps",
+   "titulo": "¿Qué pasará con los archivos de Epstein tras el revés de Trump en el Congreso?",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzV6UEdWRWlSczd1cldhWU5fX1pwTkNNY3F1YmFnaWFQemw5S3FWcndjQTNPeTVwYnQ5WGc1NWhTVVVPbGtFZVI1aUJQbHBKWWZBYlNfYTNhRnVyZjdsdVdLMi1HSTBPLVNJWm9kX2VsZlU5WTRKY2xOR1lBZ0VzMHNEeC13WmtGdkRuV1RoYUJnT1ZOYjFvVFNodENtMGZXZjUwMzRkMA?oc=5",
+   "fuente": "Tabasco HOY",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:56+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Argentina: Senado aprueba proyecto del súper RIGI y ambientalistas alertan riesgos para el agua y la energía",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbFI3UmNNbmtUTXhHVnVnQllRRlBRUjdZSnNTbjBDaGRSZGtTZ3M1aFdMMWcyU2Rwd2JsLVFXXzR6NFg3ei1ZMkJHOHMxTHhkd1FiWmJRQTh6eFpJYzNfOERVajA3Z19wNDNWMnlJYW1lOE1vWVRyTzhua3FfWGFNbVV3am9URVh1eXI0QzlWaVl4X1ZydjB6bUtXbEU1SVFNN09ZV0xxRzcxc2RScnFXSmZxV241dWtIX1FGZXpHVzBCQQ?oc=5",
+   "fuente": "Mongabay",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:55+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "PESO MEXICANO CIERRA LA SEMANA POR ENCIMA DE LOS 20 PESOS POR DÓLAR",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmZGbUVCTmFwak41akFobEd6TXVlNFdiYTdWSTRMNmg3eWh2ek05c2FCWVdBUk1RSTJnSW10OXRjb05GZDBXazFVYTdubXpoN0x1U3kwRk5sUDZCNHJoa24zc3VIUGNJU1NnejJjQVVWOGZjWkZlaTBGNGw4QUxmaW5MUFlKQVd2VEVIbEljdmhOc2lMV2xQamk5bDBzSWY3UDVMOGVYVkxBc1JIcjdiLQ?oc=5",
+   "fuente": "El Heraldo de San Luis Potosí.",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:47+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Exige fiscal de California archivos ocultos del caso Jeffrey Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbF9kX0EtZWZ3emxTMlh0RDhNTVFwOWJYZXJxS09GMUhpbURxSHNweE8xYm1sREg5QkJWRHFJYVdNNmxtZDlqMno1ckNFQ0lNeHJWd0lYZnc1U3UtYzRlMFNiMVlwYmVKSnN6X24tR095aVpuNm9SNHZyZnpLY3NCUXlpZkl3X1pGdmJJaEllS3JfNEZaQUZINDlmN25qRkJhR0tId1BjTnFQTDIxcXMwV0hoNTNwNXhjY2c?oc=5",
+   "fuente": "Quadratin Hidalgo",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:39+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Cámara de Diputados de Argentina sanciona reforma electoral y elimina primarias de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1N6MW1yMlpEOGRPbVhOV2NLMXNRbXpCeFNGT0JuUF9BNlU1XzVmZG1WMVRlT0g5N0syaTc5MWUxaUU2UE1OMWExX0dRb3E1aUhiNjFEdVdEUnJ6bkt1aGFNUlNOOWxHdjQxT2JUZGwzM1JxbmZxSWZmel9USmY5LXA1ZGJXRlQ1b3FhUnV0dl9LSmJ6UGNfMU1oSDZJT3FyclNyd0l6cWJnV0xoU1FkM3ZzcFQyRl9JZ09qMmIzZEw?oc=5",
+   "fuente": "Insurgencia Magisterial",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Playboy, la consola portátil a color de Rare que estuvo a punto de competir con la Game Boy de Nintendo",
+   "enlace": "https://www.vidaextra.com/juegos-retro/playboy-consola-portatil-a-color-rare-que-estuvo-a-punto-competir-game-boy-nintendo-1",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:15+00:00",
+   "foto": "https://i.blogs.es/8ddfd2/gameboy/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cine",
+   "titulo": "La nueva 'Avatar' aún no ha terminado. Todo lo que sabemos sobre las temporadas 2 y 3 de 'Seven Havens' y qué depara el futuro a Pavi y Nisha",
+   "enlace": "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2026-12-19T15:01+00:00",
+   "foto": "https://i.blogs.es/f482d2/seven-havens/1024_2000.jpeg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Así se vive la discusión por el CECOT: miedo al pasado, alivio en las calles y preguntas sin responder",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0tTR0JQSVdJZ1gzSFpfTEhya2FGTS1aVmd4N01EX1VDYS1uY1lpczZTNjkxMHBSaGpjS1NJTnRlcl92TEx6UGZVbzZQbXVWS0xZU0huQW8yRWEtNEZBb25MQTh3UFhBSU5xVHQ3aHNmaU1WUmZWVmdTZ3lWRGdNVjJSeVBELWNP?oc=5",
+   "fuente": "Noticia al Dia",
+   "idioma": "es",
+   "fecha": "2026-12-19T14:59+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "El proyecto de ley para publicar los Epstein files se convertirá en ley luego de que el Senado anulara el veto de Trump",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSGtJdHdrSjNzTm1oeFRKX2J0anE4dnI2YW5HT05yT2d0TU9ReEhoNlI5cmZ0bkxLSGNEUkhJOTY1dnNiSUtFaWpmdkdKZ01fXzRvTDVOSWJRNkc5eU55YUtQRUwtS1lHWGZDN0xlSmxNdXJDWTVDNEV6bUxnRjVlbjZSaXVNQVBoTzZDX1R1ckZXc0JucTIxRkdNTWh2Yy1vUS1YMHA2bURsZDlaX0NvX3AyLVJVQV9XbG5FQ1BJejY1YVFPNEpSeVJfRUV4U0F2eHk3RGxlZkRJVGowY0NJcDdHZGdVV2E2Q3NvSWZUdkFyUQ?oc=5",
+   "fuente": "Forbes Colombia",
+   "idioma": "es",
+   "fecha": "2026-12-19T14:55+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Cámara de Diputados aprueba plan contra fraude financiero digital",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGtxaXliazNCZC05YndaQmEyU21fNVdqS1dzeHhlQS1SQ3lyV1M0el9pdmk3clBnU2pQZXpXUldaU25lelZtbzdpSlhIWlJlSGgyemFuMnJlbkNkU2pUNTl2Q1JxOVZ5bG8wd21VLUdvazVQQVl5bkVxYy0yR0dtcGFlT3Q4a1BaTDFuWmNhbUJadkZqMjB1UEF5U2VpQVRtOHNJ?oc=5",
+   "fuente": "La Patria Bolivia",
+   "idioma": "es",
+   "fecha": "2026-12-19T14:42+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele presenta la reapertura del Cine Libertad como símbolo del renacimiento de El Salvador",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYY3ZNdjRUX3lFeWtDUHNsbGNCNVlfMzR5UkhTaUIwSVBiREF6RWg3OXZHZHV1WmFjbVhEMjdfSS1uYVpEdGNtOG9jU0tTRUpQbmZBeEV2eWJueG5EN1FNcU5DOXotM1NrTURlcWJtdjhyZTRGZDJSMDRQRQ?oc=5",
+   "fuente": "Ciudadoriental.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T14:33+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Entrenar a 600 militares haitianos al año: así es el plan de El Salvador para reforzar ofensiva contra pandillas",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzF2c2lrSmFTYmF3VFpieVhJU1pPcGFVY3N4dV80YWkwdjVsbElGaktwMWNFd1dfZnpJMHd0ZzR6STZwanh4eFZ3b0pKdUVzcFFhY2FTeDdrQ25yNEpDalpKNzhtbG04Z3pnMzRfam1FX21zTWtkWXJsMU90QndPcENSSDE3eUNRUjMwWTUwTnZDSmxKR2gwa2E5UFhyMnR1ZnQ1blNnMEhxbW9kYnlhQS1scFNrNGtpSjBfTl83LXJ0U2NLM3JUU2JxblVBWEJhdVNZN2I5NmxNU1VPTFhqV09ibUdkaXR4d25XdHAzYzk5UdIB8gFBVV95cUxOb2kyYWxhNjNpcGs4X1Z2WmY0azJzXy1sZ25VWXhkN1Yza2J3RmhVVC00ODZjNDdGdkVMWjRtQmFhZXNoZEpPdlNMM2hPcmpKallibndqNWF6Q215bUdVTWFhbGNxOFdmcGRRR19lUl9fOHgzT20wTkxjaHRyeGgyalY5U1E5ajJnM1gteTZsMllPMEZpcGFpc1NNZmNsM0Zxd1RBY0RaRVFGbV96VnlZMmVaRUJSM1FVQXRVVkMxUmV5YkVYa29OX09wMGVjQ2lMRzVqSk9qa01CZXFjSl92bkw3NFRaX2F3S2NKcktBOFAyQQ?oc=5",
+   "fuente": "NTN24",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:49+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Oklahoma, primer estado en demandar a Trump por los archivos Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZENFWndOSE5VLWM0ODlVdl9WZ3FyTXJZU0RpS0doZ0VpbHBJVWJPeTl1cG1IVEdEYm1RSUw4ZTJFaFQzR3JoWi1YLTVKSnNKMG9nRU5tU2U0SDMyTzVIVGFRYkppNGp2NWcwdVZyOHgwWkVfbkxuTFd4TXpBU25LdWczTWZGOFFEREdHNjBSRFZwV3dNajNySzA3ei1XbktOR3c3Vms5bGJGN0NLd2lQbUhYMG0xZVh3cnd5OGxMMkhZRWV1bHVMRFRxWXF4OVExNUo4QndJdkhRZHhpUlZkQ3lkVGpvYUlMT2tWUEVHMHkyNEdYQVoyVkR0ckNfZ0l2aWo5eU9n0gGLAkFVX3lxTE1WdFBmek4zaGRBR2I3el9rWFZQd0dkaHhieXM1d2h4NnpxYWRCVXRtN0xIVURvcXZVZ0dweU0xSlRrT2x4Mk43UTNFYXlleXc2LUE0VlpucHlaWTAzMmVxTWRPRjJDQkhKVkdjYnRERkpVQzRnNTZaNFBYY1kyUVpxQk1ISU5jd0VvRzdDSzVoZVZ0NVFRWko3cFZ6T3pFSy02UTlUbVJBU0t2QXRqSmFPcko5N1dEYnhjSm1VTUZZcUFSLTI3VDNzb2NVLXh4eW10bDN3bU1sMnhSTmdnT2w2T3N2Szh3TzNHQUp4dUdsNzU2VERabHJQYlhpYnFOVU51QXJmYXNEbUF6Zw?oc=5",
+   "fuente": "ANSA Latina",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:48+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Archivos Epstein: en una Casa Blanca dividida, algunos creen que Trump no estaba listo para las repercusiones de su veto",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjE1Y1Ruc3BMLV9yS0xyenh6b1VsdVVfMnQ3WTY3Y2t1bVgwYlcwd1JSaFpuUkNJUTM4QjJmNE56MVhqWTFRSkc0TVc2VnVlRGJadTNsSUNBU3NRVVc2UWd2bEgtNEs1X29wbm9SWWFNOExJaHlXWEdad2JzWGNzbw?oc=5",
+   "fuente": "CNN en Español",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:38+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "La publicación de nuevos archivos de Epstein se enfrenta a una larga batalla judicial",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWldMRml0ZmxHcjBiMTF1VGljR3VGT2U0ZGVlUDBCclBtalJyQW4wdkJ5dWh6M1h3MlNkQmxtQ0p2blZvWDkxVmNSWDNjdEI4VFY4MnZjdVpyS2lMbXFHc1JpTTRDYUd0ZkE0SWplWVNKZE1iLWd4amZxcXlNMlhLdm9pUnhDNnZNVk9UMjdWR0pFNmt1ak1SdG5YWmxkeGJqcndYZTg0QTFnbzhHZkVnOVczMDRvQm9BTFYwdTlzYw?oc=5",
+   "fuente": "MercoPress",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:24+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Nachum Ulanovsky, el neurocientífico que llevó el estudio del cerebro a la naturaleza: “El entorno real tiene una ventaja: se puede cuantificar”",
+   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR05XOW9xVHNKVm5QeVJ2bmp0cGFWcjNzRHRPbWd1b1VxdEl5SUdOUEJnZ3l6U0lxdmdMVHFaYkxpd1FGbG1TSWQya0N4MEd3NkdYbHVUVFl5QnpVdXNQeDg4SnA5TnJXM0RHN0lJaTExNmNUSExBby1WQXYxbUN0UXRfNTVUbWpCRzBYNGNmamJfX0FoallNX1lZS3FsdnVJblZuUzFDQloyc2FsNFM1RFJkcnY2aGpjbi1UUml3SklPSGNWT2pMT0ZzVWw2ZDk2d01FRVJURG9QNDgwalJPSV9YMVp2OTE2dWpSUDdOWDY5bmc3TzBBM0RJclp3WkFub2FUMGRoenJld0hOaVFvSWNLZElyTHF20gGzAkFVX3lxTFBma25aMmJIM3cyaVdkU2ZKY3prYjZDbkNfMnR3dUtUSGZJMnNDeGRaRV9MZVpYYkgxSDRVWGVDRnRBczlsU1pWazhoalJkTFd2STRiTWd5S0p1SkdVMWRIWk1UdWpiZllLWVB3a2FpbTNMeGpONTBBMW5LMTBKYncwNlhoVXVxd09SLXVVdFlVZEJGWnpmUVZyUjA4NF9DTmdJQ3VPYVdSeTFDa3B1NXhxb3I0cWVTTmR5VjM5eWhZdVNlclJJUUI0c1FqYjNRYjY5aXpNOU1DTFl3NFBDWm16a2pxc1FMOFRqTWEzM0tkbUwwNEpfOXJkMFAtVmxubjRUWkRoSk52SXh1LWw0ekxuenBybEJyUHpzUldHRzExOVk3OWNSYVVLWVBjWVpxNXl3blE?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:12+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Robert Pattinson y Matt Reeves anuncian su nueva película después de ‘The Batman 2’: el remake de un clásico de culto del cine de terror y ciencia ficción",
+   "enlace": "https://www.espinof.com/proyectos/robert-pattinson-matt-reeves-anuncian-su-nueva-pelicula-despues-the-batman-2-remake-clasico-culto-cine-terror-ciencia-ficcion",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2026-12-19T13:01+00:00",
+   "foto": "https://i.blogs.es/95189e/the-batman-bts-robert-pattinson-y-matt-reeves/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Illariywan Yachariy: Senado aprueba ley que elimina Reinfo",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazVacGk3ME56MkVaOTdXbHZDU1NCU3F0YWQ1dFZVLTJFMC1uNXNVc0VraVpyTFVaQm1uVFBoTFF5cVBqV1JhQWRIb3BaZE8xVVZoeXJjbGhPMEs0X194V05LdGpPcWJ0aEp5bWRQbGFJMlVrLWdxcllxVTJfSHZteERZLU9qRTNHV3F5RDZwNUZRUkhXV2MzOXBvX3E?oc=5",
+   "fuente": "Agencia Andina",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:59+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Matarlos de hambre, molerlos a golpes y muertos, a fosa común: ruta inhumana de cárceles de Bukele",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHk2c0M2Q052bEd0Zmp3ZVM2cGRBX3kwSDVEaFlhMG9ESEZoOUhpV044MlFwV01sSnNHWmtNejI1c25uX3FYQ1RZeDhnT1ZYejFfZ1k0WlBFcHRPajdteGp2eDB0dkMzQmswV2p1UHZ5ejAyUDR2OU5nWWpwWGFQd3lPSlUzdENEbGpmeXhIMGQ2NkNMMlhva3o2WDhGS2s?oc=5",
+   "fuente": "La Silla Rota",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:45+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Con 98 votos a 1 en el Senado, el Congreso anula el veto de Trump a la ley de archivos Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlItVlN6ZE4xZ25DNm51NkZEQ2pPd01GZGs2UXpiMWs5ZEpvWmlSdWlhQ3FjM3djMUdVaENoRFl5YS1MZDZnX1RWTDVUNDJzMXM3QkRZWlhIUXBjdHMwajJybnNrOXo2NGl2aWxSTUVNVXBaQXNQbkQ2Yl82RHZlaHgzcjVFYUZBeWJpVU9YY3lHRVJSTFNZ0gGXAUFVX3lxTE5ZMzVBajZIdGxNNS1KQlhXN0VQTFd2OERlNU40ZmJmZDFQY2UxSmNxanZmck5iZUlCZWM0VlZ6dDJIcXhqWTkxY2xaWDZVVWdrdW5PZktXaVYxdi1XNHVUaUdkUFY1OXctdE53U19jV0d3b1ZFWHNuMl9jWmRhblVvTE5kQmNvOHZ6SXhBTFZOdXNMcmV4alE?oc=5",
+   "fuente": "DW.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "El ‘caso Epstein’ y Nvidia dejan al descubierto las grietas del poder de Trump",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkwyWFphSWl2N244U2pMaTJWWjdhX3ptc2wwV2xudXZzQkZnMF9ySmZqSU9nWkJvam5qNi1oN0V3QWNCRzctYUZxUF9ma1cxZG1vNjFiYTBLRS1HT2lDVVB3WC1YWFF3V1RuaWtibG5FaXk2YkhveDhRQ1RYSzIzU1o3MkNEclNocFo1dFlXdTBoWGJxZmVGX2wwSzlXMU9Qa0RZYmNkMFBJM0ZVcW51V0dWdmtvbGpwNkUtR0tqSkPSAcYBQVVfeXFMTjlJV0QybUpxMHRhQ25aZ1FsMklNWFVlZ0ZSV1NHTmpTLXBsRlR3Q3hnd04yNVZqS1pCb2tvOEdYNzFJNDNjclJsRWFjRDdhMzhUbnF1WWtpbnM2TmVpN2hFTlVXTl9fWThORXA3bUwxYmprdHRBXzZSUVRxNmh4MDRGR1hsT3hmLU15N1oxcWhoMXRBbDNFZnpSWFhFTEo2VzkxVy1IRVhvbWZVMEdDQTY2T2JTc3BQUG14LUVsVkdadkI2LUtB?oc=5",
+   "fuente": "MUNDIARIO",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Clutch, del director de Forza Horizon 5, no funcionará a 60 FPS en XBOX Series S",
+   "enlace": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:15+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/16/202612161205674_1.jpg"
+  },
+  {
+   "seccion": "cine",
+   "titulo": "38 años de la película de acción que siempre nos alegra las Navidades: sencillamente 'Jungla de Cristal' (Die Hard) es el plan cinéfilo perfecto en estas fechas",
+   "enlace": "https://www.espinof.com/cine-clasico/esta-pelicula-accion-siempre-nos-alegra-navidades-sencillamente-jungla-cristal-die-hard-mi-cita-cinefila-favorita-para-estas-fechas",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2026-12-19T12:01+00:00",
+   "foto": "https://i.blogs.es/c97e81/die-hard-jungla-de-cristal-rodaje-mctiernan/1024_2000.jpeg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "El Salvador: finalizó juicio contra más de 560 pandilleros",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHo5c0xpT2hMOExNOGVvWFFLenN0NTVTdk1FZFpjUkxaQnlmUUthcmZtbmFJSTA5emhDS3B1eDcxR1R4aHhWejZxMjF6dTVWNHlrQzRqTXU2LWZld2ttMFdtTDNpNDlXRHZLQzN1VlJOb0pVX3cwSXhWVllUd29YSElacTEzREZXbndmUVRseTJMYm0xZG9mRTZlZ1dheDloUHBaMmk3UzRfN2M1Q3Iwa0JWSTAyWG5mRVowY2ozbmY?oc=5",
+   "fuente": "voz.us",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:53+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Nadie esperaba nada de una visita turística a la Casa Blanca, pero Tom Hanks salió de allí con su mejor anécdota presidencial",
+   "enlace": "https://www.3djuegos.com/tv-series/noticias/nadie-esperaba-nada-visita-turistica-a-casa-blanca-tom-hanks-salio-alli-su-mejor-anecdota-presidencial",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:45+00:00",
+   "foto": "https://i.blogs.es/59c026/hanks-bush/1024_2000.jpeg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Alivio para los fans de Star Wars: el director del remake de KOTOR asegura que la historia será fiel al original",
+   "enlace": "https://vandal.elespanol.com/noticia/2026353010/alivio-para-los-fans-de-star-wars-el-director-del-remake-de-kotor-asegura-que-la-historia-sera-fiel-al-original/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:45+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/15/2026121517233476_1.jpg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "El \"método Bukele\", en cuestión: una investigación reveló muertes y entierros en fosas comunes",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkJEeXFaRUlIRHdFa0xxTWVJQVJsM1hnaGZBSWpIb3BvenEtXzNqT1ZLSmI1cnQ2VVBOd0JzTnpleGlWYlI0UDFyQ2UzRGtrTEpra2lLTVR4VUVZMW51enUwWVVveVF6ZnVxQlFtSkVoVi15RHhPTWgtR0hXYWs2X0d5UHY0cHdEYktqczFDY052eGNJaFRVT2pJdUgzeUc1Nzd1a1Z0ckd5anhqMWZpbHk1TjNpYXI2S3RNUHMyQ3Ixai11RGFMXzhmVUZmZ1k?oc=5",
+   "fuente": "Política Argentina",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:40+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Los 26 de 2026: Onimusha Way of the Sword, puro espectáculo chulesco y precisión letal",
+   "enlace": "https://vandal.elespanol.com/noticia/2026353009/los-26-de-2026-onimusha-way-of-the-sword-puro-espectaculo-chulesco-y-precision-letal/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:23+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/20261231621714_1.jpg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Es un nuevo 'shooter' de extracción gratuito y promete un universo de pesadillas: así es Rules of Engagement",
+   "enlace": "https://vandal.elespanol.com/noticia/2026353008/es-un-nuevo-shooter-de-extraccion-gratuito-y-promete-un-universo-de-pesadillas-asi-es-rules-of-engagement/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:23+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/202612212394199_1.jpg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Halo y Warcraft no han dicho su última palabra más allá de los videojuegos e intercambiarán formatos con una película y una serie",
+   "enlace": "https://www.vidaextra.com/cine/halo-warcraft-no-han-dicho-su-ultima-palabra-alla-videojuegos-e-intercambiaran-formatos-pelicula-serie",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2026-12-19T11:01+00:00",
+   "foto": "https://i.blogs.es/17aa2e/warcraft-pelicula/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Ex subordinado del gobernador, juez que le concedió amparo",
+   "enlace": "https://www.jornada.com.mx/2026/12/19/politica/005n2pol?partner=rss",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Sheinbaum amplía protección para jornaleros de San Quintín",
+   "enlace": "https://www.jornada.com.mx/2026/12/19/politica/008n1pol?partner=rss",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Abrazan zapatistas a familiares de migrantes desaparecidos en México",
+   "enlace": "https://www.jornada.com.mx/2026/12/19/politica/007n1pol?partner=rss",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Reporta órgano electoral 3 mil 720 anomalías en las preprecampañas",
+   "enlace": "https://www.jornada.com.mx/2026/12/19/politica/010n2pol?partner=rss",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Hace 42 años su empresa cerró pero hoy es casi imposible que nadie reconozca su logo. Esta es su historia",
+   "enlace": "https://www.3djuegos.com/retro-gaming/noticias/hace-42-anos-su-empresa-cerro-hoy-casi-imposible-que-nadie-reconozca-su-logo-esta-su-historia",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:15+00:00",
+   "foto": "https://i.blogs.es/209cda/fuji/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Las buenas noticias de la semana, según National Geographic: 5 victorias que demuestran que salvar la naturaleza es posible",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcG9KTFE5cERuSmRDQkR1dnFWNnR5cjNid1dRaG4yM1ZQMmJKU1dDbDd0dEpXcUQ2RHdSdjEyY25na2FMWko3WTI4UlFfZ280RnJGZFpsVFFlM3lmdERkbG91d00yMlpseTRpVmlEZzFEY29EUWlyNUZ4Y1A5bWJ5R2FfbjEyb3JTcWl1bmdnVHRXRzh5OWNDUzNqUzRoV19vT3ZOc3FzWnA1T2dlZXhXQ0NyQk5Qd1hJZWttVVlNMlBPTGRMRF9Cb25rUUxZYXNZZUk0ZTBkMTQ0OGhybHBjZWNaakJKZ0kzZHhWOWVVLVNWQQ?oc=5",
+   "fuente": "National Geographic España",
+   "idioma": "es",
+   "fecha": "2026-12-19T10:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Víctimas de Epstein demandan al Departamento de Justicia tras la anulación del veto de Trump",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUpqUm1fbDdvREFzd3d6Qmo5am1SLUwxZUJiNmJVc0w5eUt0VEo0SXo1cm9ZWFhnLURNRDUwakZfZ1FFakNFeldxYjIyTXloRFJGS2w3UndNVlFEbnY3WDdEWnZpaElTcHhmb1k0QVh3ZWJQRWozbndVVnc5YktFdEdBdnhsNllUcXo5Sk5QaGt0VlpHQ0lpa19nTV9Wc09NVmVVaHRTaDJJSUQ0MjlYcTExS0xZTVpCb3dQcTlTU0U0NHVnWk44c2ZVblXSAcwBQVVfeXFMTTNUSGp0d0hKMlBKS1NMRU4wM0tycUdwUmFOb3VfRmNRSHpMNjVvWW1TMFZDYTVNdV9FSjNhWjVTd1VXSk1CM2h0MVJVaUxxbXEyTTI5YWc0NlNxVFVzQy1EUGZMdXRJdFk1WHJvN1l2LV9Wcjd6YU1VV2VJc1l5ZGtueWFWX0hBNlRIb3V2MTdWU3ZKdF9mQnY1aTJFYkZyQldoSDI4UWdwa2V1a255b0lFWTVMeU52S3dVTDdYbkVFYjVxNC1VRTlaQzBV?oc=5",
+   "fuente": "El Periódico",
+   "idioma": "es",
+   "fecha": "2026-12-19T09:51+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "De proyecto escolar a manufactura de clase mundial: diseñan brazo robótico en la UAL",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdExTd1M2cjNhUWEzWkNvQUdCcXJERGJWMGZQM2labkV2VWl2cU93WV9GbS1qdHhBLU1EWm9FY3NYeTVpai1MdDlTQVNVQXdCdHVYV05VcFMyeXpidTJzN2N2S1FfUVVXQWxWSi1lZE9Ob2xYa3FaUW53LVlHSm1GTEswVVMzTlFNenhtVGVuODlxZE1mQnZjQzZJRkdwYW9ndHhTeS1OOHBucS14Y1lSc0EzS1dMRDJfcFRUMHhIem5BRVQ4NUhDcW51UkJhQQ?oc=5",
+   "fuente": "El Sol de México",
+   "idioma": "es",
+   "fecha": "2026-12-19T09:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Fiscalía de El Salvador pide cadena perpetua para 563 presuntos pandilleros de Barrio 18",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTBGTjdvcG0weHFPZEQxSU9GWFBGd1c0M0F0Z2htXzdPQ3B1OTVkUEFpVEFFWktsYkNkY3RMSHpSSEJxMU5uX1UxbmVBaWIwSXZmN2hpbzNDQzVIQnc5NmQyUENrejRMak00WDZKb3RDOGNhWmRaMXA0VVVpRWRRUi1xWm5zb19HTmE3VnhWOXE3cHMtTXhZWDJUb3NFMEd6ak5J0gGjAUFVX3lxTE1sRHFadFlnaVgwQzM3a1BqRE80X0NORERPY3JLcXlKaWkxYWdjTDhSMlBDaU1EblJnOTRGYTR5RXVEN3ROQlY2SHBtVFdLQURzSjYyRHFsR2Jqak5TMEszRUg2RHNYZERvQXowbDBNLUlaY0U5OXZtUUEzckNuNFZOWVlBMmppTEtvaGZPOEUwRTBIdUt2SmZpUF9ORXZJWWVBcUE?oc=5",
+   "fuente": "DW.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T08:57+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "\"No quería atraparme en su monetización\". Un jugador de Genshin Impact ha pasado 6 años ahorrando Protogemas, pero ahora hay algo que le ha hecho cambiar de opinión",
+   "enlace": "https://www.3djuegos.com/juegos/genshin-impact/noticias/no-queria-atraparme-su-monetizacion-jugador-genshin-impact-ha-pasado-6-anos-ahorrando-protogemas-ahora-hay-algo-que-le-ha-hecho-cambiar-opinion",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2026-12-19T08:45+00:00",
+   "foto": "https://i.blogs.es/f49174/genshin-impact/1024_2000.jpeg"
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Víctimas de Epstein demandan a la Justicia por exponer sus identidades tras tumbar el Congreso el veto de Trump",
+   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdTkxc0I5MlExVGJISHNSeGpyUVVzaFVsZkdUakx2MFRnNko4aGJPS05zVWRiWVhULWQ4MDlBNDB4QjR1VkJSSWFaWGhGY0xwYmJja2I5OTZXMXN5SXhyN2RMX08zcm1wdDBQVzluS2hCRFZqRURUTF9PNTBhR0ZvQ3ZRT2pKcGJiekhqLWFyWjBUWlEzaWI3Tkl6Sl9haUEyMGxDQTVGVk5oR3h6eEN4YTNJNnlyS0lNVUhLc09WaE5ScmFnU2J1cjJJSHhQMGpzZFNXakhhTm5DWFJOMWsyNGIyVzV1bVRNX0w5ck9ydi1Va3kzLWxIclQxY0lpekZNT3E2d1R4X3hxaU5mWHBMOFhiTl80a0440gGjAkFVX3lxTE5tOW4wYkpILTZDaC1DdUJBbXkzY2pEQlF3LW1ORGhtTU9OVVp3MFFBQlJZeUlqRXo4RVhzdk5OZkN0cGtoU0NxY05aMk03NEVYYjB6MGFfN3RGa2JDNG4wT0ozSmZ5ZXFrREdoUnpvUG1aMUdrbGplbktNVzk5YzdUODVUR3BBY2wwc3JkM1kyUERfYXdNQmZJX1JMS3JXREhSRURIVjFhTzdkTVIxTzZpZV9xU2NUcFNaS3dDNVc4cEZTR3VtMFJqWkk0eTBxZmNvR0ZjejhUbFJGNUFEbkdhZHI4NG9RNHNQUnpQVjdqZjdkZTBsb3hVR1g2UXFmaW5obWxrSEZ0X2JpUWxSUHFCZnNhQkZxM0NsQXdtQU9vNlJHZw?oc=5",
+   "fuente": "Libertad Digital",
+   "idioma": "es",
+   "fecha": "2026-12-19T08:05+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele obra el milagro: la ONU elogia a El Salvador y destaca que ya es el destino con mayor crecimiento turístico del mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQXy1Pc2FyeTgyTU40RkpuQ0Q1WlExc05Cd2drbTBvNTBUbnptWXA2cFREWXBLYU1NbGlMMDhuNWRFUHpHaXVKeXN5TDBwbjd4VDZqdlQwYXBzSWptNE4yNTJoRkpzMF8tb0JWVU1VaXRKam9acmpBb1FHa1V4bldTSXpjWHItWU56bHBqQklDNWRpaFdsanI1cm9heEs0YWJnOVBnZV9jQ0JKUlNuVVJyTnhjSVdDQjBibUdXUy1Xd0ZoMFFVYjZrdmVud0J5MzFIMGFjMWpZUGtFZEVvME8weExnYlI1VXRPNkpubWd1Vm1WNmp4NlpyZFpZVHjSAZACQVVfeXFMUE9TMkRsUXRlY3hTRl9CMDVJb0ZzT0dqMXA1eUVXVWl3VUdyNjJMV0xMY2tpeDdlLW13N2IzbE5pa2JYQzhWRmJfNzdqWDlQOWhCdU85VFRSdUhFSkNxX1FITkNiTDR0bGk3ZWl1M25Qamh4T3RjaW1HdHVuZmlrVUU0azRkaUFUN2w4ZnZmUkdJOV9EV093dmxyZzMwZTJBVVZDU0dfZFhGTTVhcE9PXzQ0eVFWYmc0bXN2YkdwLXcxN081UDBSOHAxN3JUY0hfRE9xbWI0SzhYT202cFNMaWtud2wxZkphbG52R0x2NUg3eHREYlZ4emZVdUN4SVpuc3Q0Wnl6RDFpLU5kdDY1cUE?oc=5",
+   "fuente": "La Razón",
+   "idioma": "es",
+   "fecha": "2026-12-19T06:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Los documentos de Epstein que siguen ocultos: qué se sabe y qué podría salir a la luz",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1JNUTJGWU9vd1MzNnFZalE5TW50WjBGU2tjamdOeHlMcDJtQ0JDa2xJV29YSWw1QXBXNTRMcjJDeWtJenNRbmcxSGZlLS1MdGxvUFdnVEdvdzktWnhhOXlodHhVVThwWTZJR1ZXT0hJR0RRNV9Wejg3MTZhTVFaeVR2MNIBgwFBVV95cUxOSWJvQ2ZCbExUOHVhU2VtVUltd3dVZThEOU9WNlF6ODl5LUk4bGpKeW0xUnM1QktyWktheWYxU3g5akZDaUsxWmdsUDYyWlg2dG9XMGdEaWZXX3RqYmI4QkpYWUlBVzJJSzRraERHY1ZDYmhhNnJaYW5HRlJPenpKczdPUQ?oc=5",
+   "fuente": "El Mundo",
+   "idioma": "es",
+   "fecha": "2026-12-19T06:26+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Compuesto antibiótico encontrado en Canadá abre una vía inédita contra la tuberculosis",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzF0QVR3ejNuMHVEbnpqQ1IwWTNvRkU3dlBxcXlXX1VvQU9oOHRSR3JtVVVneGZ1eklVNi1NSVU1WE9XenI1TXlCdmxPLTUzSEFINUZZV1V2ZlVhSFhjdC1vY1AzY0gxYlNHcXZMNDI4N3BiSkFZS20zRzB0dnBOel9YM1NWVjJYc2dEa0xXTTRBZktkVXEydzU5cGdBUjRjMU5QUGYxZXV4TGfSAasBQVVfeXFMT0hQWjY5NjFFdVdZbHRpTlFKWENqU0NzdDlBRzFaeFFDcHlYTFBKQ1phd2FaNUxkME9jSDZDck1tODR2MTVoLW9rQnpDT1p1NldEQlRXTGhPZnRyQzBkT0RzSHdYYThaREwyUGtWVWdBaFZmYUxOWTdVMVlZVHk3RmhubGZkS2gyNzJLREtxWF9ma3VwQ3dEdEk1UWJWQUdXYm5ycDRwZFVobW9z?oc=5",
+   "fuente": "DW.com",
+   "idioma": "es",
+   "fecha": "2026-12-19T06:23+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Víctimas de Jeffrey Epstein demandan al Departamento de Justicia de Estados Unidos por revelar sus identidades y ocultar documentos de personas vinculadas al caso",
+   "enlace": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQS2VLWm05YUFGbzVKb1UtVm5sdTZwMjZWb25qbzJVcHRRcF9heUpiU2tOcEJGUHl3SjJwZ0c0X1JIME9GUHd0YVd2M215N282eWQ3YWJwRmUxemVfZGhBaVktcVozYTRlQ0NPOHlWanZnNjEyRDVuX0o4T1JLY1kzeVlHX0FicVF2NDVxamlfMlhMOUdOanFHZnd5UWRESGdETjNYNnREYUx0WU5Gb2V2ejRCUy1CN0xEZ19CbEdxUmJpcHdqdlFJaTRBZzVhU1hLYU9DVk1kR0RXVzJaTzR2YmYxd0ZYN3Y3eW9OejUzay1zSW13c3NpSkl4aW1GMzA1b1pZZGhRUWhyUXZ3dUxfYjdIN08xR21JYmNhLXdVbTc3QnAzb1E0UHVYdGZnYzQxanfSAcwCQVVfeXFMUHdxOVBKZlNaX05ucDZsUzlpYUppTHp1MzAtNjF0dEpaZldxVnRxZTZXWmdPQzhaN2NsNzdvamZfQW1Nb2NrWVE2VjEyYzJOQXRHMi1QMk1LVWxGYjR2YzFpd1FTZ0JvNFBwdkJZR3lVZ3F1SlNtZFUzMmJfQzJfSTdpSEx0LUJGV0s1elFHVXRKdU5vQjFpQllOX3lSc0wyUXRhYTc2TGhZU2VOeTJEeDhRajByVnpHWGh5VGV3bEJ3dzZWbjhkbmxqTFNTWng3UXp2OU1Qa1Fsb2JKeTdPLUJFdXFjdUU2a3ltR053U1BZejE5ejBoVzQ1TmtOSjdPaWlBcUlDRmYzeU1wS0ZZd25mTU54R2dsUGtxaWszYW9xTnBXUEpZOExRQWlYT3k4OWdqb2lmVlZOdVdWd2pJdk00RU90ejNjbDZSR00?oc=5",
+   "fuente": "El Imparcial",
+   "idioma": "es",
+   "fecha": "2026-12-19T06:08+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "El Senado aprueba un proyecto de ley que busca reforzar el apoyo a los agricultores y retrasa recortes al programa SNAP",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc1VITGJ6LXVGRXkwOWIzSGhhVHFONmRLaE1UZ3FseVJGMnpLWVlKTWFxZEY1bFJKQ204dEx2aF9MLWJtTzAtLWlrc1V1NjFNejF4S1dSOFFXX09wREliYW1xT2dpTFl1Z0VoT2hoc3VJUWJWOVBiZjl2c1YwU0IwdTNkNFdhYU8yMkdGaWVhRGZORmlpQ1dENmRRZ0JnaHR5aDk0aXA5TWIzTjJYb3pnNWF0NlJFVFZoTEFKWUhWNzIydWxCWnJUMm40SEthUVppZE5wbG1kZHFvczRrdkN6bWZNNTk4S1RDRzJObkxmTUFKNlEyVEE?oc=5",
+   "fuente": "Univision",
+   "idioma": "es",
+   "fecha": "2026-12-19T05:59+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "La Cámara de Representantes aprueba la reforma tributaria de De la Espriella con más declarantes de renta y un impuesto a los megarricos",
+   "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd3Ryd1RjQWJvMHo4dmU1Qjd2LWRzYmI1WTI4cGdTZjM4QjJDSlV1Tzk5dFVRbEFhU0liT3dtMmpVZTkzbWtVajJfM2ZPUG9hcnNJdTAwNGNMVkdoNEJCalMtUExwb212OTctcGEyaGpmaURIQVdJLTA0dXBWaFhtR2MtcVFWX3JYbVdzTFlmN2JJcGtfdjNjQ1V5QUhVZmNSM3RGdFk5YTRUdTRwS081WC1DTUpCMTR4eUhjRGVJZmZRWDFvcEhVcnlSN0xveVNsanJWQjdDcW1vT0JhRV9RQTNFLWUxcTB4S2dQZVZRTWhvUEJoTDJ4NTB2S1diaWFWLXQ4VGZMQmxHdFdqZDlLT0I1NVNtU0HSAasCQVVfeXFMTngzdklhX3p3dTJnNUFIdFRXaFRJY004VGJiTmhHZ01lbWhmZVdGNXVLN201NFZEY2wtSlAyNHZleks2NGlzMWRhM1BwRW1aVWYxb2FGOFpzeUg3N3FpRU1rWUxxT2REc1Qwa25GRkMzREFzNEpSd3k3OXZvUjVkaFdERWVKNkNUOE0zamdkd3lIQ0xvSWdzeTd2S19QazRLLTVnSXpCc3NWaXd6c3gzRUJLWGEwLUdRU2VRQTBST3JDbnJJUFZrcUxEdUxMU1NzRXBxMV8wYTNoblRBTWZRbTVITng0UktTOFZmOUdyYmFtRzRnZFlEczlGWElTR3VSY2FzU0xNR01uWFlleDZCaTZ4bTdNVzlITE05ZjhsT3Rjdkd6SGZxcm1tYjg?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2026-12-19T05:42+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "El Senado de EEUU aprueba prohibir los coches chinos hasta 2042 y deja la medida pendiente de votación",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXljV0F2MHdOaUlaV05WUEhVRUZBT1IyaU9tdWMtUy1zODRQSjNFMDNZT1VNbFRVWmF1enYtUVBZUngxV1pGWG1rV09nVVhSeFBqWllaRFo5VEstWnZLMUh0UUFOVmNEQ2UtX2l1UEVGZmtyZUxpU0xUUFA1V0duQmtrZmRnNmsxQWZCaWgwbnZYV1pMeDNHaEIyMGQ4UEFaYi04UDktNDVsZ3RjSk9OWGZ0YXVxYW1LakoyT2Y1LTRxQm1iMW5XeTJYcWxYMkdXejhrTGtuWTQ5dE1Ia1HSAeMBQVVfeXFMTTdWLVJUdzBKd2RqQktsNGN0M3lXYTBBSGtUdFJHX2N3ZXNfamxrS1A4aEFwRE1vT21Ec2d1YW8tMVppUzI4dVJPQ1VUbnV4Rk82cW1rQTNFZ3U2Z0YtaENwS0VpeGNDcEFRVXdEZVJqcHpFZHNiQUhKb1RlVmplWXFCbGR0SUJYV1dsNlFTWFo3alhtakpmOWd4T3ZCT01DMVYxaHFQMVZNV0pZOVBudlZuU2F6c2o2M0NBYngwN24ya0JBRy1FNG4xZTl3N2VEUW4xdHpXYnNtSXN3dUVLTm9RbVU?oc=5",
+   "fuente": "Diario Red",
+   "idioma": "es",
+   "fecha": "2026-12-19T05:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele, otro dictador desnudo",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcm1TMkt0RU9Nd0pkQWJJWlRkNjBlTG0tcmMxbnZMSTRxT3dTSGVoQjN2bXN3YVpUczBRNG5BWXFXMkRjZXI2RzdTMXg4dGkwak9ndjZmTTRrajZVeFhmdHBSWHZ4eklGOEx0Vm5wcjZGalRtV2FaOG45TFVsT3c0LTNB?oc=5",
+   "fuente": "Artículo 14",
+   "idioma": "es",
+   "fecha": "2026-12-19T04:37+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmVQcm9ubnZkbVFIMEMtWlZBZ1JzaTBtRVFDdXl1ODRyTkZidjNvSVJOS1F6YmJfc3d2aXFycDJ3LWRJQllVZUk0Y2s0X3RtYjhQZm9XZlJkZ0lCZ2cwX2d5b0l2RmZDWWtScktLSWNNcnA4S0NWOGJ0OWRHRllBdnItUjB3bnRnTjMzNHM0eEFJQUt6NWNKWjRtc0hFZnNyRUJxWE5RX093bjV5dXdkLXRSTjZqeFFieVFGQXNONGxYSGY0SDFIV1hJSGphc0VkMEY2RC0zb1FGX0lEVEZF0gHzAUFVX3lxTE5xZVFnRGJqTWtfM3VRU1NXbWloN09KXzlRNDZad2I4U25adW42ZExPOWJCVXgtbUl4ZDFzZk9LSVdiRTRaZ1pvWmF1Z3hfY1VEb25laGZJNy1HTEVMMHhIaUhRbS1RdmcwMXVWZEx2MnlVY3J0TnZaZ2llLVY5c0lxaVBpdXItdXdaSk5nenM1dC1NWlVUTFFjTlNtV3VGcUt6NEgwekhhQWx2YkFwbzd6WUJzNXZoQTJkTXZ1c1hDTU5RQlY4YlEtbExCQW16MzJaTWhYb3RiTjNqckZFSFozalByb1gxVU1Hd1pQRXp4Z0FFZw?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2026-12-19T04:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3NvTXp1VE01cmlqWU1GeUlBZkhFMS1SMXF2WWsySEQyM0VwMWQ5QnFXZmVRSFJxalNqYjh2Qjc2SXIyNEUzRzJVTG1Bb1BocWVHYXhuamZtbGtTX2hWbUxteGxxeC1pSmd2Y01wSE5DR2l3Mzg5aWxpUFFUbFFiQlRrRGVaTzJxUENTVnFoM3ptUklhaVpFRGx1a3p4MG93QWU1anNnWmJKcF81c2FlUzkxSXh4SGR6MFFZWGhkU21iZF9NeGVRRHkwd185THBLZGs3MmYzQdIB6wFBVV95cUxPQXNOQ3lrT1dCQW1TcUlxcWhUN3E2djVZTWVsVERhT0J5bjBWMTVfaTdreTNQWjBQZ1lhUGNKMnJHcUFhMmZFRlYyemE2UURPdG1UTFdmOGc5R2psdEY4QkxpUmlqSWpTbVQyU1dMRlQxV0lOLUpaamswbUVxbWNYT3B3RDBXbzBVZG1TZGlaQmNMM3NxNWxyOWhaVThuVldBZWVBenhkOXZkVWZqX1hfcHhUSW40QnUzN244UTA4cENYZXdHaDFld2VOLVpDTnZLOTQzcmpJR05HNk9xdkU4bUx2VTJUdzZjNFFR?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2026-12-19T04:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Marko Cortés exige enviar al Senado el Acuerdo Global Modernizado con la Unión Europea",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2M0R000VVJmWkdidTNINGUtcjVQZFpxR3ExWWdsZmNsVEo1aFpkQXhHX0JlUHp3QnA5SmphdFFSRjdWUzg2c3I0QmQzWDhUdUNvVWIwNmd4aXNkamlXeEF6bXc2QkhIcFhaMzMtZmhsZjBoYk56b1BzNXQ5czk2QzF3eUNYdlZPZ3ZERHdVdmFXdktUbzVKZnRpSUlZUGFsLVk1SXNUbG5vdw?oc=5",
+   "fuente": "Maya Comunicación",
+   "idioma": "es",
+   "fecha": "2026-12-19T04:11+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Antes de Doom, era enemigo de los Vengadores: Doomsday revela lo que le sucedió a Kang, pero hay que prestar atención",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238054/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2026-12-19T03:00+00:00",
+   "foto": "https://mx.web.img3.acsta.net/img/bb/3e/bb3ee44517dcce17b46698bb68e98a22.jpg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Despiden con honores a José Cruz Linares, subsargento salvadoreño que perdió la vida durante enfrentamiento con pandillas en Haití",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcDZwLVZ3MWtvWmpXNUcwR1NGQ01KWUVIVk9XMmIzdjNYZXhPNzdPN1J5YTRHcUFWUXFKM3FMWmM3bHpQd3ktTlZpNVhTM0RaeFVER003dmhuZW1kdHZUbXdBWEpPMmRLMC1GVXhMNGdWWGp3OUlOT0FqeVZNZlZGak01blVuY0lSSmI2am5BV1BXZ3NXdW5iZ2N0Y3laUjNQS3YtdmNVdzRrUTFaZFRsNlRERDRydUlnWmpnaVdDckh4SU5obEdmVUtyRmZEZVc5dVUzeVVGVExLT2xOQjdmS0JqM1VSOVMwT0NucFRLTnc1ekZkNU50QmxQckFwTml3a2h3OFZ0elbSAaMCQVVfeXFMT0FJbTVQSEFZRzNXQ0RtYVM1b1pqMktxT3hIQ19jblpUZ0dRU2dKRmhGZEwzLTBlbzhucDNqdUZicVp0N25jTmlsRzhycEloTUYzdHVrZDJHQ2tobkRyWHZfSzBoZ1htODJJWmt4U1pPaG12Vkc3TXVYV01lajRPV1htVXNSbGRfVGt6bXphUXZjZkk5Tnh5dzFiR05vcV9YclFDQlBnVGxjYmkxSGt1MVpNbHRGMUMybUZHaFpQZDVUdXF6ZVFvWEg0S2tLWEt3aEdZZDhLMVpvSlJ5b0FoRzltcU1UbkY2UElNSFdfdENkd2c1ZFNleEp2aDRZZGw4NmMzaGd0TDRfVEZmeG1XSk15QzQ2dDJzRVE0ZEdOcHNvd0Nv?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2026-12-19T02:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Nayib Bukele no es un ejemplo a seguir",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzgxTzlNNlZoX0c2UUpYODRwWTRVUGdVd3BqY2dpWGFHX2JXVHUzZGdGVy1ickFqZDZQQ2JTTjhqaGNKampRR1VUSmFrQXZoV2dZRGlPWFhJWEhVWnVOOFhOd0dzN1NZTkRYbGxqRzlVeVdQVTZCMks0SndwOGV3TTlUZmFuLTV1MUZURUZyMNIBowFBVV95cUxOVWJVeFZSdi1Qa1JvRjBBaTlOaGdCaldPdE9SZTFHTi1DUEFheXdnLXFQbDI2SHJDdXlzY0h3RVlLMjNwdjVHcG8tMkVxUmdpTFZnV0wyOWNXYXNtTDZTWmtDc0VsNGxHVUtNMzVZTnFXbndwaXBZaE5RbGhMc2JZMDM4REt0MmNJM2pZV2JfY0tpM1p1WUkxV1IxQ2E2eVJiRUJv?oc=5",
+   "fuente": "El Espectador",
+   "idioma": "es",
+   "fecha": "2026-12-19T02:05+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "¿Por qué las películas de los 90 se sienten más cálidas y reales que las de ahora? La razón técnica que muchos notan",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238051/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2026-12-19T02:00+00:00",
+   "foto": "https://mx.web.img3.acsta.net/img/bc/20/bc2097bab5da3855628a00561dbba122.jpg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele lleva su guerra a Haití",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlFQLWo3d3E3cktBUjh2WktxN3duLW1ZY2owbFBNNWVUTmtxaTZJZnM1d0hhblhxNllCX1ViUmotZ05LaWo5ajJXcklibGpvQUZPcFRsUEdFWDRHS3N5a204Z0RXSmhvTWFzR2p2NlduWW5ZQ0hqOFpQZXFmOXRZdEVzd244RmY2Y1A3ckZta2xGMEpYVkdZSEY0a3gxQ1Zf0gGmAUFVX3lxTE9Sa1BYZVRPZGtXN1pWRjdHWlBDUF9PT2h0MThoZHQzYkV0Snp3czNOTEV2U0FTbVRfSS04WENIenF0YkJmcVZRdzhTNFE2UUdPSTV1MUNsYkhkckhTV0F5bVVjRUsydWpaSUEwMWRGSDMyLVplQ2ZEZlAtUTN4YTFUalhPb3pmdkUxSU85LTlqQTZoSEd0ekVtb01fQzZZZjhrc1p2eVE?oc=5",
+   "fuente": "El Español",
+   "idioma": "es",
+   "fecha": "2026-12-19T01:46+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Brenda Valenzuela lleva al Senado iniciativa para cambiar las leyes sobre desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmREMWpOaGk5YWo4MThPNXMtQXlhYUtuZ2xpN1J4YVprVlRoZlJZR0ZLRnNxcHIzSFNPU2dsMy1RVmhzWG83QkVHUnctSGlUMF8yZ0pFdGJ0aVlma0pCeHB2ZzB4MWxYbEZFeC0xZ1ZmR0ZhRkU1RjE0ZE9LeW1zWGdTX3dsOWtxdUxVd29KNHNHeEdhcEo3TmJNR2ZTVjJRdkg2ZWlFQWQxdFdSVklic3NzR1BEU1AxckRCTF8zdUhqaW1GdkhtUUhtQ1LSAdIBQVVfeXFMUFRUQ0dNb3AwNS0wUjJsNW5rb0wtRzhVZGJqdkp4SDRaMi1iVjl6eEpVNU83bW81VFJwNWdDcjd0bkc0WWZJVTJFLVdoUGozQUpUYVlvbm9vVXo4dlVNRkp5TFRaV2pSYnRrZ0ZJek1yUHFJRVAtR2pwbWE0dEJKcmNtclYyNlVxbWs0WldsSjBVNk16VlBkVU1KY0kzTnFBYWdCUnJseUhuRDA1QjM1NGZ0WmozNU1lSkVlOURDTHF2N2I4UUNLM2FldWhsbFVBSnJB?oc=5",
+   "fuente": "Periódico Enfoque",
+   "idioma": "es",
+   "fecha": "2026-12-19T01:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "El detalle oculto en 'Harry Potter y la piedra filosofal' que cambia por completo cómo vemos al profesor Snape",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238037/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2026-12-19T01:00+00:00",
+   "foto": "https://mx.web.img3.acsta.net/img/ff/5a/ff5a66d580497060610155daeaa12abe.jpg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "¿México llegará a la Luna y Marte? Este es el plan espacial que mira hacia 2046",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWVnNVM0RDRmV1VlWWFUNVEzSWlUQ2YxbVFFTjZUTUdfU0lOWk4tSTBNa1FhRlVBX1FVbXA1UUtONWNSMVZVR3Z6MlF1UmRRdm00cEo0TWJnMjdyUGtvdmNFbXZUQjkwTXFFbXZmWHFWajh4alJtcFlZb2oydEVLZ0J2VmlsR0ZrcEMyN0pxT1d3Smktem9RVXhjU1VhT0hpdV9uZVpPVFh5NDlGSWZtNkxHQTFxQnI1dGx6OVZn?oc=5",
+   "fuente": "UnoTV",
+   "idioma": "es",
+   "fecha": "2026-12-19T00:54+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "100 Years of Attenborough: a festive song by Nature",
+   "enlace": "https://www.nature.com/articles/d41586-026-04164-y",
+   "fuente": "Nature",
+   "idioma": "en",
+   "fecha": "2026-12-19T00:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Buenas noticias para los fans de 'Outlander': el futuro de la saga fantástica ya está decidido",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238021/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2026-12-19T00:00+00:00",
+   "foto": "https://mx.web.img3.acsta.net/img/df/a5/dfa5970701fb32e52c67cae13e6d6ba1.jpg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "El misterio del barco pirata en Madagascar: hallaron más de 3.300 objetos, pero el naufragio aún no tiene una identificación definitiva",
+   "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTV91T3E1YzItd0kxVGlNNGFoY0lGS0I5YWxIdEozSEFsMVVlR240TUlmVzM0T0YzdVBiNVVfenpRTnJHaWhOSUdDajlTdTlBeG42MWdybVFaUWNON2ZSczQzYlczR3dzb3laZnRIbGVtMk45aEo1ZEd0blcyYjJyYWZNLWZMT2hId0pNVFRRMnJvT09oOE92QkRoWkcwaEJwZ1Bpc1gtMWNMdnU3VzB6WG11cHY1TkRpSHNlSDRCUTNRU3doRS1iUDZPaDBDRXhPemVXLUZSTXN1QVp2dkVKSWxoU052YlFDUFp2Y0pjbjhETDFDazdpOG9TWUJNNlJ4T1dTc0dMb014bklLZ1BDS0FqaVUzLXRqaVBrbtIBtwJBVV95cUxOT3VnWmRRWHRwZE1fQklLU2FhV1doaHU4NHFmY1F3UUhRTjJac1o3TUxBMHRJQ1hXVVcybFhNMDI3NjlGNDBGZzdJdVlkdk1sZThFbDZESWZta0xhNnRtNm1ycWN4dXlkaW1ENk1GZ0lYNWVSWlFzYjZYYlhZZ3RMSGtaNi1IUGNHSjBXaDZQdEFSZ1JrNmwwcGVvT1RYUUVkN3AxMkxxUkxjZHZYLUZsdWo2WjZDb3J6ajV5dDdMVVI2bktPMUI5VlphOEE2NmF5ODFsZFFxaUpzTFVNaTltOWt1QnBNQTVCbEZyV0IxSERDb196eERWNUk5MEI5a0NZTDdZYVRybHE0WEFhTTVFVVBjWEZYS00yYWk5VEF2Qy14d0pvUDhUM19BU1dxNGx0MklZQTZQcw?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2026-12-18T23:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Heart researcher who won retraction reversal continues legal fight against university",
+   "enlace": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
+   "fuente": "Retraction Watch",
+   "idioma": "en",
+   "fecha": "2026-12-18T21:22+00:00",
+   "foto": "https://retractionwatch.com/wp-content/uploads/2026/12/Wang_Norman.png"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "“Un Chernóbil de la IA”: la advertencia de un investigador que renunció a Google",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU51UHlWQWZnQ3NyNGJ3cjZSV0F2TG1yUFB6dkFyR2t4d3VKak5ac0tJQUs5U1hrT2hDUFVNQmZCX1FBOFh1WVBjQ1AwYTRJVVo2dXd5LUdvSjc4MHBQNXhpUmpJd1BwRzFrbFFIVGxnWmg2dm1kSUFScjlKQnMxQ1E4dUZGc1otUXozejlMdkZlcmRTb1VaTW5xSE5KaHZkZ2EtY0ZGT3JhQTJON1hyYjB3Wkp6U0xmMUQ1OXZzLXBLQ2stblNoYWhmcDJTUDNzaFFiRVpzUXpFSEx5M1Fva3dLSFN4clk?oc=5",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2026-12-18T20:25+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Una de las fotografías más famosas de la ciencia no fue un \"accidente afortunado\", sostiene una nueva investigación",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRGZHUERSdDV5blRodGpOQTlmcnRnb2JUTzFGNjNLUlo0QjJnTzJ0ODlIdnZIZFRmX0xEWHNoSDRBcnZIaTlOd3V4WGhCc0YxSDlGS1N1WGV2RzlyTlZRWjBHMlluUzM5NVhyUFVTanpBdzJWV1N0YVRxTmhyeFFwd0g5b044ak9kellPT2tTWQ?oc=5",
+   "fuente": "CNN en Español",
+   "idioma": "es",
+   "fecha": "2026-12-18T19:46+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Washington exhibe uno de los cuatro ejemplares de cráneo de Anquilosaurio en el mundo - EFE",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzM1X2NzWmxPV2NJcXc1RDhHcVoycFhtcklHS0hDZ1piSlgzNmVFV19HeW1lS1lqWXVOVHc1TWdaSE13eV82NWo5WlNpSkVMcWRucWh0UTI2TVpZSUtIanpaTlFUVnI2Z1pEeDJyQ3NYUlZPSk1rWVJOZHB0cld2YktQTUNxclpSc1I1cjd3?oc=5",
+   "fuente": "EFE - Agencia de noticias",
+   "idioma": "es",
+   "fecha": "2026-12-18T19:21+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Espectáculo en Nochebuena: la Luna fría será la superluna más cercana a la Tierra desde 2018",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnR2MG1naU14Zzl4Z0FLak9hRVo2a0FQUlNXSGpTalZTVXhCUzNGUXo0VkUyamxzLWlYZnZoUEFpWS1RMDZWb0g4anFvaTNERG84dGpCRjlzX0lvcGxpRU1fWll1RnV4RlhSNXJfMVkxRThlcXpRWlpNSXVwaE11Wk1sU3BJdkd6aGdpNGZsZlN0SnNXbXNtbjNKZEt3eWQtdVVVS3FGaWI4b3J0ZzdhRFNqc2t3OXBoXzdfMDBGQkFiQlJoNGprYUZpYw?oc=5",
+   "fuente": "UnoTV",
+   "idioma": "es",
+   "fecha": "2026-12-18T19:08+00:00",
+   "foto": null
+  }
+ ],
+ "fallas": []
+}
