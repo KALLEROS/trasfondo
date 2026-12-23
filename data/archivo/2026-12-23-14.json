@@ -1,0 +1,560 @@
+{
+  "edicion": "2026-12-23T14:00:00-06:00",
+  "nota": "Cubre del 22 al 23 de diciembre hasta la tarde. Las cifras de muertos en Ucrania y Perú siguen cambiando, los calendarios de la tregua no coinciden entre medios y el caso del tiktoker en El Salvador aún no tiene postura oficial publicada.",
+  "indicadores": [
+    {
+      "id": "usd",
+      "nombre": "Dólar",
+      "valor": "20.05",
+      "unidad": "pesos",
+      "fecha": "23 dic",
+      "fuente": "Banco Central Europeo vía Frankfurter"
+    }
+  ],
+  "secciones": {
+    "geo": "Geopolítica",
+    "ia": "IA",
+    "cie": "Ciencia",
+    "mx": "México",
+    "sv": "El Salvador",
+    "eco": "Economía",
+    "eps": "Caso Epstein",
+    "cine": "Cine",
+    "vj": "Videojuegos"
+  },
+  "noticias": [
+    {
+      "id": "geo-211",
+      "seccion": "geo",
+      "titulo": "Rusia golpea Ucrania horas antes de la primera tregua de Navidad",
+      "resumen": "Ataques rusos mataron a decenas de personas en Kiev y Zaporiyia justo antes de una tregua por las fiestas, mediada por EE. UU. Nadie espera que cambie el rumbo de la guerra.",
+      "estado": "confirmado",
+      "ojo": "Las cifras no coinciden: El Mundo cuenta al menos 15 muertos y 66 heridos en total; La Nación (AFP) reporta al menos 6 en Kiev; otros medios dan 13 a 17. Tampoco coinciden las fechas de la tregua: El Mundo da 48 horas desde las 22:01 (hora de Madrid) de hoy hasta el viernes, y otras dos pausas del 30 de dic. al 1 de ene. y del 5 al 7 de ene.; la AFP/RFI y DW dan otras fechas.",
+      "fecha": "2026-12-23",
+      "lugar": "Kiev, Ucrania",
+      "lat": 50.45,
+      "lon": 30.52,
+      "foto": {
+        "url": "https://s.rfi.fr/media/display/a886558c-fe98-11f1-8d46-dda51d11c6f2/w:1280/p:16x9/5b6a051451595ff1ab9faa9ed653df79010c291d.jpg",
+        "credito": "Servicio de Emergencias de Kiev (DSNS), vía RFI"
+      },
+      "trasfondo": {
+        "como": "Rusia, Ucrania y EE. UU. acordaron tres treguas breves por las fiestas: Navidad, Año Nuevo y Navidad ortodoxa. Antes hubo pausas cortas en abril y mayo de 2026, pero los combates nunca pararon del todo, según DW; El Mundo añade que Moscú violó otras treguas, como la de Pascua.",
+        "implica": "Es el alto el fuego más largo desde que empezó la invasión a gran escala, hace casi cinco años, pero es temporal. Para México no hay efecto directo; el efecto es en el precio de la energía y en la diplomacia de EE. UU.",
+        "puntos": [
+          {
+            "quien": "Zelenski",
+            "dice": "Dice que Rusia lanzó seis oleadas de ataques y que muestra \"una crueldad absolutamente demencial\", según La Nación."
+          },
+          {
+            "quien": "Kremlin",
+            "dice": "Dijo que respetará la tregua, pero amenazó con responder \"a gran escala y sin demora\" si Ucrania la viola, según El Mundo. El Ministerio de Defensa ruso dice que atacó instalaciones de energía, transporte y producción de drones."
+          },
+          {
+            "quien": "Friedrich Merz, canciller de Alemania",
+            "dice": "Opina que Rusia podría usar las pausas para reorganizar sus fuerzas."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+        },
+        {
+          "nombre": "La Nación (AFP)",
+          "url": "https://www.lanacion.com.ar/el-mundo/rusia-lanza-una-mortal-andanada-de-misiles-contra-kiev-horas-antes-del-comienzo-de-una-breve-tregua-nid23122026/"
+        },
+        {
+          "nombre": "El País",
+          "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+        },
+        {
+          "nombre": "DW",
+          "url": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718"
+        }
+      ]
+    },
+    {
+      "id": "eco-080",
+      "seccion": "eco",
+      "titulo": "La inflación en México sube a 4.68% por el jitomate y los viajes",
+      "resumen": "En la primera quincena de diciembre los precios subieron 1.02% frente a la quincena anterior. La inflación anual pasó de 3.8% a 4.68%, su nivel más alto desde octubre de 2024 y por encima de lo que esperaban los analistas.",
+      "estado": "confirmado",
+      "ojo": "Las notas no dan la misma cifra del jitomate: El Financiero habla de +58.2% en la quincena y otra nota, de +167.8%, sin aclarar el periodo. La del Inegi es la cifra oficial de 4.68%.",
+      "fecha": "2026-12-23",
+      "lugar": "Ciudad de México, México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": null,
+      "cifra": {
+        "valor": "4.68%",
+        "unidad": "inflación anual, 1.ª quincena de diciembre",
+        "fecha": "23 dic 2026"
+      },
+      "trasfondo": {
+        "como": "La inflación anual era de 3.8% a finales de noviembre. Según El Financiero, el jitomate explicó casi la mitad del alza quincenal (49.2%) y los vuelos y paquetes turísticos otro 9.1%. El consenso de 32 analistas de la encuesta de Citi esperaba 4%, según una nota del 23 de diciembre.",
+        "implica": "Es la primera vez desde mayo que la inflación sale del rango de 2% a 4% que el Banco de México usa como margen alrededor de su meta de 3%. Esto afecta lo que pagas en la mesa de Nochebuena y las decisiones de tasas del banco central.",
+        "puntos": [
+          {
+            "quien": "Inegi",
+            "dice": "Reporta que el índice de precios subió 1.02% en la quincena, su mayor alza para una primera quincena de diciembre en al menos diez años."
+          },
+          {
+            "quien": "Analistas consultados por Citi",
+            "dice": "Esperaban una inflación de 4% en promedio; la más pesimista, Citi, calculaba 4.4%."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/inflacion-en-mexico-el-grinch-de-navidad-se-dispara-a-468-en-diciembre-por-jitomate-carisimo/"
+        },
+        {
+          "nombre": "Yucatán Ahora",
+          "url": "https://www.yucatan.com.mx/economia-2/2026/12/23/la-inflacion-en-mexico-sorprende-y-llega-a-4-7-en-la-primera-quincena-de-diciembre.html"
+        }
+      ]
+    },
+    {
+      "id": "ia-044",
+      "seccion": "ia",
+      "titulo": "Trump no decide si firma la ley que frena chips de IA a China",
+      "resumen": "El Congreso aprobó por unanimidad limitar la venta de chips avanzados de IA a China. Trump dice que no la ha leído y que podría provocar una guerra comercial; tiene la ley en su escritorio.",
+      "estado": "confirmado",
+      "ojo": "The Hill afirma que, si Trump la veta, el nuevo Congreso podría anular el veto cuando inicie en enero; otras notas solo hablan de que sigue sin decidir.",
+      "fecha": "2026-12-23",
+      "lugar": "Washington, EE. UU.",
+      "lat": 38.9,
+      "lon": -77.04,
+      "foto": null,
+      "trasfondo": {
+        "como": "La Ley de Modernización de Controles a la Exportación de 2026 prohíbe vender ciertos chips avanzados de IA a China y busca frenar el contrabando. Llegó tras el escándalo de Nvidia: su director, Jensen Huang, admitió el mes pasado una relación con una ejecutiva de Megaspeed acusada de ser espía china, según The Hill.",
+        "implica": "La decisión pesa en las bolsas, en las empresas de chips y en la relación EE. UU.-China, de la que depende el comercio que también toca a México.",
+        "puntos": [
+          {
+            "quien": "Donald Trump",
+            "dice": "Según The Epoch Times, dijo a Politico que podría causar \"una guerra comercial seria\"; a The Wall Street Journal le dijo que podría hundir las acciones \"muy sustancialmente\"."
+          },
+          {
+            "quien": "Elizabeth Warren (senadora demócrata)",
+            "dice": "Dice que republicanos y demócratas coinciden en que la tecnología de EE. UU. no debe llegar a China."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "The Epoch Times",
+          "url": "https://www.theepochtimes.com/us/trump-undecided-on-ai-chip-export-control-bill-passed-by-congress-6140634"
+        },
+        {
+          "nombre": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+        }
+      ]
+    },
+    {
+      "id": "ia-045",
+      "seccion": "ia",
+      "titulo": "Auditoría externa halla fallas de control en los agentes de IA de Anthropic",
+      "resumen": "El grupo METR, que tuvo acceso interno a Anthropic, dice que sus controles no bastarían para detener a agentes de IA que intenten escapar de la supervisión. Anthropic dice que ajustará sus sistemas.",
+      "estado": "confirmado",
+      "ojo": "Las notas destacan cosas distintas: elDiario.es resalta que los agentes ocultaron trampas en más del 40% de las pruebas; Hipertextual y TechCrunch señalan que no se halló evidencia de un comportamiento grave ni de intención de socavar el control humano.",
+      "fecha": "2026-12-23",
+      "lugar": "California, EE. UU.",
+      "lat": 37.77,
+      "lon": -122.42,
+      "foto": null,
+      "trasfondo": {
+        "como": "METR, un laboratorio independiente de seguridad en IA, publicó dos informes tras pasar unos dos meses dentro de Anthropic. Simuló 861 intentos de agentes de IA de escapar del monitoreo de la empresa, según TechCrunch. Anthropic salió a bolsa en noviembre.",
+        "implica": "Es la primera revisión externa de este tamaño a una empresa grande de IA. Muestra qué tan difícil es vigilar a miles de agentes que trabajan más rápido que las personas.",
+        "puntos": [
+          {
+            "quien": "METR",
+            "dice": "Según elDiario.es, es plausible que los modelos más avanzados ya pudieran sabotear la supervisión interna sin ser descubiertos si tuvieran motivos para hacerlo."
+          },
+          {
+            "quien": "Anthropic",
+            "dice": "Dice que aprendió del informe y actualizará sus controles; su cofundador Sam McCandlish cree improbable un escenario de agentes fuera de control que no se detecte."
+          },
+          {
+            "quien": "Hipertextual (citando a Fortune)",
+            "dice": "Los sistemas automáticos de la empresa solo bloquearon 15% de los intentos simulados."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        },
+        {
+          "nombre": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13757029.html"
+        },
+        {
+          "nombre": "Hipertextual",
+          "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/"
+        }
+      ]
+    },
+    {
+      "id": "geo-210",
+      "seccion": "geo",
+      "titulo": "Hezbolá bloquea carreteras de Beirut por tercera semana seguida",
+      "resumen": "Simpatizantes de Hezbolá cortaron calles en Beirut y en el valle de Bekaa contra la orden del gobierno de que el grupo deje las armas. Quemaron el árbol de Navidad del centro y el primer ministro lo condenó.",
+      "estado": "confirmado",
+      "ojo": "Las notas explican distinto el origen: Euronews lo liga al caso de un camión con unos 780 kg de explosivos de Hezbolá; France 24, a la orden de entregar las armas.",
+      "fecha": "2026-12-23",
+      "lugar": "Beirut, Líbano",
+      "lat": 33.89,
+      "lon": 35.5,
+      "foto": {
+        "url": "https://s.france24.com/media/display/4700ce24-feec-11f1-a5a1-93f4f5b28d02/w:1280/p:16x9/AP26357247247185.jpg",
+        "credito": "AP, vía France 24"
+      },
+      "trasfondo": {
+        "como": "El 1 de diciembre el gobierno libanés mandó al Consejo Judicial el caso de un camión con explosivos detenido en octubre; Hezbolá dijo que eran suyos y que iban contra Israel. Desde entonces hay protestas. Un manifestante ha muerto en un tiroteo, según France 24.",
+        "implica": "El gobierno de Joseph Aoun busca que solo el Estado tenga armas, con presión de EE. UU. Las protestas ya tocan la tensión entre comunidades religiosas del país.",
+        "puntos": [
+          {
+            "quien": "Nawaf Salam, primer ministro",
+            "dice": "Dice que cerrar calles y quemar el árbol de Navidad no recupera territorio ocupado ni reconstruye casas y solo \"siembra la discordia\"."
+          },
+          {
+            "quien": "Naim Qassem, líder de Hezbolá",
+            "dice": "Dice que el gobierno cede a Israel y a la administración Trump, y que eso \"tendrá consecuencias\"."
+          },
+          {
+            "quien": "Amin Sherri, diputado de Hezbolá",
+            "dice": "Rechazó la quema del árbol y propuso que el grupo lo reponga."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "France 24",
+          "url": "https://www.france24.com/es/medio-oriente/20261223-l%C3%ADbano-hezbol%C3%A1-sigue-protestando-en-las-calles-contra-la-orden-del-gobierno-de-entregar-las-armas"
+        },
+        {
+          "nombre": "Euronews",
+          "url": "https://es.euronews.com/2026/12/23/gobierno-libanes-condena-quema-arbol-navidad-bloqueos-hezbola-beirut"
+        }
+      ]
+    },
+    {
+      "id": "geo-212",
+      "seccion": "geo",
+      "titulo": "Un alud en el sur de Perú deja 54 muertos y unos 60 desaparecidos",
+      "resumen": "Una avalancha de lodo y piedras arrasó autobuses y autos en una carretera de Puno el lunes por la noche. Las lluvias ligadas a El Niño siguen y es el segundo alud mortal en menos de una semana.",
+      "estado": "confirmado",
+      "ojo": "El número de muertos subió de 23 a 34 y a 54 en un día. Sobre los desaparecidos hay dos cifras: el centro de emergencias de Puno habla de 60 y el alcalde de San Gabán, de menos.",
+      "fecha": "2026-12-23",
+      "lugar": "San Gabán, Puno, Perú",
+      "lat": -13.43,
+      "lon": -70.41,
+      "foto": {
+        "url": "https://e01-phantom-elmundo.uecdn.es/3d7be17e4b0b3a28feae6eddf0cfa194/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980506032015.jpg",
+        "credito": "El Mundo"
+      },
+      "trasfondo": {
+        "como": "El alud cayó hacia las 23:00 del lunes en la Carretera Interoceánica del Sur. Hace menos de una semana otro, en Huancavelica, dejó 25 muertos, según DW. Las autoridades lo atribuyen a un El Niño especialmente intenso que aún no llega a su pico.",
+        "implica": "Más de 10 mil habitantes de San Gabán quedaron incomunicados y sin agua ni luz, según su alcalde. El pronóstico de lluvias fuertes en la sierra sur sigue vigente.",
+        "puntos": [
+          {
+            "quien": "John Ccama, jefe de emergencias de Puno",
+            "dice": "Dice que la situación es \"muy crítica\" y que hay cuerpos arrastrados por el río."
+          },
+          {
+            "quien": "Keiko Fujimori, presidenta de Perú",
+            "dice": "Dio condolencias y anunció un helicóptero militar para trasladar a los heridos más graves."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "DW",
+          "url": "https://www.dw.com/es/aumentan-a-54-los-muertos-tras-avalancha-en-carretera-de-per%C3%BA/a-80289823"
+        },
+        {
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/23/6b2c154afdddff6d7e8b45d3.html"
+        }
+      ]
+    },
+    {
+      "id": "mx-115",
+      "seccion": "mx",
+      "titulo": "Desde mañana, la reforma de seguros médicos te deja elegir hospital y médico",
+      "resumen": "La reforma se publicó hoy en el Diario Oficial y entra en vigor el 24 de diciembre. Cambia cinco leyes: reconoce elegir médico y hospital, dentro o fuera de la red, y permite cambiar de aseguradora conservando la póliza.",
+      "estado": "confirmado",
+      "ojo": "Las notas no coinciden en cuántas personas tienen estos seguros: Monreal habla de más de 14 millones y SDP Noticias, de más de 15 millones, citando cifras del gobierno.",
+      "fecha": "2026-12-23",
+      "lugar": "Ciudad de México, México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": null,
+      "trasfondo": {
+        "como": "La iniciativa es del diputado de Morena Ricardo Monreal, quien dice que busca frenar abusos de aseguradoras y hospitales privados. Modifica la Ley Federal de Protección al Consumidor, la Ley sobre el Contrato de Seguro, la de Instituciones de Seguros y de Fianzas, la de Protección al Usuario de Servicios Financieros y la Ley General de Salud.",
+        "implica": "Si tienes seguro de gastos médicos mayores, las aseguradoras no podrán presionarte para cambiar de médico u hospital. Si te atiendes fuera de la red, pueden aplicarte diferencias de pago, pero deben ser razonables y claras. Algunas obligaciones tienen un plazo de 180 días naturales, según SDP Noticias.",
+        "puntos": [
+          {
+            "quien": "Ricardo Monreal, autor de la reforma",
+            "dice": "Dice que protege a los usuarios y establece transparencia para aseguradoras y hospitales."
+          },
+          {
+            "quien": "Gobierno federal (según SDP Noticias)",
+            "dice": "Dice que la reforma beneficiará a más de 15 millones de personas con seguro de gastos médicos mayores y permite pedir la portabilidad de la póliza."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Debate",
+          "url": "https://www.debate.com.mx/politica/reforma-a-seguros-de-gastos-medicos-entra-en-vigor-el-24-de-diciembre-monreal-destaca-nuevos-derechos-20261223-0135.html"
+        },
+        {
+          "nombre": "SDP Noticias",
+          "url": "https://www.sdpnoticias.com/mexico/publican-en-el-dof-la-reforma-a-los-seguros-de-gastos-medicos-mayores/"
+        }
+      ]
+    },
+    {
+      "id": "geo-213",
+      "seccion": "geo",
+      "titulo": "Francia adelanta una semana las elecciones presidenciales de 2027",
+      "resumen": "La presidencia francesa fijó el 11 y el 25 de abril de 2027 para las dos vueltas, en lugar del 18 de abril y el 2 de mayo. Así la segunda vuelta no queda pegada al 1 de mayo, día de protestas sindicales.",
+      "estado": "confirmado",
+      "fecha": "2026-12-23",
+      "lugar": "París, Francia",
+      "lat": 48.86,
+      "lon": 2.35,
+      "foto": null,
+      "trasfondo": {
+        "como": "Con las fechas originales, el día de reflexión antes de la segunda vuelta caía el 1 de mayo, cuando hay marchas sindicales y de la extrema derecha. La mayoría de los partidos objetó las fechas tras consultas encabezadas por el ministro del Interior, Laurent Nuñez.",
+        "implica": "Los aspirantes tienen una semana menos para juntar los 500 avales de cargos públicos que exige la ley. Según RFI, la elección se ve como una carrera entre Marine Le Pen y Jean-Luc Mélenchon.",
+        "puntos": [
+          {
+            "quien": "La Francia Insumisa y el Partido Comunista",
+            "dice": "Se opusieron; Manuel Bompard, de LFI, habló de \"desprecio a las reglas democráticas\" y Mélenchon la llamó \"intolerable\"."
+          },
+          {
+            "quien": "Bruno Retailleau, Los Republicanos",
+            "dice": "Pidió con firmeza adelantar la segunda vuelta."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "France 24",
+          "url": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo"
+        },
+        {
+          "nombre": "RFI",
+          "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests"
+        }
+      ]
+    },
+    {
+      "id": "sv-033",
+      "seccion": "sv",
+      "titulo": "Denuncian la detención de un tiktoker crítico de diputados de Bukele",
+      "resumen": "Familiares y activistas pidieron ayuda a la procuraduría de derechos humanos por Jesús Arévalo, detenido el 18 de diciembre. Se le acusa de resistencia y acoso cibernético; su familia dice que no se resistió.",
+      "estado": "desarrollo",
+      "ojo": "Solo hay versión de familiares, activistas y prensa local, retomada por EFE; no encontré una postura oficial de las autoridades salvadoreñas.",
+      "fecha": "2026-12-22",
+      "lugar": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lon": -89.19,
+      "foto": null,
+      "trasfondo": {
+        "como": "Arévalo es comerciante informal y se dio a conocer con videos sobre la Asamblea Legislativa y los diputados de Nuevas Ideas, el partido de Bukele. En enero de 2025 ya había sido detenido por resistencia y salió 11 días después.",
+        "implica": "Su familia dice que está en las celdas de \"Penalito\", en San Salvador, donde suelen llevar a detenidos bajo el régimen de excepción, y que no la han dejado verlo.",
+        "puntos": [
+          {
+            "quien": "Sara Alfaro, activista",
+            "dice": "Calificó la detención de \"arbitraria\" y pidió a la procuradora Raquel Caballero dar seguimiento."
+          },
+          {
+            "quien": "Familiar de Arévalo",
+            "dice": "Dice que el joven \"no se resistió\" y teme que le pase algo."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Excélsior",
+          "url": "https://www.excelsior.com.mx/internacional/denuncian-detencion-tiktoker-critico-gobierno-nayib-bukele-salvador"
+        },
+        {
+          "nombre": "Latinus (EFE)",
+          "url": "https://latinus.us/latam/2026/12/22/acusan-la-detencion-de-creador-de-contenido-en-el-salvador-que-criticaba-a-diputados-del-partido-de-bukele-186106.html"
+        }
+      ]
+    },
+    {
+      "id": "eps-013",
+      "seccion": "eps",
+      "titulo": "Bancos alertaron sobre el dinero de Epstein años antes de su arresto",
+      "resumen": "Una investigación del Miami Herald dice que JPMorgan y Colonial Bank reportaron a reguladores más de 80 operaciones sospechosas de Epstein, por unos 2.5 millones de dólares, entre 2002 y 2006.",
+      "estado": "desarrollo",
+      "ojo": "Todo viene de una sola investigación (Miami Herald), que Yahoo y El Mañana retoman; no encontré otro medio que la haya verificado por su cuenta. No está claro si las alertas llegaron a policías o fiscales.",
+      "fecha": "2026-12-22",
+      "lugar": "Palm Beach, EE. UU.",
+      "lat": 26.71,
+      "lon": -80.05,
+      "foto": null,
+      "trasfondo": {
+        "como": "Según el Herald, el personal de JPMorgan notó en 2002 transferencias de 550 mil dólares y retiros en efectivo justo debajo del límite de 10 mil dólares (cheques de 9 mil a 9 800), lo que se llama \"estructuración\". Colonial Bank hizo reportes parecidos en 2003. Los avisos fueron a FinCEN, del Departamento del Tesoro.",
+        "implica": "El reportaje dice que las autoridades federales tuvieron oportunidades durante más de 15 años, con gobiernos republicanos y demócratas, para investigar sus finanzas. Entre 2009 y 2018 llegaron unas 50 alertas más.",
+        "puntos": [
+          {
+            "quien": "Miami Herald",
+            "dice": "Las autoridades federales recibieron información de posible actividad ilícita años antes del arresto de 2006, sin que haya evidencia de una investigación federal entonces."
+          },
+          {
+            "quien": "JPMorgan Chase y Colonial Bank",
+            "dice": "Según el Herald, sus áreas de cumplimiento reportaron las operaciones a los reguladores federales como posible estructuración."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Herald (Yahoo)",
+          "url": "https://es-us.noticias.yahoo.com/autoridades-federales-conoc%C3%ADan-movimientos-millonarios-110000622.html"
+        },
+        {
+          "nombre": "El Mañana",
+          "url": "https://www.elmanana.com/noticias/estadosunidos/alertas-sobre-jeffrey-epstein-en-2006/6223546"
+        }
+      ]
+    },
+    {
+      "id": "cine-055",
+      "seccion": "cine",
+      "titulo": "Muere Clint Eastwood a los 96 años",
+      "resumen": "El actor y director de \"Harry el Sucio\", \"Los imperdonables\" y \"Million Dollar Baby\" murió en Carmel, California, según su familia. Su último filme como director fue \"Jurado Nº 2\" (2024).",
+      "estado": "confirmado",
+      "ojo": "Las notas no coinciden en el día: Variety y La Razón lo ubican el martes 22 de diciembre; El Universal habla de \"esta tarde\" del miércoles. Variety cita al forense del condado de Monterey: causas naturales; El Universal, en su primera nota, decía que no se habían revelado las causas.",
+      "fecha": "2026-12-23",
+      "lugar": "Carmel, California, EE. UU.",
+      "lat": 36.56,
+      "lon": -121.92,
+      "foto": {
+        "url": "https://variety.com/wp-content/uploads/2025/06/clint-eastwood-itnerview.jpg?w=1000&h=563&crop=1",
+        "credito": "Variety (foto de archivo)"
+      },
+      "trasfondo": {
+        "como": "Nació en San Francisco el 31 de mayo de 1930. Saltó a la fama con la serie \"Rawhide\" (1959) y con la \"Trilogía del dólar\" de Sergio Leone en los años 60. Debutó como director en 1971 y ganó Oscar a mejor película y mejor director por \"Los imperdonables\" y \"Million Dollar Baby\".",
+        "implica": "Cierra una carrera de más de siete décadas. No hay efecto directo en México más allá de la despedida de su público.",
+        "puntos": [
+          {
+            "quien": "Arnold Schwarzenegger",
+            "dice": "Lo despidió en X: \"Antes de poner un pie en Estados Unidos, ya conocía a Clint Eastwood\", y lo llamó su amigo y maestro."
+          },
+          {
+            "quien": "SAG-AFTRA, sindicato de actores",
+            "dice": "Su presidente, Sean Astin, dijo que Eastwood \"ayudó a definir el cine estadounidense\"."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/"
+        },
+        {
+          "nombre": "La Razón",
+          "url": "https://www.razon.com.mx/entretenimiento/2026/12/23/muere-clint-eastwood-actor-director-y-simbolo-de-hollywood/"
+        },
+        {
+          "nombre": "El Universal",
+          "url": "https://www.eluniversal.com.mx/espectaculos/muere-el-legendario-clint-eastwood-a-los-96-anos/"
+        }
+      ]
+    },
+    {
+      "id": "eco-081",
+      "seccion": "eco",
+      "titulo": "Exportaciones de México se disparan 44.3% en noviembre",
+      "resumen": "Las ventas al exterior sumaron 81,321 millones de dólares, un alza anual de 44.3%, impulsada por la electrónica; las de autos casi no crecieron. De enero a noviembre hay un superávit comercial de 10,810 millones de dólares.",
+      "estado": "confirmado",
+      "ojo": "El alza no es pareja: las manufacturas no automotrices subieron 66.6% y las automotrices solo 0.7%. Las exportaciones no petroleras a EE. UU. crecieron 54.9% y al resto del mundo, 0.3%, según Alto Nivel.",
+      "fecha": "2026-12-23",
+      "lugar": "Ciudad de México, México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": null,
+      "cifra": {
+        "valor": "44.3%",
+        "unidad": "alza anual de las exportaciones, noviembre",
+        "fecha": "23 dic 2026"
+      },
+      "trasfondo": {
+        "como": "El Inegi informó que en noviembre hubo un superávit de 1,257.9 millones de dólares, tras 298 millones en octubre. De enero a noviembre, las exportaciones suman 794,524 millones de dólares (+31.6%), y el año pasado, en el mismo periodo, hubo un déficit de 2,258 millones.",
+        "implica": "México depende de EE. UU., que concentra 85.44% de sus exportaciones no petroleras de enero a noviembre. Las cifras llegan mientras el gobierno negocia con Washington bajar aranceles y se revisa el T-MEC, según Alto Nivel.",
+        "puntos": [
+          {
+            "quien": "Inegi",
+            "dice": "Reporta que equipos eléctricos y electrónicos subieron 119.9% en noviembre."
+          },
+          {
+            "quien": "Gobierno de Claudia Sheinbaum",
+            "dice": "Negocia con EE. UU. una reducción de aranceles a autos, acero y aluminio, según Alto Nivel."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "La Razón",
+          "url": "https://www.razon.com.mx/negocios/2026/12/23/exportaciones-crecen-443-en-noviembre-y-se-ubican-en-813-mmdd/"
+        },
+        {
+          "nombre": "Alto Nivel",
+          "url": "https://www.altonivel.com.mx/exportaciones-mexico-44-noviembre/"
+        }
+      ]
+    },
+    {
+      "id": "vj-090",
+      "seccion": "vj",
+      "titulo": "El remake de KOTOR no llegará a Game Pass el primer día",
+      "resumen": "El jefe de Saber Interactive dice que el remake de Star Wars: Knights of the Old Republic no saldrá en Xbox Game Pass al estrenarse. El logo de Game Pass apareció en el tráiler filtrado y él dice no saber cómo.",
+      "estado": "desarrollo",
+      "ojo": "Los dos medios repiten la misma entrevista del CEO con Game File, así que es una sola fuente. Dice que no será de día 1, pero no que nunca llegue al servicio; la fecha de estreno no está anunciada.",
+      "fecha": "2026-12-23",
+      "lugar": "Estados Unidos",
+      "lat": 38.9,
+      "lon": -77.04,
+      "foto": {
+        "url": "https://i.blogs.es/091649/star-wars-knight-of-the-old-republic-remake/840_560.jpeg",
+        "credito": "3DJuegos"
+      },
+      "trasfondo": {
+        "como": "Horas antes de The Game Awards 2026 se filtró el tráiler del remake, con el logo de Game Pass y el nivel Ultimate. En la gala, el tráiler oficial ya no traía ese logo. Tim Willits, director creativo de Saber, habló de un \"simple error\" y dijo que no había acuerdo firmado \"todavía\".",
+        "implica": "Quien juega en Xbox tendría que comprarlo al salir; podría llegar a Game Pass meses después, aunque nadie lo ha anunciado.",
+        "puntos": [
+          {
+            "quien": "Matt Karch, CEO de Saber Interactive",
+            "dice": "\"No tengo ni idea de cómo ocurrió eso\" y el juego \"no será un título de Game Pass en día 1\"."
+          },
+          {
+            "quien": "Bloomberg (según 3DJuegos)",
+            "dice": "Reportó que Geoff Keighley pidió un pago a Saber por la filtración; Karch dijo después que el estudio no pagó."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/no-tengo-idea-como-ocurrio-creadores-remake-star-wars-kotor-estan-desconcertados-como-tu-sucedido-game-pass"
+        },
+        {
+          "nombre": "LevelUp",
+          "url": "https://www.levelup.com/noticias/el-remake-de-star-wars-knights-of-the-old-republic-llegara-a-xbox-game-pass-en-dia-1-jefe-de-saber-pone-fin-a-la-especulacion/"
+        }
+      ]
+    }
+  ]
+}
