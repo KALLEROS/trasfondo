@@ -1,0 +1,657 @@
+{
+  "edicion": "2026-12-22T14:00:00-06:00",
+  "nota": "Cubre sobre todo del 20 al 22 de diciembre. Se aclaró lo que estaba en disputa sobre la ley Epstein; la revisión de sus alertas bancarias viene de un solo periódico.",
+  "indicadores": [
+    {
+      "id": "usd",
+      "nombre": "Dólar",
+      "valor": "19.96",
+      "unidad": "pesos",
+      "fecha": "22 dic",
+      "fuente": "FIX de Banxico"
+    }
+  ],
+  "secciones": {
+    "geo": "Geopolítica",
+    "ia": "IA",
+    "cie": "Ciencia",
+    "mx": "México",
+    "sv": "El Salvador",
+    "eco": "Economía",
+    "eps": "Caso Epstein",
+    "cine": "Cine",
+    "vj": "Videojuegos"
+  },
+  "noticias": [
+    {
+      "id": "geo-208",
+      "seccion": "geo",
+      "titulo": "Trump: “ningún plan inmediato” de volver a atacar Irán",
+      "resumen": "Lo dijo tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot, en Florida. Prefiere seguir con la presión económica.",
+      "estado": "confirmado",
+      "ojo": "“Sin plan inmediato” no es una promesa: Trump no descartó atacar más adelante.",
+      "fecha": "2026-12-22",
+      "lugar": "Palm Beach, Florida",
+      "lat": 26.7,
+      "lon": -80.0,
+      "foto": {
+        "url": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/IMG_5114.jpeg?h=f2ab316f&itok=Vt0Zc-xb",
+        "credito": "Al-Monitor"
+      },
+      "trasfondo": {
+        "como": "Estados Unidos e Israel lanzaron ataques conjuntos contra Irán hace casi 10 meses. Eso desató una guerra regional y el cierre del estrecho de Ormuz al petróleo. Eisenkot, un exgeneral, reemplazó a Benjamin Netanyahu el 10 de diciembre tras ganarle las elecciones.",
+        "implica": "Baja, por ahora, el riesgo de otra ronda de ataques grandes. Trump también dijo que apoyaría a Israel si entra por la fuerza a desarmar a Hamás, así que la tensión puede moverse a Gaza.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "Dice que a Irán le va muy mal, con inflación alta, y que por ahora no hace falta atacar."
+          },
+          {
+            "quien": "Eisenkot",
+            "dice": "Dice que no busca reanudar los grandes combates y que cambiar el régimen iraní no es una meta alcanzable. Su prioridad es que Irán no tenga un arma nuclear."
+          },
+          {
+            "quien": "Netanyahu",
+            "dice": "El mismo martes pidió a ambos lanzar nuevos ataques contra Irán."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+        },
+        {
+          "nombre": "AP vía WTVY",
+          "url": "https://www.wtvy.com/2026/12/23/trump-israels-eisenkot-discuss-iran-gaza-syria-their-first-face-to-face-talks/"
+        },
+        {
+          "nombre": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        }
+      ]
+    },
+    {
+      "id": "ia-044",
+      "seccion": "ia",
+      "titulo": "El Congreso de EE. UU. aprueba frenar la venta de chips de IA a China",
+      "resumen": "La Cámara votó 331 a 0 y el Senado ya la había aprobado. Falta la firma de Trump, que solo dijo “ya veremos”. Las acciones de chips cayeron.",
+      "estado": "confirmado",
+      "ojo": "Aún no es ley. Según NBC, Trump tiene 10 días para vetarla; el Congreso tendría votos de sobra para anular el veto.",
+      "fecha": "2026-12-22",
+      "lugar": "Washington",
+      "lat": 38.9,
+      "lon": -77.0,
+      "foto": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261118-nvidia-mn-1140-1dbc8c.jpg",
+        "credito": "NBC News"
+      },
+      "trasfondo": {
+        "como": "El paquete junta tres leyes y avanzó rápido por el escándalo de Nvidia y las dudas sobre chips que habrían llegado a China. Prohíbe dar permisos para vender a empresas en China los chips más potentes, como los Blackwell de Nvidia, y pide avisar al Congreso 15 días antes en modelos anteriores.",
+        "implica": "También presiona a empresas de otros países, como la holandesa ASML, que fabrica las máquinas para hacer chips. El martes el Nasdaq bajó cerca de 1% y el índice de empresas de chips cayó 4.6%.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "Dice que la está revisando y que le preocupa que tire las acciones de las empresas de chips."
+          },
+          {
+            "quien": "Senadora Elizabeth Warren",
+            "dice": "Dice que es un paso para que la IA no se use contra Estados Unidos."
+          },
+          {
+            "quien": "Rob Jetten, primer ministro de Países Bajos",
+            "dice": "La llama innecesaria y dice que se opondrá a una ley que afecte la soberanía de su país."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+        },
+        {
+          "nombre": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        }
+      ]
+    },
+    {
+      "id": "mx-113",
+      "seccion": "mx",
+      "titulo": "Entra en vigor la nueva ley del IMSS-Bienestar",
+      "resumen": "Se publicó este martes y rige desde el 23 de diciembre. Si un estado quiere salirse del sistema, tendrá que hacerlo en una transición de al menos 10 años.",
+      "estado": "confirmado",
+      "fecha": "2026-12-22",
+      "lugar": "Ciudad de México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": {
+        "url": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/11/11/6af4807cb1cd8.jpeg",
+        "credito": "Excélsior"
+      },
+      "trasfondo": {
+        "como": "El IMSS-Bienestar atiende gratis a personas sin seguridad social en 24 estados. El Congreso aprobó la ley en la primera quincena de diciembre. El 6 de junio de 2027 habrá elección de gobernador en 13 de esos 24 estados.",
+        "implica": "Si no tienes seguro, la ley busca que un cambio de gobierno en tu estado no corte consultas, cirugías ni medicinas. Desde el 1 de enero de 2027, si un estado no paga su parte, Hacienda podrá descontársela del dinero federal que recibe.",
+        "puntos": [
+          {
+            "quien": "Claudia Sheinbaum",
+            "dice": "Dice que la salida ordenada evita dejar a la gente sin servicio si llega otro partido."
+          },
+          {
+            "quien": "Paulina Fernández Rubio, diputada del PAN",
+            "dice": "Acusó a Morena de imponer a los estados un esquema que concentra el dinero en el gobierno federal."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Excélsior",
+          "url": "https://www.excelsior.com.mx/nacional/nueva-ley-imss-bienestar-entra-vigor-miercoles-formaliza-centralizacion-servicios"
+        },
+        {
+          "nombre": "El Imparcial",
+          "url": "https://www.elimparcial.com/mexico/2026/12/22/ante-las-elecciones-de-2027-nueva-ley-del-imss-bienestar-impide-que-los-gobernadores-retiren-de-inmediato-a-sus-estados-del-sistema-federal-de-salud-y-garantiza-la-continuidad-de-la-atencion-medica-gratuita-durante-una-transicion-de-al-menos-10-anos/"
+        }
+      ]
+    },
+    {
+      "id": "geo-205",
+      "seccion": "geo",
+      "titulo": "EE. UU. confirma ejercicios militares cerca de Cuba",
+      "resumen": "El Comando Sur dice que entrena en el Caribe, también cerca de la base de Guantánamo. Cuba promete resistir cualquier ataque.",
+      "estado": "confirmado",
+      "ojo": "Lo confirmado son los ejercicios. Ninguna de estas fuentes reporta una orden de atacar Cuba.",
+      "fecha": "2026-12-22",
+      "lugar": "Bahía de Guantánamo, Cuba",
+      "lat": 19.9,
+      "lon": -75.1,
+      "foto": {
+        "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/46ce/live/5dd45750-fe4d-11f1-a920-f130f17cd0c3.jpg",
+        "credito": "BBC News Mundo"
+      },
+      "trasfondo": {
+        "como": "Washington mantiene un bloqueo petrolero a Cuba desde enero y ha sumado sanciones. El 3 de enero, fuerzas de EE. UU. capturaron al presidente venezolano Nicolás Maduro, y desde entonces se especula si Cuba sigue. La semana pasada Trump dijo que algo “muy dramático y positivo” podría pasar ahí en los próximos dos años.",
+        "implica": "Una escalada tocaría de cerca a México por la migración, el turismo en el Caribe y la relación con Washington. El bloqueo ya golpea la energía, el turismo y la minería de la isla.",
+        "puntos": [
+          {
+            "quien": "Comando Sur de EE. UU.",
+            "dice": "Dice que practica intercepción marítima, rescate de personal y evacuación de heridos."
+          },
+          {
+            "quien": "Miguel Díaz-Canel",
+            "dice": "Advierte que quien ataque encontrará “el infierno en la tierra”."
+          },
+          {
+            "quien": "Marco Rubio",
+            "dice": "Dice que Cuba es un Estado fallido que tiene que cambiar, y que será un proceso, no un solo evento."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "BBC News Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo"
+        },
+        {
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aac73e4d4d80a608b45a3.html"
+        },
+        {
+          "nombre": "Excélsior",
+          "url": "https://www.excelsior.com.mx/internacional/estados-unidos-realiza-ejercicios-militares-cerca-cuba-medio-tensiones-con-habana"
+        }
+      ]
+    },
+    {
+      "id": "mx-114",
+      "seccion": "mx",
+      "titulo": "Suman 19 mexicanos muertos en custodia u operativos de ICE",
+      "resumen": "El caso más reciente es un hombre de 37 años detenido en Tennessee. México pide una investigación completa y analiza qué más puede hacer.",
+      "estado": "confirmado",
+      "ojo": "Circula “más de 30 mexicanos”. Ese número es de migrantes de todos los países muertos en custodia en 2026; los mexicanos son 19 desde 2025.",
+      "fecha": "2026-12-22",
+      "lugar": "Knoxville, Tennessee",
+      "lat": 35.96,
+      "lon": -83.92,
+      "foto": null,
+      "trasfondo": {
+        "como": "ICE es la agencia migratoria de Estados Unidos. Según ella, el hombre fue detenido el 14 de diciembre, tuvo una aparente convulsión y murió en un hospital, presuntamente por una hemorragia cerebral. La cuenta de México empieza en enero de 2025: 16 personas en custodia y 3 durante operativos.",
+        "implica": "México enviará una nota diplomática y pide los reportes médicos. Hasta noviembre había mandado 22 comunicaciones a fiscalías de Estados Unidos y recibido 11 respuestas.",
+        "puntos": [
+          {
+            "quien": "Claudia Sheinbaum",
+            "dice": "Lo llama indignante y una violación a los derechos humanos."
+          },
+          {
+            "quien": "ICE",
+            "dice": "Asegura que da atención médica completa y mantiene entornos seguros y humanos."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Publimetro",
+          "url": "https://www.publimetro.com.mx/nacional/2026/12/22/mexico-nuevas-medidas-muertes-mexicanos-ice/"
+        },
+        {
+          "nombre": "Luz Noticias",
+          "url": "https://www.luznoticias.mx/2026-12-22/mexico/sheinbaum-condena-muerte-de-mexicano-bajo-custodia-del-ice-en-eu-suman-19-fallecidos/320441"
+        },
+        {
+          "nombre": "Magma Noticias",
+          "url": "https://mgmnoticias.mx/noticias/muere-mexicano-custodia-ice-tennessee-migrantes-fallecidos-2026"
+        }
+      ]
+    },
+    {
+      "id": "eco-078",
+      "seccion": "eco",
+      "titulo": "S&P le baja la calificación a Nvidia por fallas de control interno",
+      "resumen": "Pasó de AA a AA-, con perspectiva negativa. La agencia culpa a la supervisión de sus directivos, no a sus ventas ni a sus finanzas.",
+      "estado": "confirmado",
+      "ojo": "Las investigaciones no han confirmado ninguna violación a las reglas de exportación, según la propia S&P.",
+      "fecha": "2026-12-22",
+      "lugar": "Santa Clara, California",
+      "lat": 37.37,
+      "lon": -121.96,
+      "foto": null,
+      "trasfondo": {
+        "como": "S&P mide qué tan confiable es una empresa para pagar sus deudas. En noviembre puso a Nvidia en vigilancia por dudas sobre su consejo y el regreso de su director, Jensen Huang. Después la empresa reconoció debilidades importantes en sus controles y hay investigaciones sobre sus exportaciones de chips.",
+        "implica": "AA- sigue siendo una nota alta: el golpe es de confianza. S&P avisa que podría bajarla otra vez si se comprueba una violación a las reglas de exportación o hay una multa.",
+        "puntos": [
+          {
+            "quien": "S&P Global",
+            "dice": "Dice que los directivos no marcaron el ejemplo ni aseguraron que los avisos internos llegaran a quien debían."
+          },
+          {
+            "quien": "Nvidia",
+            "dice": "Asegura que las fallas no causaron errores en sus estados financieros y prepara un plan de corrección."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Capital",
+          "url": "https://capital.es/economia/mercados-e-inversion/s-p-rebaja-el-rating-de-nvidia-a-aa-y-mantiene-la-perspectiva-negativa/244254/"
+        },
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+        },
+        {
+          "nombre": "Diario Estrategia",
+          "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6142966/s-p-rebaja-rating-nvidia-aa-posibles-infracciones-control-exportaciones"
+        }
+      ]
+    },
+    {
+      "id": "eps-012",
+      "seccion": "eps",
+      "titulo": "Ya es ley: el Congreso anuló el veto de Trump sobre los archivos Epstein",
+      "resumen": "Trump la vetó el 16 de diciembre y al día siguiente las dos cámaras lo anularon. Ya hay tres demandas contra el Departamento de Justicia.",
+      "estado": "confirmado",
+      "ojo": "En la edición anterior esto estaba en disputa. Ya se aclaró: sí hubo veto y sí fue anulado.",
+      "fecha": "2026-12-21",
+      "lugar": "Washington",
+      "lat": 38.9,
+      "lon": -77.0,
+      "foto": {
+        "url": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2310022506-21a3e1.jpg?w=1200&crop=1",
+        "credito": "Getty Images vía Newsweek"
+      },
+      "trasfondo": {
+        "como": "La primera ley, de noviembre de 2025, ordenó liberar los archivos. Muchos criticaron que faltaban documentos o que venían tachados. La segunda ley permite que víctimas, fiscales estatales y de distrito pidan los archivos completos y demanden si se los niegan.",
+        "implica": "Ahora los jueces pueden decidir qué se entrega. Dos demandas son de víctimas y piden compensación; la otra es del estado de Oklahoma, que quiere ver archivos retenidos o tachados.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "Dijo que ya se publicó todo lo permitido sin violar la privacidad de las víctimas y que la ley quita recursos a su gobierno."
+          },
+          {
+            "quien": "Víctimas que demandaron en Nueva York",
+            "dice": "Acusan al Departamento de Justicia de no tachar los nombres de algunas de ellas."
+          },
+          {
+            "quien": "Todd Blanche, fiscal general",
+            "dice": "Espera muchos juicios: dice que cumplirán lo que no sea problema y pelearán lo demás."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Newsweek",
+          "url": "https://www.newsweek.com/trump-approval-record-low-congress-overrides-epstein-veto-12850506"
+        },
+        {
+          "nombre": "Moneywise vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/3-lawsuits-hit-justice-department-220000198.html"
+        }
+      ]
+    },
+    {
+      "id": "eps-013",
+      "seccion": "eps",
+      "titulo": "Bancos alertaron sobre el dinero de Epstein años antes de su arresto",
+      "resumen": "El Miami Herald revisó reportes de 2002 a 2006: más de 80 movimientos sospechosos por unos 2.5 millones de dólares. No halló señales de una investigación federal.",
+      "estado": "desarrollo",
+      "ojo": "Es una investigación de un solo periódico; El Mañana la retoma, no la confirma por su cuenta.",
+      "fecha": "2026-12-22",
+      "lugar": "Miami, Florida",
+      "lat": 25.76,
+      "lon": -80.19,
+      "foto": null,
+      "trasfondo": {
+        "como": "En 2002, JP Morgan notó retiros en efectivo de entre 9,000 y 9,800 dólares, justo debajo de los 10,000 que obligan a avisar al gobierno. Reportó una posible maniobra para evadir ese control. Colonial Bank hizo lo mismo en 2003. El primer arresto de Epstein fue en julio de 2006.",
+        "implica": "Sugiere que hubo oportunidades de investigarlo mucho antes, con gobiernos de los dos partidos. Falta saber si la oficina que recibe esas alertas, FinCEN, se las pasó a la policía o a los fiscales.",
+        "puntos": [
+          {
+            "quien": "Miami Herald",
+            "dice": "Sostiene que las autoridades tuvieron numerosas oportunidades en 15 años y no actuaron."
+          },
+          {
+            "quien": "Departamento del Tesoro",
+            "dice": "No respondió si envió las alertas a investigación; dice que los policías pueden consultarlas directamente."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Miami Herald",
+          "url": "https://www.miamiherald.com/news/nation-world/national/article318618011.html"
+        },
+        {
+          "nombre": "El Mañana",
+          "url": "https://www.elmanana.com/noticias/estadosunidos/alertas-sobre-jeffrey-epstein-en-2006/6223546"
+        }
+      ]
+    },
+    {
+      "id": "eco-079",
+      "seccion": "eco",
+      "titulo": "México autoriza la fusión de Volaris y Viva, con condiciones",
+      "resumen": "La Comisión Antimonopolio exige tarifas bajas, 45 rutas nuevas y un auditor independiente. Si incumplen, podría multarlas o deshacer la fusión.",
+      "estado": "confirmado",
+      "ojo": "Todavía no están fusionadas. Dicen que pueden cumplir y esperan cerrar a principios de 2027, pero El CEO reporta que aún no aceptan formalmente las condiciones.",
+      "fecha": "2026-12-22",
+      "lugar": "Ciudad de México",
+      "lat": 19.44,
+      "lon": -99.07,
+      "foto": {
+        "url": "https://elceo.com/wp-content/uploads/2026/12/cna_auditor_independiente_fusion_volaris_viva.jpg",
+        "credito": "Montaje de El CEO"
+      },
+      "trasfondo": {
+        "como": "Las dos aerolíneas de bajo costo anunciaron su unión en diciembre de 2025. Tendrán un mismo dueño, pero cada una conserva su marca y opera por separado. Ya contaban con permisos en Estados Unidos y Colombia.",
+        "implica": "Si viajas en avión: el cobro por equipaje no podrá subir más que la inflación y deben mantener las rutas nacionales actuales y sumar 1.4 millones de asientos al año. Las multas pueden llegar al 12% de sus ingresos anuales.",
+        "puntos": [
+          {
+            "quien": "Andrea Marvan, titular de la Comisión",
+            "dice": "Dice que harán un registro de los bienes de cada aerolínea para que sea posible volver a separarlas."
+          },
+          {
+            "quien": "Volaris y Viva",
+            "dice": "Aseguran que pueden cumplir sin perder el valor de la operación."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "El CEO",
+          "url": "https://elceo.com/negocios/cna-designara-auditor-independiente-para-supervisar-la-fusion-de-volaris-viva/"
+        },
+        {
+          "nombre": "Fortuna y Poder",
+          "url": "https://fortunaypoder.com/corporativos/fusion-volaris-viva-aerolineas-consideran-que-pueden-cumplir-exigencias-de-la-cna"
+        }
+      ]
+    },
+    {
+      "id": "geo-209",
+      "seccion": "geo",
+      "titulo": "Kim Jong Un ordena ampliar más su arsenal nuclear en 2027",
+      "resumen": "Lo dijo al cerrar una reunión de cuatro días de su partido. Afirma que su capacidad militar “casi alcanzó” la meta final.",
+      "estado": "confirmado",
+      "ojo": "Las palabras de Kim vienen de la agencia oficial norcoreana; no hay prensa independiente que las verifique ahí.",
+      "fecha": "2026-12-22",
+      "lugar": "Pyongyang, Corea del Norte",
+      "lat": 39.03,
+      "lon": 125.75,
+      "foto": {
+        "url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
+        "credito": "Agencia oficial norcoreana, vía AP y PBS News"
+      },
+      "trasfondo": {
+        "como": "Corea del Norte puso su desarrollo nuclear en la Constitución y ha repetido que no lo entregará. En 2026 estrenó buques de guerra y probó misiles pensados para superar las defensas de Corea del Sur y Japón.",
+        "implica": "Aleja una negociación para el desarme y mantiene la presión sobre Corea del Sur, Japón y Estados Unidos. El informe no los menciona directamente, algo que los analistas leen de formas distintas.",
+        "puntos": [
+          {
+            "quien": "Kim Jong Un",
+            "dice": "Dice que no tolerará que fuerzas hostiles cambien la posición de su país como potencia nuclear."
+          },
+          {
+            "quien": "Lim Eul-chul, Universidad Kyungnam",
+            "dice": "Cree que la falta de detalles es a propósito, para que sus rivales gasten más tiempo y recursos."
+          },
+          {
+            "quien": "Yang Moo-jin, Universidad de Estudios Norcoreanos",
+            "dice": "Advierte que no criticar a Washington ni a Seúl no significa apertura al diálogo."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "AP vía PBS News",
+          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+        },
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/world/north-korea/north-korea-bolster-nuclear-forces-kim-jong-un-cites-hostile-threats-rcna615930"
+        }
+      ]
+    },
+    {
+      "id": "sv-032",
+      "seccion": "sv",
+      "titulo": "Un cable de EE. UU. pone en duda las detenciones de Bukele",
+      "resumen": "Según el documento, de 2024, la policía salvadoreña solo veía vínculos con pandillas en 25% de los detenidos. La fiscalía decía 60%.",
+      "estado": "confirmado",
+      "ojo": "Es una estimación policial de hace dos años y medio, no un conteo actual.",
+      "fecha": "2026-12-17",
+      "lugar": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lon": -89.22,
+      "foto": {
+        "url": "https://d.latintimes.com/en/full/596274/el-salvador-suspected-gang-arrests.jpg",
+        "credito": "Latin Times"
+      },
+      "trasfondo": {
+        "como": "El régimen de excepción, que permite arrestos sin orden judicial, empezó en marzo de 2022 y suma más de 90,000 detenidos. El cable lo firmó el entonces embajador William Duncan el 24 de junio de 2024. Lo difundió el medio Divergentes y la agencia AFP también lo revisó.",
+        "implica": "Llega en pleno juicio colectivo contra 563 presuntos pandilleros y a poco más de dos meses de las elecciones de febrero de 2027. Casi 90% de los detenidos no ha tenido juicio, según datos de la fiscalía.",
+        "puntos": [
+          {
+            "quien": "Amnistía Internacional",
+            "dice": "Pide terminar el régimen y dice que podría haber crímenes contra la humanidad."
+          },
+          {
+            "quien": "Gobierno de Bukele",
+            "dice": "Ha sostenido que cerca de 8 de cada 10 detenidos tenían vínculos con pandillas. También reconoció unas 8,000 liberaciones, que su gabinete llama “margen de error”."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "La Nación (Costa Rica)",
+          "url": "https://www.nacion.com/el-mundo/amnistia-internacional-pide-acabar-regimen-de/PZZMKZN4K5FV5JTMPJIOEQ3HGQ/story/"
+        },
+        {
+          "nombre": "Latin Times",
+          "url": "https://www.latintimes.com/el-salvador-cable-gang-ties-detainees-bukele-602822"
+        },
+        {
+          "nombre": "Amnistía Internacional",
+          "url": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/"
+        }
+      ]
+    },
+    {
+      "id": "cie-020",
+      "seccion": "cie",
+      "titulo": "Nature retira un estudio de edición genética ligado a la muerte de una niña",
+      "resumen": "La revista dice que perdió la confianza en los datos. El estudio, en animales, no mencionó que una niña de 6 años murió tras recibir la terapia.",
+      "estado": "confirmado",
+      "ojo": "Las autoridades chinas sancionaron a investigadores por fallas éticas y de seguridad, pero no hallaron pruebas de datos inventados.",
+      "fecha": "2026-12-17",
+      "lugar": "Shanghái, China",
+      "lat": 31.23,
+      "lon": 121.47,
+      "foto": null,
+      "trasfondo": {
+        "como": "La terapia buscaba corregir un defecto genético que causa una enfermedad rara del cerebro. La niña la recibió en marzo de 2025 y murió poco después. Nature publicó el estudio en febrero de 2026; Science y Retraction Watch revelaron la muerte en julio.",
+        "implica": "Reabre la discusión sobre la vigilancia de estos ensayos en China, que endureció sus reglas en mayo. También muestra que una revista muy prestigiosa puede publicar algo sin conocer un dato clave.",
+        "puntos": [
+          {
+            "quien": "Editores de Nature",
+            "dice": "Hallaron datos que no cuadran y problemas con los permisos éticos de los experimentos en animales."
+          },
+          {
+            "quien": "Tres autores, entre ellos Zilong Qiu",
+            "dice": "No están de acuerdo con la retractación."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04134-4"
+        },
+        {
+          "nombre": "The Seattle Times",
+          "url": "https://www.seattletimes.com/business/journal-retracts-chinese-gene-editing-study-linked-to-childs-death/"
+        }
+      ]
+    },
+    {
+      "id": "eco-077",
+      "seccion": "eco",
+      "titulo": "El dólar cierra el martes debajo de 20 pesos",
+      "resumen": "El tipo de cambio oficial quedó en 19.96. El miércoles sale la inflación de la primera quincena de diciembre.",
+      "estado": "confirmado",
+      "ojo": "Vas a ver 19.95 o 19.96: el primero es el cierre del mercado y el segundo es el FIX, el oficial de Banxico.",
+      "fecha": "2026-12-22",
+      "lugar": "Ciudad de México",
+      "lat": 19.43,
+      "lon": -99.14,
+      "foto": null,
+      "trasfondo": {
+        "como": "El 18 de diciembre el dólar oficial subió a 20.09 pesos. Banxico dejó su tasa en 6.25% y la Reserva Federal de Estados Unidos subió la suya a un rango de 4.00 a 4.25%. Con menos diferencia entre ambas, tener pesos resulta menos atractivo para inversionistas.",
+        "implica": "Un dólar más caro encarece lo importado y hace rendir más las remesas. La Bolsa Mexicana subió cerca de 1.4% el martes, según datos preliminares, aunque Wall Street bajó.",
+        "puntos": [
+          {
+            "quien": "Banxico",
+            "dice": "Dejó ver que mantendría su tasa en 6.25% por un tiempo prolongado."
+          },
+          {
+            "quien": "Reserva Federal",
+            "dice": "Anticipó costos de financiamiento más altos en 2027."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Banxico",
+          "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do"
+        },
+        {
+          "nombre": "Milenio",
+          "url": "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-22-diciembre-2026"
+        }
+      ],
+      "cifra": {
+        "valor": "19.96",
+        "unidad": "pesos por dólar",
+        "fecha": "22 dic 2026"
+      }
+    },
+    {
+      "id": "cine-054",
+      "seccion": "cine",
+      "titulo": "Avengers: Doomsday rompe el récord de estreno en EE. UU.",
+      "resumen": "Hizo 365 millones de dólares allá y 975 millones en el mundo en su primer fin de semana. Dune 3 abrió con 181 millones en total.",
+      "estado": "confirmado",
+      "ojo": "Son cifras del domingo, que suelen ajustarse. Rotten Tomatoes le da 41%, la nota más baja de Marvel.",
+      "fecha": "2026-12-20",
+      "lugar": "Cines de todo el mundo",
+      "lat": 34.1,
+      "lon": -118.3,
+      "foto": {
+        "url": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg",
+        "credito": "Marvel Studios vía Variety"
+      },
+      "trasfondo": {
+        "como": "El récord anterior en Estados Unidos era de este mismo año: Spider-Man: Brand New Day, con 360 millones. A nivel mundial, Doomsday quedó segunda, detrás de Avengers: Endgame, que abrió con 1,200 millones en 2019.",
+        "implica": "Las dos películas empujaron el fin de semana más grande en la historia de los cines de Estados Unidos, con más de 460 millones. Falta ver si Doomsday aguanta: al público le gustó menos que las anteriores de Avengers.",
+        "puntos": [
+          {
+            "quien": "Analistas citados por Variety",
+            "dice": "Creen que las malas críticas la frenaron; se esperaba que pasara de 400 millones en EE. UU."
+          },
+          {
+            "quien": "Paul Dergarabedian, analista de taquilla",
+            "dice": "Dice que el fin de semana es monumental y recuerda que ir al cine sigue siendo popular."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety Australia",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-43876/"
+        },
+        {
+          "nombre": "Comic Book Movie",
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-opens-to-975m-worldwide-full-production-and-marketing-budget-revealed-a231608"
+        }
+      ]
+    },
+    {
+      "id": "vj-089",
+      "seccion": "vj",
+      "titulo": "Sony no tendrá que repartir el reembolso de aranceles del PS5",
+      "resumen": "Un juez de California desechó la demanda de tres compradores. Sony espera recibir unos 80 mil millones de yenes del gobierno de EE. UU.",
+      "estado": "confirmado",
+      "ojo": "No es el final: los compradores tienen 45 días para corregir su demanda. El fallo es del 19 de diciembre.",
+      "fecha": "2026-12-22",
+      "lugar": "San Francisco, California",
+      "lat": 37.78,
+      "lon": -122.42,
+      "foto": null,
+      "trasfondo": {
+        "como": "Sony subió el precio del PS5 en Estados Unidos en agosto de 2025. A inicios de 2026 la Suprema Corte tumbó los aranceles de Trump y las empresas pueden recuperar lo pagado. Los compradores querían una parte, pero Sony nunca dijo que subió el precio por los aranceles.",
+        "implica": "Es mala señal para quienes esperan un reembolso por consolas más caras. Una demanda parecida contra Microsoft fue retirada por quien la presentó.",
+        "puntos": [
+          {
+            "quien": "Compradores",
+            "dice": "Alegan que Sony se enriquece al quedarse el reembolso después de cobrar más caro."
+          },
+          {
+            "quien": "Sony",
+            "dice": "Sostiene que quienes compraron recibieron lo que pagaron."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/judge-dismisses-ps5-tariff-refund-lawsuit-sony-1840269"
+        },
+        {
+          "nombre": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/22/mmo-business-roundup-sonys-tarrif-lawsuit-win-epics-ironic-gen-ai-terms-and-a-devs-advice-on-reddit-feedback/"
+        }
+      ]
+    }
+  ]
+}

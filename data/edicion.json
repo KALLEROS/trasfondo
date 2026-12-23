@@ -1,14 +1,14 @@
 {
-  "edicion": "2026-12-18T07:00:00-06:00",
-  "nota": "Primera edición, armada a mano el 18 de diciembre de 2026. Casi todo es de la semana del 10 al 17 de diciembre; las notas marcadas como contexto son anteriores y siguen pesando hoy.",
+  "edicion": "2026-12-22T14:00:00-06:00",
+  "nota": "Cubre sobre todo del 20 al 22 de diciembre. Se aclaró lo que estaba en disputa sobre la ley Epstein; la revisión de sus alertas bancarias viene de un solo periódico.",
   "indicadores": [
     {
       "id": "usd",
       "nombre": "Dólar",
-      "valor": "19.87",
+      "valor": "19.96",
       "unidad": "pesos",
-      "fecha": "16 dic",
-      "fuente": "Banxico vía Uno TV"
+      "fecha": "22 dic",
+      "fuente": "FIX de Banxico"
     }
   ],
   "secciones": {
@@ -24,606 +24,632 @@
   },
   "noticias": [
     {
-      "id": "cie-019",
-      "seccion": "cie",
-      "titulo": "La IA halla cientos de papers con datos sacados de un generador de números al azar",
-      "resumen": "Dos revisiones independientes marcaron cientos de papers cuyos \"datos\" coinciden con números que una computadora produce al azar. Uno es de un premio Nobel.",
-      "estado": "confirmado",
-      "ojo": "Que un estudio esté marcado no prueba fraude: falta que cada caso se revise a mano. Los grupos que lo hallaron no acusan a nadie todavía.",
-      "fecha": "2026-12-11",
-      "lugar": "Brisbane y Estados Unidos",
-      "lat": 40.7,
-      "lon": -74.0,
-      "foto": {
-        "url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04116-6/d41586-026-04116-6_54104068.jpg",
-        "credito": "IMAGO/Westlight vía Alamy, en Nature"
-      },
-      "trasfondo": {
-        "como": "Las computadoras no generan números realmente al azar: usan una fórmula que parte de una \"semilla\". Con la misma semilla, la fórmula siempre da la misma lista. Derik Kauffman (Blacklight Science) y Dan Elton (Metascience Observatory) buscaron esas listas conocidas dentro de los datos publicados. Kauffman revisó cerca de un millón de papers y marcó unos 500; Elton revisó Europe PMC, unos 8 millones de trabajos, y marcó cerca de 390. Unos 150 aparecen en las dos listas. La revista con más casos fue Nature Communications.",
-        "implica": "Es una forma barata y repetible de cazar datos inventados, y Elton publicó su programa para que cualquiera la use. Golpea la confianza en revistas de primer nivel, que suelen tomarse como prueba de verdad. También muestra el otro lado: la IA que ayuda a fabricar papers falsos ahora ayuda a detectarlos.",
-        "puntos": [
-          {
-            "quien": "Los investigadores",
-            "dice": "No acusan de mala conducta: dicen que algunos casos pueden tener otra explicación y piden revisar cada uno. De 34 casos que Elton revisó a mano, en 33 sí había un problema."
-          },
-          {
-            "quien": "Las revistas",
-            "dice": "Al menos un estudio marcado ya está en proceso de retractación; las demás revistas no han dado una respuesta general."
-          },
-          {
-            "quien": "Escépticos",
-            "dice": "El método solo atrapa a quien usó generadores comunes sin cambiar nada; quien invente datos con más cuidado no aparece."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "Nature",
-          "url": "https://www.nature.com/articles/d41586-026-04116-6"
-        },
-        {
-          "nombre": "Science",
-          "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators"
-        },
-        {
-          "nombre": "Gizmodo",
-          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018"
-        },
-        {
-          "nombre": "Blog de Dan Elton",
-          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
-        }
-      ],
-      "ojoVisible": true
-    },
-    {
-      "id": "geo-207",
+      "id": "geo-208",
       "seccion": "geo",
-      "titulo": "Siguen los ataques a petroleros cerca del estrecho de Ormuz",
-      "resumen": "Seis petroleros fueron atacados en cuatro días frente a Emiratos a inicios de diciembre. El nivel de riesgo para barcos sigue en \"severo\".",
-      "estado": "desarrollo",
-      "ojo": "Reportes del 17 de diciembre hablan de nuevos ataques cerca de Fujairah y Basora; aún no los confirma una agencia principal.",
-      "fecha": "2026-12-07",
-      "lugar": "Estrecho de Ormuz",
-      "lat": 26.6,
-      "lon": 56.3,
+      "titulo": "Trump: “ningún plan inmediato” de volver a atacar Irán",
+      "resumen": "Lo dijo tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot, en Florida. Prefiere seguir con la presión económica.",
+      "estado": "confirmado",
+      "ojo": "“Sin plan inmediato” no es una promesa: Trump no descartó atacar más adelante.",
+      "fecha": "2026-12-22",
+      "lugar": "Palm Beach, Florida",
+      "lat": 26.7,
+      "lon": -80.0,
       "foto": {
-        "url": "https://maritime-executive.com/media/images/article/UKMTO-Fujairah-Strike-Mar-16-2026-2.373b0b.jpg",
-        "credito": "The Maritime Executive (foto de archivo, marzo 2026)"
+        "url": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/IMG_5114.jpeg?h=f2ab316f&itok=Vt0Zc-xb",
+        "credito": "Al-Monitor"
       },
       "trasfondo": {
-        "como": "El conflicto entre Estados Unidos, Israel e Irán empezó a finales de febrero de 2026. Desde entonces hay ataques intermitentes a barcos en Ormuz, con un pacto de paz provisional a mediados de junio que no los detuvo. Entre el 4 y el 7 de diciembre se reportaron seis petroleros atacados frente a Fujairah, Dibba y Khor Fakkan, entre ellos el indio Desh Viraat, que se incendió.",
-        "implica": "Por Ormuz pasaba cerca de una quinta parte del petróleo y gas licuado del mundo. Cada ataque sube el precio del barril y del seguro de los barcos, y eso termina en gasolina, transporte y precios en México.",
+        "como": "Estados Unidos e Israel lanzaron ataques conjuntos contra Irán hace casi 10 meses. Eso desató una guerra regional y el cierre del estrecho de Ormuz al petróleo. Eisenkot, un exgeneral, reemplazó a Benjamin Netanyahu el 10 de diciembre tras ganarle las elecciones.",
+        "implica": "Baja, por ahora, el riesgo de otra ronda de ataques grandes. Trump también dijo que apoyaría a Israel si entra por la fuerza a desarmar a Hamás, así que la tensión puede moverse a Gaza.",
         "puntos": [
           {
-            "quien": "Estados Unidos (CENTCOM)",
-            "dice": "Sostiene que Irán no controla el estrecho y responde con ataques propios."
+            "quien": "Trump",
+            "dice": "Dice que a Irán le va muy mal, con inflación alta, y que por ahora no hace falta atacar."
           },
           {
-            "quien": "Irán",
-            "dice": "Presenta sus acciones como respuesta a los ataques y sanciones de Estados Unidos e Israel."
+            "quien": "Eisenkot",
+            "dice": "Dice que no busca reanudar los grandes combates y que cambiar el régimen iraní no es una meta alcanzable. Su prioridad es que Irán no tenga un arma nuclear."
           },
           {
-            "quien": "Navieras y aseguradoras",
-            "dice": "El centro de información marítima JMIC mantiene la amenaza en nivel severo."
+            "quien": "Netanyahu",
+            "dice": "El mismo martes pidió a ambos lanzar nuevos ataques contra Irán."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "gCaptain",
-          "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
+          "nombre": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
         },
         {
-          "nombre": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz"
+          "nombre": "AP vía WTVY",
+          "url": "https://www.wtvy.com/2026/12/23/trump-israels-eisenkot-discuss-iran-gaza-syria-their-first-face-to-face-talks/"
         },
         {
-          "nombre": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/attack-on-tanker-reported-off-fujairah-after-strikes-on-oil-terminal"
+          "nombre": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
         }
       ]
     },
     {
-      "id": "ia-041",
+      "id": "ia-044",
       "seccion": "ia",
-      "titulo": "Trump rebautizó la IA como \"superinteligencia\", solo en su gobierno",
-      "resumen": "En septiembre firmó una orden para que el gobierno federal diga \"Super Intelligence\" en vez de \"Artificial Intelligence\". No hay ningún acuerdo mundial.",
+      "titulo": "El Congreso de EE. UU. aprueba frenar la venta de chips de IA a China",
+      "resumen": "La Cámara votó 331 a 0 y el Senado ya la había aprobado. Falta la firma de Trump, que solo dijo “ya veremos”. Las acciones de chips cayeron.",
       "estado": "confirmado",
-      "ojo": "Lo que circula como \"ya se acordó en todo el mundo\" es falso: solo aplica a documentos del gobierno federal de EE. UU., y la ley sigue usando \"inteligencia artificial\".",
-      "fecha": "2026-09-30",
+      "ojo": "Aún no es ley. Según NBC, Trump tiene 10 días para vetarla; el Congreso tendría votos de sobra para anular el veto.",
+      "fecha": "2026-12-22",
       "lugar": "Washington",
       "lat": 38.9,
       "lon": -77.0,
       "foto": {
-        "url": "https://image.cnbcfm.com/api/v1/image/108369843-1790714143425-gettyimages-2297772865-kbd15194_ma2yjhl4.jpeg?v=1790714187&w=1920&h=1080",
-        "credito": "Getty Images vía CNBC",
-        "foco": "18% 30%"
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261118-nvidia-mn-1140-1dbc8c.jpg",
+        "credito": "NBC News"
       },
       "trasfondo": {
-        "como": "Trump lo anunció en su discurso ante la Asamblea General de la ONU: dijo que la palabra \"artificial\" hace ver falsa a la inteligencia. Antes hizo una encuesta en redes, donde \"Super Intelligence\" ganó con 65% frente a \"Superior Intelligence\". Al día siguiente firmó la orden ejecutiva.",
-        "implica": "El cambio es de nombre y de mensaje: presenta a la IA como algo superior y la carrera tecnológica como algo que EE. UU. debe ganar. En la práctica no cambia leyes ni reglas de seguridad. Dio 60 días a su asesor científico, Michael Kratsios, para decidir si el nuevo término reemplaza la definición legal; no encontré el resultado de esa revisión.",
+        "como": "El paquete junta tres leyes y avanzó rápido por el escándalo de Nvidia y las dudas sobre chips que habrían llegado a China. Prohíbe dar permisos para vender a empresas en China los chips más potentes, como los Blackwell de Nvidia, y pide avisar al Congreso 15 días antes en modelos anteriores.",
+        "implica": "También presiona a empresas de otros países, como la holandesa ASML, que fabrica las máquinas para hacer chips. El martes el Nasdaq bajó cerca de 1% y el índice de empresas de chips cayó 4.6%.",
         "puntos": [
           {
-            "quien": "Casa Blanca",
-            "dice": "Habla de \"inaugurar la era de la superinteligencia\" y ordena a las agencias usar el nuevo término."
+            "quien": "Trump",
+            "dice": "Dice que la está revisando y que le preocupa que tire las acciones de las empresas de chips."
           },
           {
-            "quien": "CNBC",
-            "dice": "Señala que el texto de la orden no declara de forma explícita el cambio de nombre; solo usa el término en el título."
+            "quien": "Senadora Elizabeth Warren",
+            "dice": "Dice que es un paso para que la IA no se use contra Estados Unidos."
           },
           {
-            "quien": "Sen. Mark Warner (demócrata)",
-            "dice": "Cambiar el nombre no atiende los riesgos de sistemas de IA cada vez más poderosos."
+            "quien": "Rob Jetten, primer ministro de Países Bajos",
+            "dice": "La llama innecesaria y dice que se opondrá a una ley que afecte la soberanía de su país."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Casa Blanca",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/"
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
         },
         {
-          "nombre": "Forbes",
-          "url": "https://www.forbes.com/sites/siladityaray/2026/09/30/trump-signs-order-renaming-ai-to-super-intelligence--heres-what-it-says/"
+          "nombre": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
         },
         {
-          "nombre": "CNBC",
-          "url": "https://www.cnbc.com/2026/09/29/trump-ai-super-intelligence.html"
-        },
-        {
-          "nombre": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6104142-trump-renames-ai-super-intelligence/"
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
         }
-      ],
-      "contexto": true,
-      "ojoVisible": true
+      ]
     },
     {
-      "id": "geo-206",
-      "seccion": "geo",
-      "titulo": "El Senado de Filipinas destituye a la vicepresidenta Sara Duterte",
-      "resumen": "Con 15 votos a favor, 4 en contra y una abstención, fue condenada en juicio político. Queda fuera del cargo y no podrá volver a competir.",
+      "id": "mx-113",
+      "seccion": "mx",
+      "titulo": "Entra en vigor la nueva ley del IMSS-Bienestar",
+      "resumen": "Se publicó este martes y rige desde el 23 de diciembre. Si un estado quiere salirse del sistema, tendrá que hacerlo en una transición de al menos 10 años.",
       "estado": "confirmado",
-      "fecha": "2026-12-17",
-      "lugar": "Manila",
-      "lat": 14.6,
-      "lon": 121.0,
+      "fecha": "2026-12-22",
+      "lugar": "Ciudad de México",
+      "lat": 19.43,
+      "lon": -99.13,
       "foto": {
-        "url": "https://media.nationthailand.com/uploads/images/md/2026/12/8meD0n18sd0QpdYSgSOa.webp",
-        "credito": "Nation Thailand"
+        "url": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/11/11/6af4807cb1cd8.jpeg",
+        "credito": "Excélsior"
       },
       "trasfondo": {
-        "como": "La Cámara la acusó en mayo de 2026 y el juicio en el Senado empezó en julio. En octubre se retiraron tres de los cuatro cargos; quedó uno: unos 817 millones de pesos filipinos en riqueza sin explicar. En septiembre el tribunal cambió cómo se cuenta la mayoría necesaria: se necesitaban 14 votos de 20 senadores habilitados.",
-        "implica": "Termina su aspiración a la presidencia en 2028 y golpea a la familia Duterte, uno de los grupos políticos más fuertes del país. Es la primera condena en juicio político desde la del presidente de la Suprema Corte en 2012.",
+        "como": "El IMSS-Bienestar atiende gratis a personas sin seguridad social en 24 estados. El Congreso aprobó la ley en la primera quincena de diciembre. El 6 de junio de 2027 habrá elección de gobernador en 13 de esos 24 estados.",
+        "implica": "Si no tienes seguro, la ley busca que un cambio de gobierno en tu estado no corte consultas, cirugías ni medicinas. Desde el 1 de enero de 2027, si un estado no paga su parte, Hacienda podrá descontársela del dinero federal que recibe.",
         "puntos": [
           {
-            "quien": "Su defensa",
-            "dice": "Dijo que respeta el veredicto, aunque antes sostenía que lo único justo era absolverla."
+            "quien": "Claudia Sheinbaum",
+            "dice": "Dice que la salida ordenada evita dejar a la gente sin servicio si llega otro partido."
           },
           {
-            "quien": "Los fiscales de la Cámara",
-            "dice": "Prometen seguir con la rendición de cuentas."
-          },
-          {
-            "quien": "Sen. Alan Peter Cayetano",
-            "dice": "Se abstuvo y llamó al proceso un juicio nulo."
+            "quien": "Paulina Fernández Rubio, diputada del PAN",
+            "dice": "Acusó a Morena de imponer a los estados un esquema que concentra el dinero en el gobierno federal."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Inquirer",
-          "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+          "nombre": "Excélsior",
+          "url": "https://www.excelsior.com.mx/nacional/nueva-ley-imss-bienestar-entra-vigor-miercoles-formaliza-centralizacion-servicios"
         },
         {
-          "nombre": "Nation Thailand",
-          "url": "https://www.nationthailand.com/news/asean/40074767"
-        },
-        {
-          "nombre": "GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"
+          "nombre": "El Imparcial",
+          "url": "https://www.elimparcial.com/mexico/2026/12/22/ante-las-elecciones-de-2027-nueva-ley-del-imss-bienestar-impide-que-los-gobernadores-retiren-de-inmediato-a-sus-estados-del-sistema-federal-de-salud-y-garantiza-la-continuidad-de-la-atencion-medica-gratuita-durante-una-transicion-de-al-menos-10-anos/"
         }
       ]
     },
     {
       "id": "geo-205",
       "seccion": "geo",
-      "titulo": "EE. UU. alista tropas en Guantánamo; Cuba teme una invasión",
-      "resumen": "Según NBC News, el Pentágono enviará tropas a la base para ejercicios. No lo confirma ni lo niega; Cuba advierte que podría ser el preludio de un ataque.",
-      "estado": "desarrollo",
-      "ojo": "No se ha ordenado ninguna operación contra Cuba. Lo de la invasión es la lectura del gobierno cubano.",
-      "fecha": "2026-12-16",
+      "titulo": "EE. UU. confirma ejercicios militares cerca de Cuba",
+      "resumen": "El Comando Sur dice que entrena en el Caribe, también cerca de la base de Guantánamo. Cuba promete resistir cualquier ataque.",
+      "estado": "confirmado",
+      "ojo": "Lo confirmado son los ejercicios. Ninguna de estas fuentes reporta una orden de atacar Cuba.",
+      "fecha": "2026-12-22",
       "lugar": "Bahía de Guantánamo, Cuba",
       "lat": 19.9,
       "lon": -75.1,
       "foto": {
-        "url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-troops-guantanamo-exercises.jpg",
-        "credito": "The Defense Post"
+        "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/46ce/live/5dd45750-fe4d-11f1-a920-f130f17cd0c3.jpg",
+        "credito": "BBC News Mundo"
       },
       "trasfondo": {
-        "como": "Estados Unidos mantiene una campaña de presión para sacar del poder al gobierno cubano. En junio, el secretario de Defensa, Pete Hegseth, visitó la base y dijo que estaban preparados para \"cualquier contingencia\". La base tiene unos 3,000 militares.",
-        "implica": "Una escalada en Cuba tocaría de cerca a México: migración, turismo en el Caribe y la relación con Washington. Fuentes citadas por NBC dicen que el plan puede cambiar y que las tropas podrían no ir.",
+        "como": "Washington mantiene un bloqueo petrolero a Cuba desde enero y ha sumado sanciones. El 3 de enero, fuerzas de EE. UU. capturaron al presidente venezolano Nicolás Maduro, y desde entonces se especula si Cuba sigue. La semana pasada Trump dijo que algo “muy dramático y positivo” podría pasar ahí en los próximos dos años.",
+        "implica": "Una escalada tocaría de cerca a México por la migración, el turismo en el Caribe y la relación con Washington. El bloqueo ya golpea la energía, el turismo y la minería de la isla.",
         "puntos": [
           {
-            "quien": "Pentágono",
-            "dice": "Lo llama parte rutinaria de mantener la preparación militar."
+            "quien": "Comando Sur de EE. UU.",
+            "dice": "Dice que practica intercepción marítima, rescate de personal y evacuación de heridos."
           },
           {
-            "quien": "Gobierno de Cuba",
-            "dice": "Advierte que el despliegue puede anticipar una invasión."
+            "quien": "Miguel Díaz-Canel",
+            "dice": "Advierte que quien ataque encontrará “el infierno en la tierra”."
+          },
+          {
+            "quien": "Marco Rubio",
+            "dice": "Dice que Cuba es un Estado fallido que tiene que cambiar, y que será un proceso, no un solo evento."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"
+          "nombre": "BBC News Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo"
         },
         {
-          "nombre": "ABC7",
-          "url": "https://abc7.com/story/us-plans-send-additional-troops-guantanamo-bay-exercises-sources/20168743/"
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aac73e4d4d80a608b45a3.html"
         },
         {
-          "nombre": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/16/us-guantanamo-bay-exercises/"
+          "nombre": "Excélsior",
+          "url": "https://www.excelsior.com.mx/internacional/estados-unidos-realiza-ejercicios-militares-cerca-cuba-medio-tensiones-con-habana"
+        }
+      ]
+    },
+    {
+      "id": "mx-114",
+      "seccion": "mx",
+      "titulo": "Suman 19 mexicanos muertos en custodia u operativos de ICE",
+      "resumen": "El caso más reciente es un hombre de 37 años detenido en Tennessee. México pide una investigación completa y analiza qué más puede hacer.",
+      "estado": "confirmado",
+      "ojo": "Circula “más de 30 mexicanos”. Ese número es de migrantes de todos los países muertos en custodia en 2026; los mexicanos son 19 desde 2025.",
+      "fecha": "2026-12-22",
+      "lugar": "Knoxville, Tennessee",
+      "lat": 35.96,
+      "lon": -83.92,
+      "foto": null,
+      "trasfondo": {
+        "como": "ICE es la agencia migratoria de Estados Unidos. Según ella, el hombre fue detenido el 14 de diciembre, tuvo una aparente convulsión y murió en un hospital, presuntamente por una hemorragia cerebral. La cuenta de México empieza en enero de 2025: 16 personas en custodia y 3 durante operativos.",
+        "implica": "México enviará una nota diplomática y pide los reportes médicos. Hasta noviembre había mandado 22 comunicaciones a fiscalías de Estados Unidos y recibido 11 respuestas.",
+        "puntos": [
+          {
+            "quien": "Claudia Sheinbaum",
+            "dice": "Lo llama indignante y una violación a los derechos humanos."
+          },
+          {
+            "quien": "ICE",
+            "dice": "Asegura que da atención médica completa y mantiene entornos seguros y humanos."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Publimetro",
+          "url": "https://www.publimetro.com.mx/nacional/2026/12/22/mexico-nuevas-medidas-muertes-mexicanos-ice/"
+        },
+        {
+          "nombre": "Luz Noticias",
+          "url": "https://www.luznoticias.mx/2026-12-22/mexico/sheinbaum-condena-muerte-de-mexicano-bajo-custodia-del-ice-en-eu-suman-19-fallecidos/320441"
+        },
+        {
+          "nombre": "Magma Noticias",
+          "url": "https://mgmnoticias.mx/noticias/muere-mexicano-custodia-ice-tennessee-migrantes-fallecidos-2026"
+        }
+      ]
+    },
+    {
+      "id": "eco-078",
+      "seccion": "eco",
+      "titulo": "S&P le baja la calificación a Nvidia por fallas de control interno",
+      "resumen": "Pasó de AA a AA-, con perspectiva negativa. La agencia culpa a la supervisión de sus directivos, no a sus ventas ni a sus finanzas.",
+      "estado": "confirmado",
+      "ojo": "Las investigaciones no han confirmado ninguna violación a las reglas de exportación, según la propia S&P.",
+      "fecha": "2026-12-22",
+      "lugar": "Santa Clara, California",
+      "lat": 37.37,
+      "lon": -121.96,
+      "foto": null,
+      "trasfondo": {
+        "como": "S&P mide qué tan confiable es una empresa para pagar sus deudas. En noviembre puso a Nvidia en vigilancia por dudas sobre su consejo y el regreso de su director, Jensen Huang. Después la empresa reconoció debilidades importantes en sus controles y hay investigaciones sobre sus exportaciones de chips.",
+        "implica": "AA- sigue siendo una nota alta: el golpe es de confianza. S&P avisa que podría bajarla otra vez si se comprueba una violación a las reglas de exportación o hay una multa.",
+        "puntos": [
+          {
+            "quien": "S&P Global",
+            "dice": "Dice que los directivos no marcaron el ejemplo ni aseguraron que los avisos internos llegaran a quien debían."
+          },
+          {
+            "quien": "Nvidia",
+            "dice": "Asegura que las fallas no causaron errores en sus estados financieros y prepara un plan de corrección."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Capital",
+          "url": "https://capital.es/economia/mercados-e-inversion/s-p-rebaja-el-rating-de-nvidia-a-aa-y-mantiene-la-perspectiva-negativa/244254/"
+        },
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+        },
+        {
+          "nombre": "Diario Estrategia",
+          "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6142966/s-p-rebaja-rating-nvidia-aa-posibles-infracciones-control-exportaciones"
         }
       ]
     },
     {
       "id": "eps-012",
       "seccion": "eps",
-      "titulo": "Archivos Epstein: la segunda ley de transparencia llega a su fecha límite",
-      "resumen": "El Congreso aprobó casi por unanimidad una nueva ley para liberar los archivos. Trump tenía hasta el 17 de diciembre para firmarla o vetarla.",
-      "estado": "disputado",
-      "ojo": "Las fuentes no coinciden: Reuters decía que entraría en vigor sin firma a medianoche; otros medios reportan un veto y una votación para anularlo. Falta confirmación de una agencia principal.",
-      "fecha": "2026-12-16",
+      "titulo": "Ya es ley: el Congreso anuló el veto de Trump sobre los archivos Epstein",
+      "resumen": "Trump la vetó el 16 de diciembre y al día siguiente las dos cámaras lo anularon. Ya hay tres demandas contra el Departamento de Justicia.",
+      "estado": "confirmado",
+      "ojo": "En la edición anterior esto estaba en disputa. Ya se aclaró: sí hubo veto y sí fue anulado.",
+      "fecha": "2026-12-21",
       "lugar": "Washington",
       "lat": 38.9,
       "lon": -77.0,
       "foto": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22d078bdd39-1797443704.jpg?resize=1920%2C1440",
-        "credito": "AP vía Al Jazeera"
+        "url": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2310022506-21a3e1.jpg?w=1200&crop=1",
+        "credito": "Getty Images vía Newsweek"
       },
       "trasfondo": {
-        "como": "La primera ley de transparencia la firmó Trump en noviembre de 2025 y ordenaba liberar los archivos del Departamento de Justicia. El Congreso acusó al Departamento de esquivarla, así que aprobó una segunda versión: 419 a 4 en la Cámara el 1 de diciembre de 2026 y por unanimidad en el Senado al día siguiente. Esta permite demandar si no se cumple.",
-        "implica": "Si entra en vigor, habría más documentos públicos sobre la red de Jeffrey Epstein y sus contactos. Que republicanos y demócratas votaran casi juntos muestra la presión política; una encuesta citada dice que 71% de los republicanos apoya liberar todo.",
+        "como": "La primera ley, de noviembre de 2025, ordenó liberar los archivos. Muchos criticaron que faltaban documentos o que venían tachados. La segunda ley permite que víctimas, fiscales estatales y de distrito pidan los archivos completos y demanden si se los niegan.",
+        "implica": "Ahora los jueces pueden decidir qué se entrega. Dos demandas son de víctimas y piden compensación; la otra es del estado de Oklahoma, que quiere ver archivos retenidos o tachados.",
         "puntos": [
-          {
-            "quien": "Congreso",
-            "dice": "Rep. Thomas Massie, autor de la ley, contaba en público los días del plazo de Trump."
-          },
-          {
-            "quien": "Departamento de Justicia",
-            "dice": "Llamó a la ley defectuosa."
-          },
           {
             "quien": "Trump",
-            "dice": "Dijo que la iba a revisar."
+            "dice": "Dijo que ya se publicó todo lo permitido sin violar la privacidad de las víctimas y que la ley quita recursos a su gobierno."
+          },
+          {
+            "quien": "Víctimas que demandaron en Nueva York",
+            "dice": "Acusan al Departamento de Justicia de no tachar los nombres de algunas de ellas."
+          },
+          {
+            "quien": "Todd Blanche, fiscal general",
+            "dice": "Espera muchos juicios: dice que cumplirán lo que no sea problema y pelearán lo demás."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation"
+          "nombre": "Newsweek",
+          "url": "https://www.newsweek.com/trump-approval-record-low-congress-overrides-epstein-veto-12850506"
         },
         {
-          "nombre": "Bloomberg Government",
-          "url": "https://news.bgov.com/bloomberg-government-news/new-epstein-disclosure-bill-passes-senate-heads-to-trumps-desk"
-        },
-        {
-          "nombre": "GV Wire (Reuters)",
-          "url": "https://gvwire.com/2026/12/16/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action/"
+          "nombre": "Moneywise vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/3-lawsuits-hit-justice-department-220000198.html"
         }
       ]
     },
     {
-      "id": "ia-042",
-      "seccion": "ia",
-      "titulo": "OpenAI lanza GPT-6.3 Astra, capaz de trabajar 24 horas seguidas",
-      "resumen": "El nuevo modelo insignia de OpenAI llegó el 11 de diciembre a ChatGPT, Codex y su API, con un \"modo persistente\" para tareas de hasta un día.",
-      "estado": "confirmado",
-      "ojo": "Las cifras de rendimiento son de la propia OpenAI.",
-      "fecha": "2026-12-11",
-      "lugar": "San Francisco",
-      "lat": 37.8,
-      "lon": -122.4,
-      "foto": {
-        "url": "https://www.androidheadlines.com/wp-content/uploads/2026/12/OpenAI-GPT-6.3-Astra-featured.jpg",
-        "credito": "Android Headlines"
-      },
+      "id": "eps-013",
+      "seccion": "eps",
+      "titulo": "Bancos alertaron sobre el dinero de Epstein años antes de su arresto",
+      "resumen": "El Miami Herald revisó reportes de 2002 a 2006: más de 80 movimientos sospechosos por unos 2.5 millones de dólares. No halló señales de una investigación federal.",
+      "estado": "desarrollo",
+      "ojo": "Es una investigación de un solo periódico; El Mañana la retoma, no la confirma por su cuenta.",
+      "fecha": "2026-12-22",
+      "lugar": "Miami, Florida",
+      "lat": 25.76,
+      "lon": -80.19,
+      "foto": null,
       "trasfondo": {
-        "como": "Su antecesor, GPT-6.2 Astra, tuvo una recepción de mixta a mala, y OpenAI aceleró esta versión para recuperar clientes. Llega en un diciembre con lanzamientos de casi todas las grandes empresas de IA.",
-        "implica": "Que un modelo trabaje solo durante horas acerca a la IA a hacer proyectos completos, no solo responder preguntas. OpenAI lo clasificó como riesgo \"crítico\" en ciberseguridad y puso restricciones más duras, que también pueden bloquear trabajo legítimo.",
+        "como": "En 2002, JP Morgan notó retiros en efectivo de entre 9,000 y 9,800 dólares, justo debajo de los 10,000 que obligan a avisar al gobierno. Reportó una posible maniobra para evadir ese control. Colonial Bank hizo lo mismo en 2003. El primer arresto de Epstein fue en julio de 2006.",
+        "implica": "Sugiere que hubo oportunidades de investigarlo mucho antes, con gobiernos de los dos partidos. Falta saber si la oficina que recibe esas alertas, FinCEN, se las pasó a la policía o a los fiscales.",
         "puntos": [
           {
-            "quien": "OpenAI",
-            "dice": "Dice que supera a la competencia en 7 de 9 pruebas que publicó y triplica los límites de uso para suscriptores."
+            "quien": "Miami Herald",
+            "dice": "Sostiene que las autoridades tuvieron numerosas oportunidades en 15 años y no actuaron."
           },
           {
-            "quien": "Críticos",
-            "dice": "Las pruebas las eligió y midió la propia empresa; faltan comparaciones independientes."
+            "quien": "Departamento del Tesoro",
+            "dice": "No respondió si envió las alertas a investigación; dice que los policías pueden consultarlas directamente."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "nombre": "Miami Herald",
+          "url": "https://www.miamiherald.com/news/nation-world/national/article318618011.html"
         },
         {
-          "nombre": "VentureBeat",
-          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-        },
-        {
-          "nombre": "SD Times",
-          "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/"
+          "nombre": "El Mañana",
+          "url": "https://www.elmanana.com/noticias/estadosunidos/alertas-sobre-jeffrey-epstein-en-2006/6223546"
         }
       ]
     },
     {
-      "id": "ia-043",
-      "seccion": "ia",
-      "titulo": "Meta lanza Muse Video 2: clips de 30 segundos con sonido",
-      "resumen": "El modelo de video de Meta genera clips con audio sincronizado a partir de texto, fotos o un video, y llega a sus apps y a otras plataformas.",
+      "id": "eco-079",
+      "seccion": "eco",
+      "titulo": "México autoriza la fusión de Volaris y Viva, con condiciones",
+      "resumen": "La Comisión Antimonopolio exige tarifas bajas, 45 rutas nuevas y un auditor independiente. Si incumplen, podría multarlas o deshacer la fusión.",
       "estado": "confirmado",
-      "ojo": "El primer lugar en la tabla de Arena es independiente, pero Meta no publicó sus propias pruebas.",
-      "fecha": "2026-12-16",
-      "lugar": "Menlo Park",
-      "lat": 37.5,
-      "lon": -122.2,
-      "foto": {
-        "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
-        "credito": "Imagen promocional de Meta, hecha con IA"
-      },
-      "trasfondo": {
-        "como": "Es la segunda versión de la familia Muse, de Meta Superintelligence Labs. Hace clips de 4 a 30 segundos en 720p, permite escribir la escena toma por toma y continuar o editar un video existente. Cuesta alrededor de 0.08 dólares por segundo en plataformas como fal.",
-        "implica": "Pone generación de video con sonido al alcance de miles de millones de usuarios de Instagram y WhatsApp. Para quien hace clips, abre otra herramienta; para todos, más video falso difícil de distinguir. Meta le pone una marca invisible (Content Seal) para identificarlo.",
-        "puntos": [
-          {
-            "quien": "Meta",
-            "dice": "Lo presenta como herramienta para contar historias en sus apps."
-          },
-          {
-            "quien": "Arena.ai",
-            "dice": "Lo puso en el primer lugar de su tabla de video."
-          },
-          {
-            "quien": "Primeros usuarios",
-            "dice": "Reportan deformaciones en movimientos rápidos."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "Meta",
-          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-        },
-        {
-          "nombre": "TestingCatalog",
-          "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
-        },
-        {
-          "nombre": "fal",
-          "url": "https://fal.ai/learn/devs/muse-image-2-and-muse-video-2"
-        }
-      ]
-    },
-    {
-      "id": "mx-112",
-      "seccion": "mx",
-      "titulo": "Sheinbaum prevé que la economía acelere en 2027 mientras negocia el T-MEC",
-      "resumen": "En la mañanera del 17 de diciembre dijo que México crecerá más del 2% estimado. Ese mismo día Ebrard viajó a Washington por los aranceles.",
-      "estado": "confirmado",
-      "ojo": "El crecimiento de 2027 es un pronóstico del gobierno, no un dato.",
-      "fecha": "2026-12-17",
+      "ojo": "Todavía no están fusionadas. Dicen que pueden cumplir y esperan cerrar a principios de 2027, pero El CEO reporta que aún no aceptan formalmente las condiciones.",
+      "fecha": "2026-12-22",
       "lugar": "Ciudad de México",
-      "lat": 19.4,
-      "lon": -99.1,
+      "lat": 19.44,
+      "lon": -99.07,
       "foto": {
-        "url": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/17/6b23e345f17c5.png",
-        "credito": "Excélsior"
+        "url": "https://elceo.com/wp-content/uploads/2026/12/cna_auditor_independiente_fusion_volaris_viva.jpg",
+        "credito": "Montaje de El CEO"
       },
       "trasfondo": {
-        "como": "México y Estados Unidos revisan el T-MEC y discuten aranceles. Washington acusa a México de sobreproducción manufacturera; Sheinbaum lo niega y pidió sacar ese tema de la negociación. También defendió a Pemex ante un escenario pesimista de S&P y dijo que su presupuesto para 2027 será bastante menor que el de 2026.",
-        "implica": "El T-MEC define buena parte del empleo y las exportaciones del país. Sheinbaum también dijo que aún no decide quién sustituirá a Jonathan Heath en la junta de Banxico, una pieza clave para las tasas de interés.",
+        "como": "Las dos aerolíneas de bajo costo anunciaron su unión en diciembre de 2025. Tendrán un mismo dueño, pero cada una conserva su marca y opera por separado. Ya contaban con permisos en Estados Unidos y Colombia.",
+        "implica": "Si viajas en avión: el cobro por equipaje no podrá subir más que la inflación y deben mantener las rutas nacionales actuales y sumar 1.4 millones de asientos al año. Las multas pueden llegar al 12% de sus ingresos anuales.",
         "puntos": [
           {
-            "quien": "Gobierno de México",
-            "dice": "Más inversión pública y privada empujará el crecimiento en 2027."
+            "quien": "Andrea Marvan, titular de la Comisión",
+            "dice": "Dice que harán un registro de los bienes de cada aerolínea para que sea posible volver a separarlas."
           },
           {
-            "quien": "S&P",
-            "dice": "Ve un escenario pesimista para Pemex."
+            "quien": "Volaris y Viva",
+            "dice": "Aseguran que pueden cumplir sin perder el valor de la operación."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Infobae (EFE)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/17/sheinbaum-anticipa-una-aceleracion-economica-en-mexico-en-2027/"
+          "nombre": "El CEO",
+          "url": "https://elceo.com/negocios/cna-designara-auditor-independiente-para-supervisar-la-fusion-de-volaris-viva/"
         },
         {
-          "nombre": "El Financiero",
-          "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/claudia-sheinbaum-mananera-temas-hoy-17-de-diciembre-de-2026-en-vivo/"
-        },
-        {
-          "nombre": "La Jornada",
-          "url": "https://www.jornada.com.mx/2026/12/17/economia/019n1eco"
+          "nombre": "Fortuna y Poder",
+          "url": "https://fortunaypoder.com/corporativos/fusion-volaris-viva-aerolineas-consideran-que-pueden-cumplir-exigencias-de-la-cna"
         }
       ]
     },
     {
-      "id": "sv-031",
-      "seccion": "sv",
-      "titulo": "Bukele va por un tercer mandato con tropas salvadoreñas en Haití",
-      "resumen": "Inscribió su candidatura el 20 de noviembre para las elecciones del 28 de febrero de 2027, mientras sus soldados toman posiciones contra pandillas en Haití.",
+      "id": "geo-209",
+      "seccion": "geo",
+      "titulo": "Kim Jong Un ordena ampliar más su arsenal nuclear en 2027",
+      "resumen": "Lo dijo al cerrar una reunión de cuatro días de su partido. Afirma que su capacidad militar “casi alcanzó” la meta final.",
       "estado": "confirmado",
-      "fecha": "2026-12-11",
-      "lugar": "San Salvador",
-      "lat": 13.7,
-      "lon": -89.2,
+      "ojo": "Las palabras de Kim vienen de la agencia oficial norcoreana; no hay prensa independiente que las verifique ahí.",
+      "fecha": "2026-12-22",
+      "lugar": "Pyongyang, Corea del Norte",
+      "lat": 39.03,
+      "lon": 125.75,
       "foto": {
-        "url": "https://cdn.latribuna.hn/wp-content/uploads/2026/12/Bukele-insiste-a-las-pandillas-en-Haiti-en-que-_pueden-huir-pero-no-esconderse_-La-Tribuna.webp",
-        "credito": "La Tribuna"
+        "url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
+        "credito": "Agencia oficial norcoreana, vía AP y PBS News"
       },
       "trasfondo": {
-        "como": "En julio de 2026 su partido reformó la Constitución para permitirle otro periodo, y en diciembre de 2025 Bukele dijo estar abierto a gobernar diez años más. A inicios de diciembre anunció la toma de una central eléctrica y un cuartel en Haití; el 11 dijo a las pandillas de allá que \"pueden huir, pero no esconderse\".",
-        "implica": "Su modelo de seguridad, con juicios masivos a pandilleros, es popular en El Salvador y se exporta como ejemplo en la región, México incluido. Los críticos lo ven como una concentración de poder sin contrapesos.",
+        "como": "Corea del Norte puso su desarrollo nuclear en la Constitución y ha repetido que no lo entregará. En 2026 estrenó buques de guerra y probó misiles pensados para superar las defensas de Corea del Sur y Japón.",
+        "implica": "Aleja una negociación para el desarme y mantiene la presión sobre Corea del Sur, Japón y Estados Unidos. El informe no los menciona directamente, algo que los analistas leen de formas distintas.",
         "puntos": [
           {
-            "quien": "Bukele y su partido",
-            "dice": "El apoyo popular justifica seguir en el cargo."
+            "quien": "Kim Jong Un",
+            "dice": "Dice que no tolerará que fuerzas hostiles cambien la posición de su país como potencia nuclear."
           },
           {
-            "quien": "Críticos y organizaciones de derechos humanos",
-            "dice": "La reelección indefinida y los juicios masivos debilitan la democracia."
+            "quien": "Lim Eul-chul, Universidad Kyungnam",
+            "dice": "Cree que la falta de detalles es a propósito, para que sus rivales gasten más tiempo y recursos."
+          },
+          {
+            "quien": "Yang Moo-jin, Universidad de Estudios Norcoreanos",
+            "dice": "Advierte que no criticar a Washington ni a Seúl no significa apertura al diálogo."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "La Tribuna",
-          "url": "https://www.latribuna.hn/2026/12/11/bukele-insiste-a-las-pandillas-en-haiti-en-que-pueden-huir-pero-no-esconderse/"
+          "nombre": "AP vía PBS News",
+          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
         },
         {
-          "nombre": "Prensa Libre",
-          "url": "https://www.prensalibre.com/tema/el-salvador/"
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/world/north-korea/north-korea-bolster-nuclear-forces-kim-jong-un-cites-hostile-threats-rcna615930"
+        }
+      ]
+    },
+    {
+      "id": "sv-032",
+      "seccion": "sv",
+      "titulo": "Un cable de EE. UU. pone en duda las detenciones de Bukele",
+      "resumen": "Según el documento, de 2024, la policía salvadoreña solo veía vínculos con pandillas en 25% de los detenidos. La fiscalía decía 60%.",
+      "estado": "confirmado",
+      "ojo": "Es una estimación policial de hace dos años y medio, no un conteo actual.",
+      "fecha": "2026-12-17",
+      "lugar": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lon": -89.22,
+      "foto": {
+        "url": "https://d.latintimes.com/en/full/596274/el-salvador-suspected-gang-arrests.jpg",
+        "credito": "Latin Times"
+      },
+      "trasfondo": {
+        "como": "El régimen de excepción, que permite arrestos sin orden judicial, empezó en marzo de 2022 y suma más de 90,000 detenidos. El cable lo firmó el entonces embajador William Duncan el 24 de junio de 2024. Lo difundió el medio Divergentes y la agencia AFP también lo revisó.",
+        "implica": "Llega en pleno juicio colectivo contra 563 presuntos pandilleros y a poco más de dos meses de las elecciones de febrero de 2027. Casi 90% de los detenidos no ha tenido juicio, según datos de la fiscalía.",
+        "puntos": [
+          {
+            "quien": "Amnistía Internacional",
+            "dice": "Pide terminar el régimen y dice que podría haber crímenes contra la humanidad."
+          },
+          {
+            "quien": "Gobierno de Bukele",
+            "dice": "Ha sostenido que cerca de 8 de cada 10 detenidos tenían vínculos con pandillas. También reconoció unas 8,000 liberaciones, que su gabinete llama “margen de error”."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "La Nación (Costa Rica)",
+          "url": "https://www.nacion.com/el-mundo/amnistia-internacional-pide-acabar-regimen-de/PZZMKZN4K5FV5JTMPJIOEQ3HGQ/story/"
         },
         {
-          "nombre": "WTOP (AP)",
-          "url": "https://wtop.com/national/2026/07/el-salvadors-ruling-party-clears-the-way-for-bukeles-3rd-term/"
+          "nombre": "Latin Times",
+          "url": "https://www.latintimes.com/el-salvador-cable-gang-ties-detainees-bukele-602822"
+        },
+        {
+          "nombre": "Amnistía Internacional",
+          "url": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/"
+        }
+      ]
+    },
+    {
+      "id": "cie-020",
+      "seccion": "cie",
+      "titulo": "Nature retira un estudio de edición genética ligado a la muerte de una niña",
+      "resumen": "La revista dice que perdió la confianza en los datos. El estudio, en animales, no mencionó que una niña de 6 años murió tras recibir la terapia.",
+      "estado": "confirmado",
+      "ojo": "Las autoridades chinas sancionaron a investigadores por fallas éticas y de seguridad, pero no hallaron pruebas de datos inventados.",
+      "fecha": "2026-12-17",
+      "lugar": "Shanghái, China",
+      "lat": 31.23,
+      "lon": 121.47,
+      "foto": null,
+      "trasfondo": {
+        "como": "La terapia buscaba corregir un defecto genético que causa una enfermedad rara del cerebro. La niña la recibió en marzo de 2025 y murió poco después. Nature publicó el estudio en febrero de 2026; Science y Retraction Watch revelaron la muerte en julio.",
+        "implica": "Reabre la discusión sobre la vigilancia de estos ensayos en China, que endureció sus reglas en mayo. También muestra que una revista muy prestigiosa puede publicar algo sin conocer un dato clave.",
+        "puntos": [
+          {
+            "quien": "Editores de Nature",
+            "dice": "Hallaron datos que no cuadran y problemas con los permisos éticos de los experimentos en animales."
+          },
+          {
+            "quien": "Tres autores, entre ellos Zilong Qiu",
+            "dice": "No están de acuerdo con la retractación."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04134-4"
+        },
+        {
+          "nombre": "The Seattle Times",
+          "url": "https://www.seattletimes.com/business/journal-retracts-chinese-gene-editing-study-linked-to-childs-death/"
         }
       ]
     },
     {
       "id": "eco-077",
       "seccion": "eco",
-      "titulo": "El dólar ronda los 19.87 pesos y Banxico tiene una silla vacía",
-      "resumen": "El tipo de cambio del 16 de diciembre quedó en 19.87 pesos por dólar. Banxico espera a que se nombre al sustituto de Jonathan Heath en su junta.",
+      "titulo": "El dólar cierra el martes debajo de 20 pesos",
+      "resumen": "El tipo de cambio oficial quedó en 19.96. El miércoles sale la inflación de la primera quincena de diciembre.",
       "estado": "confirmado",
-      "ojo": "Dato informativo, no recomendación de inversión. En la próxima fase este número se actualizará solo.",
-      "fecha": "2026-12-16",
+      "ojo": "Vas a ver 19.95 o 19.96: el primero es el cierre del mercado y el segundo es el FIX, el oficial de Banxico.",
+      "fecha": "2026-12-22",
       "lugar": "Ciudad de México",
-      "lat": 19.4,
-      "lon": -99.1,
+      "lat": 19.43,
+      "lon": -99.14,
       "foto": null,
-      "cifra": {
-        "valor": "19.87",
-        "unidad": "pesos por dólar",
-        "fecha": "16 dic 2026"
-      },
       "trasfondo": {
-        "como": "Banxico bajó su tasa a 7.00% en diciembre de 2025 y pausó los recortes en febrero de 2026. Jonathan Heath, el miembro de la junta que más votaba por no recortar, deja su lugar, y la presidenta aún no decide quién lo sustituye.",
-        "implica": "Quien llegue puede inclinar a Banxico a bajar o subir tasas, y eso mueve créditos, ahorro y el precio del dólar. BBVA Research publicó el 15 de diciembre que Banxico debería dejar atrás su inclinación a recortar.",
+        "como": "El 18 de diciembre el dólar oficial subió a 20.09 pesos. Banxico dejó su tasa en 6.25% y la Reserva Federal de Estados Unidos subió la suya a un rango de 4.00 a 4.25%. Con menos diferencia entre ambas, tener pesos resulta menos atractivo para inversionistas.",
+        "implica": "Un dólar más caro encarece lo importado y hace rendir más las remesas. La Bolsa Mexicana subió cerca de 1.4% el martes, según datos preliminares, aunque Wall Street bajó.",
         "puntos": [
           {
-            "quien": "BBVA Research",
-            "dice": "Banxico debería ser más cauto con los recortes."
+            "quien": "Banxico",
+            "dice": "Dejó ver que mantendría su tasa en 6.25% por un tiempo prolongado."
           },
           {
-            "quien": "Gobierno de México",
-            "dice": "Aún no hay nombre para la junta de Banxico."
+            "quien": "Reserva Federal",
+            "dice": "Anticipó costos de financiamiento más altos en 2027."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Uno TV",
-          "url": "https://www.unotv.com/dolar-hoy/el-dolar-inicia-la-jornada-en-19-87-pesos-conoce-su-precio-este-16-de-diciembre/"
+          "nombre": "Banxico",
+          "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do"
         },
         {
-          "nombre": "BBVA Research",
-          "url": "https://www.bbvaresearch.com/publicaciones/mexico-banxico-deberia-dejar-atras-su-sesgo-dovish/"
-        },
-        {
-          "nombre": "Imagen del Golfo",
-          "url": "https://imagendelgolfo.mx/liveblogs/lo-mejor-de-la-conferencia-mananera-de-claudia-sheinbaum-hoy-17-de-diciembre-lb202612170001.html"
+          "nombre": "Milenio",
+          "url": "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-22-diciembre-2026"
         }
-      ]
-    },
-    {
-      "id": "vj-088",
-      "seccion": "vj",
-      "titulo": "GTA 6 gana el Juego del Año en The Game Awards y arrasa con 8 premios",
-      "resumen": "Ganó 8 de sus 9 nominaciones. Manni L. Perez, la actriz de Lucia, ganó Mejor Actuación. Solo perdió Dirección de Arte.",
-      "estado": "confirmado",
-      "ojo": "Un medio reporta 10 premios; la mayoría dice 8.",
-      "fecha": "2026-12-10",
-      "lugar": "Los Ángeles",
-      "lat": 34.0,
-      "lon": -118.2,
-      "foto": {
-        "url": "https://gamesbeat.com/wp-content/uploads/2026/11/GTAVI-16.jpg",
-        "credito": "Rockstar Games vía GamesBeat"
-      },
-      "trasfondo": {
-        "como": "La ceremonia fue el 10 de diciembre en el Peacock Theater. GTA 6 salió en noviembre de 2026 tras años de espera. Dirección de Arte se la llevó el remake de Zelda: Ocarina of Time.",
-        "implica": "Confirma a GTA 6 como el juego del año en ventas y crítica, y mantiene alto el interés por su contenido en redes. En la misma gala se anunció un remaster de The Simpsons: Hit & Run.",
-        "puntos": [
-          {
-            "quien": "Otros ganadores",
-            "dice": "The Blood of Dawnwalker (mejor RPG), Phantom Blade Zero (acción) y Mina the Hollower (independiente)."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "VGC",
-          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
-        },
-        {
-          "nombre": "NPR",
-          "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
-        },
-        {
-          "nombre": "GamesBeat",
-          "url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/"
-        }
-      ]
+      ],
+      "cifra": {
+        "valor": "19.96",
+        "unidad": "pesos por dólar",
+        "fecha": "22 dic 2026"
+      }
     },
     {
       "id": "cine-054",
       "seccion": "cine",
-      "titulo": "Hoy se estrenan Avengers: Doomsday y Dune 3 el mismo día",
-      "resumen": "Los dos estrenos más grandes del año chocan este 18 de diciembre. Se calcula que juntos pasarán los mil millones de dólares en su primer fin de semana.",
+      "titulo": "Avengers: Doomsday rompe el récord de estreno en EE. UU.",
+      "resumen": "Hizo 365 millones de dólares allá y 975 millones en el mundo en su primer fin de semana. Dune 3 abrió con 181 millones en total.",
       "estado": "confirmado",
-      "ojo": "Las cifras de taquilla son proyecciones; los datos reales llegan después del domingo.",
-      "fecha": "2026-12-18",
+      "ojo": "Son cifras del domingo, que suelen ajustarse. Rotten Tomatoes le da 41%, la nota más baja de Marvel.",
+      "fecha": "2026-12-20",
       "lugar": "Cines de todo el mundo",
       "lat": 34.1,
       "lon": -118.3,
       "foto": {
-        "url": "https://d.latintimes.com/en/full/596042/dune-part-three-uk-premiere-london.jpg",
-        "credito": "Latin Times (estreno de Dune 3 en Londres)"
+        "url": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg",
+        "credito": "Marvel Studios vía Variety"
       },
       "trasfondo": {
-        "como": "Warner eligió la fecha para Dune 3 desde 2024. Disney movió Avengers: Doomsday desde mayo a esta misma fecha porque necesitaba más tiempo. Dune se quedó con las salas IMAX el fin de semana de estreno.",
-        "implica": "Las preventas favorecen a Avengers por unas cinco veces. Se espera que Doomsday gane el fin de semana con holgura y que Dune tenga mejor calificación del público.",
+        "como": "El récord anterior en Estados Unidos era de este mismo año: Spider-Man: Brand New Day, con 360 millones. A nivel mundial, Doomsday quedó segunda, detrás de Avengers: Endgame, que abrió con 1,200 millones en 2019.",
+        "implica": "Las dos películas empujaron el fin de semana más grande en la historia de los cines de Estados Unidos, con más de 460 millones. Falta ver si Doomsday aguanta: al público le gustó menos que las anteriores de Avengers.",
         "puntos": [
           {
-            "quien": "BoxOfficePro",
-            "dice": "Calcula de 370 a 400 millones en EE. UU. para Doomsday y de 85 a 100 para Dune."
+            "quien": "Analistas citados por Variety",
+            "dice": "Creen que las malas críticas la frenaron; se esperaba que pasara de 400 millones en EE. UU."
           },
           {
-            "quien": "Otras proyecciones",
-            "dice": "Más conservadoras: unos 300 millones en EE. UU. para Doomsday y 90 para Dune."
+            "quien": "Paul Dergarabedian, analista de taquilla",
+            "dice": "Dice que el fin de semana es monumental y recuerda que ir al cine sigue siendo popular."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "BoxOfficePro",
-          "url": "https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+          "nombre": "Variety Australia",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-43876/"
         },
         {
-          "nombre": "Business Today",
-          "url": "https://www.businesstoday.com.my/2026/12/16/avengers-doomsday-and-dune-part-three-are-set-for-a-major-box-office-showdown/"
+          "nombre": "Comic Book Movie",
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-opens-to-975m-worldwide-full-production-and-marketing-budget-revealed-a231608"
+        }
+      ]
+    },
+    {
+      "id": "vj-089",
+      "seccion": "vj",
+      "titulo": "Sony no tendrá que repartir el reembolso de aranceles del PS5",
+      "resumen": "Un juez de California desechó la demanda de tres compradores. Sony espera recibir unos 80 mil millones de yenes del gobierno de EE. UU.",
+      "estado": "confirmado",
+      "ojo": "No es el final: los compradores tienen 45 días para corregir su demanda. El fallo es del 19 de diciembre.",
+      "fecha": "2026-12-22",
+      "lugar": "San Francisco, California",
+      "lat": 37.78,
+      "lon": -122.42,
+      "foto": null,
+      "trasfondo": {
+        "como": "Sony subió el precio del PS5 en Estados Unidos en agosto de 2025. A inicios de 2026 la Suprema Corte tumbó los aranceles de Trump y las empresas pueden recuperar lo pagado. Los compradores querían una parte, pero Sony nunca dijo que subió el precio por los aranceles.",
+        "implica": "Es mala señal para quienes esperan un reembolso por consolas más caras. Una demanda parecida contra Microsoft fue retirada por quien la presentó.",
+        "puntos": [
+          {
+            "quien": "Compradores",
+            "dice": "Alegan que Sony se enriquece al quedarse el reembolso después de cobrar más caro."
+          },
+          {
+            "quien": "Sony",
+            "dice": "Sostiene que quienes compraron recibieron lo que pagaron."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/judge-dismisses-ps5-tariff-refund-lawsuit-sony-1840269"
         },
         {
-          "nombre": "Latin Times",
-          "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
+          "nombre": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/22/mmo-business-roundup-sonys-tarrif-lawsuit-win-epics-ironic-gen-ai-terms-and-a-devs-advice-on-reddit-feedback/"
         }
       ]
     }
