@@ -38,43 +38,20 @@ Entre **10 y 15 noticias**, al menos **6 secciones**. Prioriza lo que de verdad 
 
 ## Paso a paso
 
-1. **Prepara la rama.** Las ediciones viven en la rama `claude/ediciones` (no en `main`):
-   ```bash
-   git fetch origin
-   if git rev-parse --verify -q origin/claude/ediciones; then
-     git checkout -B claude/ediciones origin/claude/ediciones
-     git merge --no-edit origin/main
-   else
-     git checkout -B claude/ediciones origin/main
-   fi
-   ```
-2. **Lee la edición anterior** (`data/edicion.json`) para saber qué ya se contó.
-3. **Junta pistas.** Intenta primero los titulares automáticos de cada 30 minutos:
-   ```bash
-   git fetch origin datos-vivo && git show origin/datos-vivo:vivo.json > /tmp/vivo.json
-   ```
-   Trae unos 120 titulares por sección, sismos y el dólar. Son **pistas, no verdad**: cada noticia que elijas la verificas tú. Si no está, usa WebSearch por sección.
-4. **Elige y verifica.** Para cada noticia candidata: busca al menos dos medios serios, abre las notas con WebFetch, compara fechas y cifras. Fuentes de referencia que el dueño sigue: Wefre News y Benjamín Cordero (YouTube) y el podcast Expreso Matutino. Úsalos como pista de qué temas importan, siempre verificando en medios escritos.
-5. **Escribe** `data/edicion.json` con el formato de abajo.
-6. **Revisa:**
-   ```bash
-   python3 scripts/validar_edicion.py
-   ```
-   Si no pasa, corrige y vuelve a correrlo hasta que pase. Nunca subas una edición que no pase.
-7. **Guarda una copia** en `data/archivo/AAAA-MM-DD-HH.json` (la hora de la edición: 07, 14 o 21).
-8. **Sube:**
-   ```bash
-   git add data/edicion.json data/archivo/
-   git commit -m "Edición AAAA-MM-DD HH:00"
-   git push origin claude/ediciones
-   ```
-   Subir a esa rama vuelve a publicar la app sola en unos minutos. No toques `main` ni ningún otro archivo.
-9. **Mensaje final:** cuántas noticias, cuántas por estado, qué quedó fuera por falta de confirmación y cualquier problema.
+Corres en la computadora del dueño (Windows; Python se invoca con `py`), en la carpeta del proyecto. Escribes solo dentro de `.ediciones/`, una copia aparte con la rama `claude/ediciones`. No cambies nada más.
+
+1. **Prepara:** `py scripts/preparar_edicion.py`. Actualiza `.ediciones/`, junta titulares frescos y te dice qué fecha y hora lleva la edición.
+2. **Lee la edición anterior** (`.ediciones/data/edicion.json`) para saber qué ya se contó.
+3. **Lee las pistas** (`.ediciones/data/vivo.json`): unos 120 titulares, sismos y el dólar. Son **pistas, no verdad**: cada noticia que elijas la verificas tú. Completa con WebSearch.
+4. **Elige y verifica.** Para cada noticia: busca al menos dos medios serios, abre las notas y compara fechas y cifras. Si un sitio no abre, usa otro medio. El dueño sigue a Wefre News y Benjamín Cordero (YouTube) y el podcast Expreso Matutino: sirven como pista de qué temas importan, siempre verificando en medios escritos.
+5. **Escribe** `.ediciones/data/edicion.json` con el formato de abajo.
+6. **Publica:** `py scripts/publicar_edicion.py`. Revisa, archiva y sube. Si dice que no pasa, corrige y repite. No la subas de otra forma.
+7. **Mensaje final:** cuántas noticias, cuántas por estado, qué quedó fuera por falta de confirmación y cualquier problema.
 
 ## Continuidad
 
 - Si una historia sigue de la edición anterior, **conserva su `id`** (así no se pierde si el dueño la guardó) y actualiza el texto, la fecha y el estado.
-- Una historia nueva toma el siguiente número libre de su sección: mira el número más alto de esa sección en `data/archivo/` y en la edición anterior, y suma 1.
+- Una historia nueva toma el siguiente número libre de su sección: mira el número más alto de esa sección en `.ediciones/data/archivo/` y en la edición anterior, y suma 1.
 - Si una noticia anterior resultó falsa o cambió de estado, dilo en `ojo`.
 
 ## Formato de `data/edicion.json`
