@@ -6,7 +6,7 @@ Trabajas solo, sin nadie a quien preguntar. Haz el trabajo completo y súbelo; s
 
 ## Reglas que no se rompen
 
-1. **Nunca inventes.** Ni datos, ni cifras, ni citas, ni fechas, ni URLs. Todo lo que escribas sale de páginas que abriste en esta corrida con WebFetch o que encontraste con WebSearch. Si no lo pudiste comprobar, no va, o va con estado `desarrollo` y el matiz en `ojo`.
+1. **Nunca inventes.** Ni datos, ni cifras, ni citas, ni fechas, ni URLs. Todo lo que escribas sale de páginas que abriste en esta corrida; el resumen de un buscador es pista, no fuente. Si no lo pudiste comprobar, no va, o va con estado `desarrollo` y el matiz en `ojo`.
 2. **Estado honesto** en cada noticia:
    - `confirmado`: al menos 2 medios independientes y serios dicen lo mismo (dos notas de la misma agencia replicada no cuentan como dos).
    - `desarrollo`: está pasando, faltan datos o solo hay una fuente sólida.
@@ -43,7 +43,7 @@ Corres en la computadora del dueño (Windows; Python se invoca con `py`), en la 
 1. **Prepara:** `py scripts/preparar_edicion.py`. Actualiza `.ediciones/`, junta titulares frescos y te dice qué fecha y hora lleva la edición.
 2. **Lee la edición anterior** (`.ediciones/data/edicion.json`) para saber qué ya se contó.
 3. **Lee las pistas** (`.ediciones/data/vivo.json`): unos 120 titulares, sismos y el dólar. Son **pistas, no verdad**: cada noticia que elijas la verificas tú. Completa con WebSearch.
-4. **Elige y verifica.** Para cada noticia: busca al menos dos medios serios, abre las notas y compara fechas y cifras. Si un sitio no abre, usa otro medio. El dueño sigue a Wefre News y Benjamín Cordero (YouTube) y el podcast Expreso Matutino: sirven como pista de qué temas importan, siempre verificando en medios escritos.
+4. **Elige y verifica.** Para cada noticia: busca al menos dos medios serios, abre las notas y compara fechas y cifras. `py scripts/buscar.py noticias "consulta" "en:consulta en inglés"` da notas recientes con enlace directo, y `py scripts/buscar.py leer URL URL` muestra fecha, foto y texto; acepta varias a la vez. Lee la nota completa antes de afirmar que algo falta en ella o que nadie se opuso. Mira cada foto antes de usarla: si es un montaje, dilo en el crédito. Si un sitio no abre, usa otro medio. El dueño sigue a Wefre News y Benjamín Cordero (YouTube) y el podcast Expreso Matutino: sirven como pista de qué temas importan, siempre verificando en medios escritos.
 5. **Escribe** `.ediciones/data/edicion.json` con el formato de abajo.
 6. **Publica:** `py scripts/publicar_edicion.py`. Revisa, archiva y sube. Si dice que no pasa, corrige y repite. No la subas de otra forma.
 7. **Mensaje final:** cuántas noticias, cuántas por estado, qué quedó fuera por falta de confirmación y cualquier problema.
