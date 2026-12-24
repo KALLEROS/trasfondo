@@ -1,0 +1,529 @@
+{
+  "edicion": "2026-12-24T14:00:00-06:00",
+  "nota": "Cubre de la noche del 23 de diciembre a la tarde del 24. Las cifras del alud en Perú y del atentado en Pakistán siguen cambiando, y la tregua en Ucrania apenas empezó. Quedaron fuera videojuegos y El Salvador más allá de Haití por falta de novedades confirmadas.",
+  "indicadores": [
+    {
+      "id": "usd",
+      "nombre": "Dólar",
+      "valor": "19.94",
+      "unidad": "pesos",
+      "fecha": "24 dic",
+      "fuente": "Banco Central Europeo vía Frankfurter"
+    }
+  ],
+  "secciones": {
+    "geo": "Geopolítica",
+    "ia": "IA",
+    "cie": "Ciencia",
+    "mx": "México",
+    "sv": "El Salvador",
+    "eco": "Economía",
+    "eps": "Caso Epstein",
+    "cine": "Cine",
+    "vj": "Videojuegos"
+  },
+  "noticias": [
+    {
+      "id": "geo-211",
+      "seccion": "geo",
+      "titulo": "Primera tregua de Navidad entre Rusia y Ucrania: sigue, con acusaciones",
+      "resumen": "La pausa de 48 horas, mediada por EE. UU., empezó tras un ataque ruso que mató a 17 personas. Putin dice que se respeta; Moscú y Kiev se acusan de violaciones.",
+      "estado": "confirmado",
+      "ojo": "El fin de la tregua no coincide: CBS y AP la ubican a las 23:01 hora de Kiev del día de Navidad; Trump escribió que sigue hasta el sábado 26. Rusia dice que Ucrania la violó 346 veces; Zelenski dice que Rusia la rompe en la línea del frente. AP no pudo verificar ninguna de las dos versiones.",
+      "fecha": "2026-12-24",
+      "lugar": "Kiev, Ucrania",
+      "lat": 50.45,
+      "lon": 30.52,
+      "foto": {
+        "url": "https://s.rfi.fr/media/display/a886558c-fe98-11f1-8d46-dda51d11c6f2/w:1280/p:16x9/5b6a051451595ff1ab9faa9ed653df79010c291d.jpg",
+        "credito": "Servicio de Emergencias de Kiev (DSNS), vía RFI"
+      },
+      "trasfondo": {
+        "como": "Rusia, Ucrania y EE. UU. acordaron tres pausas de 48 horas: Navidad (arrancó a las 23:01 hora de Kiev del miércoles), Año Nuevo (31 dic. al 2 ene.) y Navidad ortodoxa (6 al 8 ene.). Horas antes, un ataque ruso con misiles y drones mató a 17 personas.",
+        "implica": "Es un alivio corto, no un acuerdo de paz. Para México no hay efecto directo; lo que pase con la guerra mueve la diplomacia de EE. UU. y los precios de energía y granos.",
+        "puntos": [
+          {
+            "quien": "Zelenski",
+            "dice": "Dice que Rusia no lanzó misiles ni drones de largo alcance, pero sí violó la pausa con drones, artillería y armas en la línea de contacto. Propone que no se rompa hasta después de la tercera pausa."
+          },
+          {
+            "quien": "Putin",
+            "dice": "Dice que la tregua se respeta por ambos lados y que las violaciones menores \"no tienen consecuencia significativa\"."
+          },
+          {
+            "quien": "Kremlin",
+            "dice": "Su vocero Peskov dice que solo se acordaron tres treguas y que no hay más decisiones; asegura no conocer el sistema de monitoreo de EE. UU."
+          },
+          {
+            "quien": "Reino Unido, Francia, Alemania, Italia, Polonia y la UE",
+            "dice": "Piden un alto el fuego total y continuo del 24 de diciembre al 8 de enero."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        },
+        {
+          "nombre": "AP (vía Chicago Tribune)",
+          "url": "https://www.chicagotribune.com/2026/12/24/rusia-y-ucrania-se-acusan-mutuamente-de-violar-la-tregua-navidea/"
+        }
+      ]
+    },
+    {
+      "id": "geo-212",
+      "seccion": "geo",
+      "titulo": "Sube a 64 los muertos por el alud en el sur de Perú; 60 siguen desaparecidos",
+      "resumen": "Un alud de lodo y rocas arrasó el lunes por la noche la Carretera Interoceánica en Puno, con autobuses y autos encima. Más de 10 mil vecinos de San Gabán quedaron aislados.",
+      "estado": "confirmado",
+      "ojo": "La cifra depende de la fuente: el fiscal Emil Mamani dio 64 muertos a la radio RPP; el reporte de Defensa Civil (Indeci) de este jueves, citado por Diario de México, hablaba de 61. Los 60 desaparecidos coinciden. Los heridos van de 59 a 61 según la nota.",
+      "fecha": "2026-12-24",
+      "lugar": "San Gabán, Puno, Perú",
+      "lat": -13.43,
+      "lon": -70.41,
+      "foto": {
+        "url": "https://e01-phantom-elmundo.uecdn.es/3d7be17e4b0b3a28feae6eddf0cfa194/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980506032015.jpg",
+        "credito": "El Mundo"
+      },
+      "trasfondo": {
+        "como": "El deslizamiento ocurrió el lunes por la noche cerca de Chacaneque, distrito de San Gabán (Puno), tras días de lluvia fuerte, y destruyó 2.4 km de la carretera. Es el segundo alud mortal en menos de una semana: otro, en Huancavelica, dejó 25 muertos. Las lluvias se vinculan con El Niño.",
+        "implica": "La búsqueda sigue y la cifra puede subir. La presidenta Fujimori dijo que no irá a la cena del Escudo de las Américas del 29 de diciembre en Florida para dirigir la respuesta a la emergencia.",
+        "puntos": [
+          {
+            "quien": "Emil Mamani, fiscal",
+            "dice": "Dice que 51 víctimas ya fueron identificadas, entre ellas seis que se cree son niños."
+          },
+          {
+            "quien": "Antonio Escobar, alcalde de San Gabán",
+            "dice": "Informó que más de 10 mil habitantes quedaron incomunicados y sin agua ni luz."
+          },
+          {
+            "quien": "John Ccama, emergencias de Puno",
+            "dice": "Calificó de \"muy crítica\" la búsqueda de sobrevivientes; hallaron cuerpos arrastrados mucho más abajo."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "TRT World (cita a RPP)",
+          "url": "https://www.trtworld.com/article/0b05537e7dd3"
+        },
+        {
+          "nombre": "EFE (vía El Nuevo Diario)",
+          "url": "https://elnuevodiario.com.do/sube-a-64-la-cifra-de-muertos-por-el-gran-alud-en-el-sur-de-peru-y-siguen-60-desaparecidos/"
+        },
+        {
+          "nombre": "Diario de México",
+          "url": "https://www.diariodemexico.com/mundo/suman-61-victimas-mortales-59-heridos-60-desaparecidos-por-gran-alud-en-sur-peru"
+        }
+      ]
+    },
+    {
+      "id": "geo-215",
+      "seccion": "geo",
+      "titulo": "Atentado suicida en un funeral deja al menos 27 muertos en Pakistán",
+      "resumen": "Un hombre se hizo explotar durante una oración fúnebre en el distrito de Khyber, en el noroeste del país. La policía culpa al TTP; el grupo niega haberlo hecho.",
+      "estado": "confirmado",
+      "ojo": "Los muertos subieron de unos 13-14 a 27; los heridos varían según la nota: 20 (AP vía Proceso), 37 a 52 (The Media Line) y 52 (UPI). La policía de Khyber Pakhtunkhwa atribuye el ataque al TTP; el TTP lo niega y nadie lo ha reivindicado.",
+      "fecha": "2026-12-24",
+      "lugar": "Bara, Khyber Pakhtunkhwa, Pakistán",
+      "lat": 33.91,
+      "lon": 71.5,
+      "foto": null,
+      "trasfondo": {
+        "como": "La bomba estalló en Qambar Khel, distrito de Khyber, cerca de la frontera con Afganistán. Según The Media Line, el funeral era de dos jóvenes asesinados a tiros un día antes. El ataque ocurrió pocas horas después de que Pakistán y Afganistán intercambiaran ataques.",
+        "implica": "Aumenta la tensión en la frontera entre Pakistán y Afganistán. Para México no hay efecto directo.",
+        "puntos": [
+          {
+            "quien": "Policía de Khyber Pakhtunkhwa",
+            "dice": "Dice tener \"evidencia creíble\" que apunta al TTP y otros grupos armados."
+          },
+          {
+            "quien": "TTP (talibanes paquistaníes)",
+            "dice": "Dice que atacar funerales y civiles no es parte de su política."
+          },
+          {
+            "quien": "Shehbaz Sharif, primer ministro",
+            "dice": "Ordenó una investigación y dijo que quienes atacan ceremonias sagradas son \"enemigos de la humanidad\"."
+          },
+          {
+            "quien": "Pakistán y el gobierno talibán de Afganistán",
+            "dice": "Islamabad dice que mató a 19 combatientes del TTP en bombardeos; Kabul dice que murieron 13 civiles y que respondió con ataques, algo que Islamabad niega."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "UPI (vía Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/least-27-killed-dozens-hurt-150820773.html"
+        },
+        {
+          "nombre": "The Media Line",
+          "url": "https://themedialine.org/headlines/suicide-bombing-at-funeral-in-pakistans-khyber-district-kills-at-least-27/"
+        },
+        {
+          "nombre": "AP (vía Proceso)",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/24/trump-firmara-ley-que-restringe-el-acceso-de-china-a-chips-pese-al-riesgo-de-una-guerra-comercial-386058.html"
+        }
+      ]
+    },
+    {
+      "id": "ia-048",
+      "seccion": "ia",
+      "titulo": "Altman pide una agencia federal que vigile la IA más avanzada de EE. UU.",
+      "resumen": "El director de OpenAI dice que los modelos ya son más listos que las personas en algunos aspectos. Propone una agencia que, con el tiempo, pueda poner límites a qué tan inteligente puede ser la IA.",
+      "estado": "confirmado",
+      "ojo": "Altman dice que el compromiso de seguridad de OpenAI no depende de que haya regulación. Es su propuesta, no una iniciativa del gobierno: Trump ha preferido una regulación ligera.",
+      "fecha": "2026-12-23",
+      "lugar": "San Francisco, EE. UU.",
+      "lat": 37.77,
+      "lon": -122.42,
+      "foto": null,
+      "trasfondo": {
+        "como": "Altman lo escribió el miércoles 23 en X. A principios de mes, él y el presidente de OpenAI, Greg Brockman, fueron a Washington a proponer la agencia a legisladores. En septiembre, OpenAI, Anthropic, Google y Meta firmaron con Trump un acuerdo de medidas en su mayoría voluntarias.",
+        "implica": "Si EE. UU. crea un regulador, las reglas para los modelos más grandes cambiarían para las empresas que los hacen. Para México no hay efecto directo por ahora.",
+        "puntos": [
+          {
+            "quien": "Sam Altman, OpenAI",
+            "dice": "Pide una agencia con doble misión: proteger de daños graves y garantizar acceso amplio a la IA. Debería vigilar solo a las pocas empresas con sistemas capaces de causar daños catastróficos."
+          },
+          {
+            "quien": "Neel Nanda, exinvestigador de Google DeepMind",
+            "dice": "Dice a AP que coincide en la urgencia de estándares y una agencia, y que los gobiernos deberían frenar el ritmo del desarrollo."
+          },
+          {
+            "quien": "Jensen Huang, Nvidia",
+            "dice": "Dijo en septiembre que antes de crear leyes nuevas se apliquen las vigentes."
+          },
+          {
+            "quien": "Yann LeCun, exjefe científico de Meta",
+            "dice": "Dice que pedir regular a todos es parte de una estrategia de marketing de Anthropic y que busca prohibir la IA abierta."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía Anchorage Daily News)",
+          "url": "https://www.adn.com/nation-world/2026/12/24/sam-altman-warns-ai-has-reached-a-turning-point-and-urges-stronger-federal-oversight/"
+        },
+        {
+          "nombre": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ia-044",
+      "seccion": "ia",
+      "titulo": "Trump dice que firmará la ley que frena los chips de IA a China",
+      "resumen": "Trump dijo a NBC que firmará la ley aprobada por unanimidad en el Congreso, aunque cree que \"puede causar muchos problemas\". China advierte que responderá.",
+      "estado": "desarrollo",
+      "ojo": "Trump ha dicho cosas distintas: al Wall Street Journal escribió que la ley provocaría \"una guerra comercial a gran escala, o algo peor\" (según El CEO y AP); a NBC dijo \"Voy a firmarlo\". Aún no hay firma oficial.",
+      "fecha": "2026-12-24",
+      "lugar": "Washington, EE. UU.",
+      "lat": 38.9,
+      "lon": -77.04,
+      "foto": null,
+      "trasfondo": {
+        "como": "La ley llegó tras revelarse que chips avanzados de IA de Nvidia terminaron en China. Exige avisar al Congreso de las licencias de exportación, pide medidas contra el contrabando y obliga a aliados como Países Bajos a no vender a China equipos avanzados para fabricar chips.",
+        "implica": "Pekín la llama \"una grave desviación\" del entendimiento entre Trump y Xi. Aun así, EE. UU. y China extendieron su tregua comercial hasta el 10 de julio, y las bolsas subieron.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "Dice que la ley \"puede causar muchos problemas\", pero que la firmará."
+          },
+          {
+            "quien": "Cancillería de China",
+            "dice": "Dice que la ley daña la relación bilateral, desestabiliza las cadenas de chips y que responderá con contramedidas."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía Proceso)",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/24/trump-firmara-ley-que-restringe-el-acceso-de-china-a-chips-pese-al-riesgo-de-una-guerra-comercial-386058.html"
+        },
+        {
+          "nombre": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-24-de-diciembre-de-2026-cierre/"
+        }
+      ]
+    },
+    {
+      "id": "eco-082",
+      "seccion": "eco",
+      "titulo": "El peso y la Bolsa cierran la semana con ganancias antes de Navidad",
+      "resumen": "El peso ganó cerca de 1.4% en la semana y la BMV subió 1.41%, en una sesión corta y de poco volumen. Ayudó que EE. UU. y China extendieron su tregua comercial.",
+      "estado": "confirmado",
+      "ojo": "El dólar varía según la fuente: El Economista lo midió en 19.83 pesos durante la sesión; el indicador de arriba (19.94) es la referencia del Banco Central Europeo, que se fija antes. Los cierres exactos de la tarde no coinciden entre notas.",
+      "fecha": "2026-12-24",
+      "lugar": "Ciudad de México, México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": null,
+      "cifra": {
+        "valor": "70,820.65",
+        "unidad": "puntos del índice S&P/BMV IPC",
+        "fecha": "24 dic 2026"
+      },
+      "trasfondo": {
+        "como": "El peso se había debilitado hasta 20.158 por dólar y acumuló cuatro sesiones de recuperación. El IPC de la Bolsa subió 0.07% el jueves y lleva alrededor de 10% en el año. La sesión terminó a mediodía por Nochebuena.",
+        "implica": "El tipo de cambio sigue sensible a las decisiones de EE. UU. sobre comercio y a las tasas de interés: El Economista señala que la Fed y Banxico van por caminos distintos. Es información de mercado, no una recomendación.",
+        "puntos": [
+          {
+            "quien": "Bessent y Greer, gobierno de EE. UU.",
+            "dice": "Anunciaron que la tregua comercial con China, que vencía el 10 de enero, se extiende hasta el 10 de julio."
+          },
+          {
+            "quien": "El Economista",
+            "dice": "Dice que se espera que Banxico mantenga su tasa sin cambios por un periodo largo, mientras la Fed podría subirla más."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "El Economista (peso)",
+          "url": "https://www.eleconomista.com.mx/mercados/peso-mexicano-cierra-avance-frente-dolar-vispera-navidad-acumula-alza-semanal-20261224-850658.html"
+        },
+        {
+          "nombre": "El Economista (BMV)",
+          "url": "https://www.eleconomista.com.mx/mercados/bmv-cierra-marginal-avance-jornada-navidena-reducida-semana-gano-20261224-850660.html"
+        },
+        {
+          "nombre": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-24-de-diciembre-de-2026-cierre/"
+        }
+      ]
+    },
+    {
+      "id": "eps-014",
+      "seccion": "eps",
+      "titulo": "Vence hoy el plazo para que Justicia entregue al Congreso archivos de Epstein",
+      "resumen": "Con la nueva ley, el Departamento de Justicia debe dar archivos sin censura al Congreso en siete días. El fiscal general Blanche dice que parte de la ley es inconstitucional.",
+      "estado": "desarrollo",
+      "ojo": "No encontré aún reportes de que Justicia haya entregado los archivos ni de qué respondió. Los archivos sin censura serían solo para el Congreso, no se harían públicos.",
+      "fecha": "2026-12-24",
+      "lugar": "Washington, EE. UU.",
+      "lat": 38.9,
+      "lon": -77.04,
+      "foto": null,
+      "trasfondo": {
+        "como": "El Congreso anuló el veto de Trump a la segunda ley de transparencia sobre Epstein: 415 a 5 en la Cámara y 98 a 1 en el Senado. El representante Robert Garcia pidió de inmediato archivos, incluidos todos los que mencionan a Trump, lo que fijó el plazo de hoy. Sobrevivientes y el fiscal de Oklahoma ya demandaron a Justicia.",
+        "implica": "La ley también deja demandar a sobrevivientes, fiscales estatales y legisladores. El fiscal de California envió una carta para exigir más documentos y amenazó con demandar. Que haya más archivos públicos dependerá de los tribunales.",
+        "puntos": [
+          {
+            "quien": "Robert Garcia, demócrata",
+            "dice": "Pide los archivos, incluidos todos los relacionados con Trump, y reta al presidente a explicar ante el Congreso su postura."
+          },
+          {
+            "quien": "Todd Blanche, fiscal general",
+            "dice": "Dice que partes de la ley son inconstitucionales y que Justicia las impugnará en tribunales."
+          },
+          {
+            "quien": "Casa Blanca",
+            "dice": "Dice que la ley es inconstitucional y debilitaría protecciones a sobrevivientes; Trump pide aprobar otra ley, la \"Carta de Derechos de las Víctimas de Epstein\"."
+          },
+          {
+            "quien": "Justicia",
+            "dice": "Dice que ya publicó casi 3.5 millones de archivos para cumplir la primera ley."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "NPR",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
+        },
+        {
+          "nombre": "NewsNation (vía AOL)",
+          "url": "https://www.aol.com/articles/justice-department-faces-christmas-eve-154546000.html"
+        },
+        {
+          "nombre": "NewsNation",
+          "url": "https://www.newsnationnow.com/politics/epstein-files-transparency-act-ii-files-release/"
+        }
+      ]
+    },
+    {
+      "id": "sv-034",
+      "seccion": "sv",
+      "titulo": "Bukele releva a 293 soldados salvadoreños que decidieron volver de Haití",
+      "resumen": "El presidente dice que 293 militares pidieron regresar y fueron sustituidos por voluntarios, sin sanción. En total ya son 389 los que volvieron y seis soldados han muerto.",
+      "estado": "confirmado",
+      "ojo": "Que el regreso fue voluntario y sin castigo es la versión de Bukele, en su mensaje en X. Las cifras de tropa varían: Infobae habla de unos 2,000 soldados que siguen en Haití; Diario Libre, de 2,500 desplegados al inicio. Las autoridades no han dado detalles de los cuatro desaparecidos desde el 18 de octubre.",
+      "fecha": "2026-12-23",
+      "lugar": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lon": -89.19,
+      "foto": null,
+      "trasfondo": {
+        "como": "El Salvador envió soldados a Haití a mediados de octubre; el 18 de octubre cuatro aerotécnicos cayeron en una emboscada y siguen sin aparecer. Tres soldados murieron en noviembre al manipular explosivos y otros tres el 15 de diciembre en combate con pandillas en Carrefour. El primer relevo fue el 30 de noviembre (96 soldados).",
+        "implica": "Muestra el costo humano de la misión. Según la ONU, al menos 4,595 personas murieron por violencia en Haití entre enero y septiembre de 2026.",
+        "puntos": [
+          {
+            "quien": "Nayib Bukele",
+            "dice": "Dice que la participación es \"doblemente voluntaria\" y que se eligió a los reemplazos entre más de 5,000 voluntarios."
+          },
+          {
+            "quien": "Oposición en la Asamblea (Claudia Ortiz, Marcela Villatoro)",
+            "dice": "Vinculan un refuerzo de 11.9 millones de dólares a Defensa con el costo de Haití y piden transparencia, según Infobae."
+          },
+          {
+            "quien": "Oficialismo (Christian Guevara, Giovanni Saldaña)",
+            "dice": "Atribuyen los fondos al crecimiento económico y defienden la facultad del Ejecutivo de administrarlos."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/el-salvador/2026/12/24/el-gobierno-de-el-salvador-releva-a-293-soldados-desplegados-en-haiti-tras-dos-meses-de-mision/"
+        },
+        {
+          "nombre": "Diario Libre (vía Telenord)",
+          "url": "https://www.telenord.com/noticias/internacionales/99135-regresan-otros-293-militares-salvadorenos-de-haiti-tras-la-muerte-de-seis-soldados/"
+        }
+      ]
+    },
+    {
+      "id": "mx-116",
+      "seccion": "mx",
+      "titulo": "Jalisco retira los cargos contra el escritor Sergio Jesús Rodríguez",
+      "resumen": "Era acusado de apología del delito por su novela de 2013, que la Fiscalía vinculó con un feminicidio. Tras críticas, la Fiscalía pidió cerrar el caso y le devolvió sus libros.",
+      "estado": "confirmado",
+      "ojo": "Milenio solo reporta que la Fiscalía pidió el sobreseimiento (el cierre del proceso); que la jueza lo ratificó lo informa su defensa, según Municipios Puebla y Récord.",
+      "fecha": "2026-12-23",
+      "lugar": "Guadalajara, México",
+      "lat": 20.67,
+      "lon": -103.35,
+      "foto": null,
+      "trasfondo": {
+        "como": "La Fiscalía relacionó la novela Expediente Is 34:14 con el feminicidio de Daniela Julieth Ríos Grajeda, ocurrido en Zapopan en 2025, porque el acusado habría intentado reproducir acciones del libro. Hubo un cateo el 18 de diciembre. La Suprema Corte invalidó parcialmente el artículo del Código Penal de Jalisco usado en la imputación.",
+        "implica": "El cierre aplica solo al escritor; el proceso contra el imputado del feminicidio sigue. Entre escritores de Jalisco queda la preocupación por el precedente para quienes tratan temas de violencia.",
+        "puntos": [
+          {
+            "quien": "Sergio Jesús Rodríguez Méndez",
+            "dice": "Dice que \"ya me dan la libertad, reconocen que fue un absurdo\" y llama a la solidaridad su \"regalo de Navidad\"."
+          },
+          {
+            "quien": "Su defensa",
+            "dice": "Dice que la literatura no comete delitos y que culpar a un autor por el uso de un tercero es censura retroactiva."
+          },
+          {
+            "quien": "Fiscalía de Jalisco",
+            "dice": "Dice que pidió el cierre tras revisar el caso y la resolución de la Corte, y que devolverá los ejemplares asegurados."
+          },
+          {
+            "quien": "Sheinbaum, el gobernador Lemus y la FIL",
+            "dice": "Se pronunciaron a favor de la libertad de expresión, según Milenio."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Milenio",
+          "url": "https://www.milenio.com/estados/jalisco-fiscalia-retira-los-cargos-contra-escritor"
+        },
+        {
+          "nombre": "Récord",
+          "url": "https://www.record.com.mx/historia/que-paso-con-sergio-jesus-rodriguez-esto-fue-lo-que-dijo-el-escritor-del-libro-expediente-is-3414-2026122418383147404"
+        },
+        {
+          "nombre": "Municipios Puebla",
+          "url": "https://municipiospuebla.mx/nota/nacionales-e-internacionales/sergio-jesus-rodriguez-queda-libre-de-cargos-fiscalia-de-jalisco"
+        }
+      ]
+    },
+    {
+      "id": "cine-056",
+      "seccion": "cine",
+      "titulo": "Avengers: Doomsday supera los mil millones de dólares en seis días",
+      "resumen": "La película abrió con 365 millones en EE. UU. y Canadá, el mejor estreno de la historia, y sumó unos 1,080 millones en el mundo. Las críticas han sido flojas.",
+      "estado": "confirmado",
+      "ojo": "Su ganancia del lunes se reporta como 47.1 o 47.2 millones según la nota. Disney no dio el total exacto; las cifras vienen de Variety e IndieWire, citados por otros medios.",
+      "fecha": "2026-12-22",
+      "lugar": "Estados Unidos",
+      "lat": 34.05,
+      "lon": -118.24,
+      "foto": null,
+      "cifra": {
+        "valor": "365",
+        "unidad": "millones de dólares en su estreno en EE. UU. y Canadá",
+        "fecha": "fin de semana del 18 al 21 dic 2026"
+      },
+      "trasfondo": {
+        "como": "Superó el récord de 360 millones de Spider-Man: Brand New Day (julio). Su lunes también fue récord. El fin de semana, junto con Dune: Part Three (unos 78 millones), fue el más taquillero de la historia en EE. UU., con 462 millones entre todas las películas.",
+        "implica": "Aún está lejos de Brand New Day, que ronda los 2,500 millones en el mundo. Con un presupuesto reportado de 400 millones, su resultado importa para Disney. No revisé cifras de México.",
+        "puntos": [
+          {
+            "quien": "Disney",
+            "dice": "Confirmó que llegó a mil millones en seis días, igualando a Brand New Day como el segundo más rápido tras Avengers: Endgame."
+          },
+          {
+            "quien": "Cadenas de cines (AMC)",
+            "dice": "Dice que tuvo su mejor estreno de cuatro días, con más de 9 millones de asistentes."
+          },
+          {
+            "quien": "Críticos",
+            "dice": "Según SuperHeroHype, las reseñas han sido débiles y podrían afectar su recorrido."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "Mint (cita a The Hollywood Reporter)",
+          "url": "https://www.livemint.com/entertainment/dunesday-box-office-avengers-doomsday-dune-part-three-deliver-record-opening-weekend-for-us-cinemas-11798083894382.html"
+        },
+        {
+          "nombre": "BlogMickey (cita a Disney e IndieWire)",
+          "url": "https://blogmickey.com/2026/12/avengers-doomsday-passes-1-billion-at-the-box-office/"
+        },
+        {
+          "nombre": "SuperHeroHype (cita a Variety)",
+          "url": "https://www.superherohype.com/movies/720191-avengers-doomsday-spider-man-brand-new-day-box-office"
+        }
+      ]
+    },
+    {
+      "id": "cie-022",
+      "seccion": "cie",
+      "titulo": "NASA publica una imagen del cúmulo \"Árbol de Navidad\"",
+      "resumen": "Es una imagen en falso color del cúmulo NGC 2264, a unos 2,500 años luz, hecha con rayos X del telescopio Chandra. Las \"luces\" son estrellas jóvenes.",
+      "estado": "confirmado",
+      "fecha": "2026-12-24",
+      "lugar": "Washington, EE. UU. (NASA)",
+      "foto": null,
+      "trasfondo": {
+        "como": "NGC 2264 está en la constelación de Monoceros, dentro de la Vía Láctea. Sus estrellas tienen entre 1 y 5 millones de años; el Sol tiene unos 4,500 millones. El color es \"falso\": longitudes de onda que el ojo no ve se convierten en luz visible.",
+        "implica": "Es una imagen de divulgación, no un hallazgo nuevo. Sirve para ver cómo nacen y cambian de brillo las estrellas jóvenes.",
+        "puntos": [
+          {
+            "quien": "NASA",
+            "dice": "Dice que el brillo de algunas estrellas varía, pero que es \"demasiado sutil y lento\" para parecer luces intermitentes."
+          },
+          {
+            "quien": "Observatorio Chandra",
+            "dice": "Según la BBC, muchas de las estrellas del \"árbol\" solo se ven en rayos X; sus datos se convierten a color visible."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "BBC (vía El Deber)",
+          "url": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486"
+        },
+        {
+          "nombre": "Newser",
+          "url": "https://www.newser.com/story/402270/nasa-shares-christmas-tree-image-from-deep-space.html"
+        },
+        {
+          "nombre": "Tribuna",
+          "url": "https://tribuna.com.mx/ciencia-y-tecnologia/2026/12/24/luces-en-el-cosmos-asi-es-el-arbol-de-navidad-estelar-a-2-mil-500-anos-luz_739540/"
+        }
+      ],
+      "lat": 38.9,
+      "lon": -77.04
+    }
+  ]
+}

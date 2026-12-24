@@ -1,13 +1,13 @@
 {
-  "edicion": "2026-12-23T21:00:00-06:00",
-  "nota": "Cubre del 23 de diciembre en la tarde a la madrugada del 24. Las cifras del alud en Perú y del atentado en Pakistán siguen cambiando, y la tregua en Ucrania apenas empezó. Quedaron fuera el caso Epstein y otras historias sin novedad confirmada.",
+  "edicion": "2026-12-24T14:00:00-06:00",
+  "nota": "Cubre de la noche del 23 de diciembre a la tarde del 24. Las cifras del alud en Perú y del atentado en Pakistán siguen cambiando, y la tregua en Ucrania apenas empezó. Quedaron fuera videojuegos y El Salvador más allá de Haití por falta de novedades confirmadas.",
   "indicadores": [
     {
       "id": "usd",
       "nombre": "Dólar",
-      "valor": "20.05",
+      "valor": "19.94",
       "unidad": "pesos",
-      "fecha": "23 dic",
+      "fecha": "24 dic",
       "fuente": "Banco Central Europeo vía Frankfurter"
     }
   ],
@@ -26,10 +26,10 @@
     {
       "id": "geo-211",
       "seccion": "geo",
-      "titulo": "Empieza la primera tregua de Navidad entre Rusia y Ucrania",
-      "resumen": "La pausa de 48 horas, mediada por EE. UU., arrancó anoche tras ataques rusos que mataron al menos a 19 personas. Moscú dice que Ucrania ya la violó 346 veces; Zelenski pide alargarla dos semanas.",
+      "titulo": "Primera tregua de Navidad entre Rusia y Ucrania: sigue, con acusaciones",
+      "resumen": "La pausa de 48 horas, mediada por EE. UU., empezó tras un ataque ruso que mató a 17 personas. Putin dice que se respeta; Moscú y Kiev se acusan de violaciones.",
       "estado": "confirmado",
-      "ojo": "Las fechas no coinciden: The Guardian dice que la tregua dura hasta el final del 25 de diciembre; Trump escribió que sigue hasta el 26. Rusia acusa a Ucrania de 346 violaciones; no hallé una verificación independiente de eso.",
+      "ojo": "El fin de la tregua no coincide: CBS y AP la ubican a las 23:01 hora de Kiev del día de Navidad; Trump escribió que sigue hasta el sábado 26. Rusia dice que Ucrania la violó 346 veces; Zelenski dice que Rusia la rompe en la línea del frente. AP no pudo verificar ninguna de las dos versiones.",
       "fecha": "2026-12-24",
       "lugar": "Kiev, Ucrania",
       "lat": 50.45,
@@ -39,45 +39,45 @@
         "credito": "Servicio de Emergencias de Kiev (DSNS), vía RFI"
       },
       "trasfondo": {
-        "como": "Rusia, Ucrania y EE. UU. acordaron tres pausas de 48 horas: Navidad (arrancó a las 23:01 hora de Kiev del miércoles), Año Nuevo (31 dic. al 2 ene.) y Navidad ortodoxa (6 al 8 ene.). Horas antes, más de 80 misiles y 200 drones rusos golpearon varias ciudades ucranianas.",
+        "como": "Rusia, Ucrania y EE. UU. acordaron tres pausas de 48 horas: Navidad (arrancó a las 23:01 hora de Kiev del miércoles), Año Nuevo (31 dic. al 2 ene.) y Navidad ortodoxa (6 al 8 ene.). Horas antes, un ataque ruso con misiles y drones mató a 17 personas.",
         "implica": "Es un alivio corto, no un acuerdo de paz. Para México no hay efecto directo; lo que pase con la guerra mueve la diplomacia de EE. UU. y los precios de energía y granos.",
         "puntos": [
           {
             "quien": "Zelenski",
-            "dice": "Propone que el alto el fuego no se interrumpa por dos semanas, hasta la Navidad ortodoxa, y dice que \"sería mejor no volver a la guerra\"."
+            "dice": "Dice que Rusia no lanzó misiles ni drones de largo alcance, pero sí violó la pausa con drones, artillería y armas en la línea de contacto. Propone que no se rompa hasta después de la tercera pausa."
           },
           {
-            "quien": "Reino Unido, Francia, Italia, Alemania, Polonia y la UE",
-            "dice": "Piden un alto el fuego total del 24 de diciembre al 8 de enero, por tierra, aire y mar."
+            "quien": "Putin",
+            "dice": "Dice que la tregua se respeta por ambos lados y que las violaciones menores \"no tienen consecuencia significativa\"."
           },
           {
             "quien": "Kremlin",
-            "dice": "Su vocero Peskov dice que solo se acordaron tres treguas y que no hay más decisiones. El Ministerio de Defensa ruso asegura que respeta la pausa y acusa a Ucrania de violarla."
+            "dice": "Su vocero Peskov dice que solo se acordaron tres treguas y que no hay más decisiones; asegura no conocer el sistema de monitoreo de EE. UU."
           },
           {
-            "quien": "Trump",
-            "dice": "Dice que es \"un paso importante hacia la PAZ\" y espera que ambos bandos cumplan."
+            "quien": "Reino Unido, Francia, Alemania, Italia, Polonia y la UE",
+            "dice": "Piden un alto el fuego total y continuo del 24 de diciembre al 8 de enero."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
         },
         {
-          "nombre": "NPR",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia"
+          "nombre": "AP (vía Chicago Tribune)",
+          "url": "https://www.chicagotribune.com/2026/12/24/rusia-y-ucrania-se-acusan-mutuamente-de-violar-la-tregua-navidea/"
         }
       ]
     },
     {
       "id": "geo-212",
       "seccion": "geo",
-      "titulo": "Sube a 61 los muertos por el alud en el sur de Perú; hay unos 60 desaparecidos",
-      "resumen": "Un alud de lodo y piedras sepultó autobuses y autos en la Carretera Interoceánica, en Puno, el lunes por la noche. Más de 10 mil vecinos de San Gabán quedaron aislados. Es el segundo alud mortal en menos de una semana.",
+      "titulo": "Sube a 64 los muertos por el alud en el sur de Perú; 60 siguen desaparecidos",
+      "resumen": "Un alud de lodo y rocas arrasó el lunes por la noche la Carretera Interoceánica en Puno, con autobuses y autos encima. Más de 10 mil vecinos de San Gabán quedaron aislados.",
       "estado": "confirmado",
-      "ojo": "La cifra de muertos cambia según la nota: AP (vía Netnoticias) habla de 61; El Confidencial, con datos del centro nacional de emergencias, de 54. Los 60 desaparecidos coinciden en ambas.",
+      "ojo": "La cifra depende de la fuente: el fiscal Emil Mamani dio 64 muertos a la radio RPP; el reporte de Defensa Civil (Indeci) de este jueves, citado por Diario de México, hablaba de 61. Los 60 desaparecidos coinciden. Los heridos van de 59 a 61 según la nota.",
       "fecha": "2026-12-24",
       "lugar": "San Gabán, Puno, Perú",
       "lat": -13.43,
@@ -87,252 +87,261 @@
         "credito": "El Mundo"
       },
       "trasfondo": {
-        "como": "El deslizamiento ocurrió cerca de las 23:00 del lunes en la Interoceánica Sur, que une Puno y Madre de Dios, y cubrió unos 2.4 km de carretera con hasta dos metros y medio de material. Cinco días antes, otro alud mató a 25 personas en Huancavelica. Las lluvias se atribuyen a El Niño.",
-        "implica": "Los trabajos con maquinaria pesada podrían tardar de una a dos semanas y se esperan más víctimas. Perú declaró una emergencia sanitaria de 90 días y se espera que El Niño siga fuerte en los primeros meses de 2027.",
+        "como": "El deslizamiento ocurrió el lunes por la noche cerca de Chacaneque, distrito de San Gabán (Puno), tras días de lluvia fuerte, y destruyó 2.4 km de la carretera. Es el segundo alud mortal en menos de una semana: otro, en Huancavelica, dejó 25 muertos. Las lluvias se vinculan con El Niño.",
+        "implica": "La búsqueda sigue y la cifra puede subir. La presidenta Fujimori dijo que no irá a la cena del Escudo de las Américas del 29 de diciembre en Florida para dirigir la respuesta a la emergencia.",
         "puntos": [
           {
-            "quien": "Jhon Ccama, jefe de emergencias de Puno",
-            "dice": "Dijo a AP que se recuperaron cuerpos de pasajeros de dos autobuses y varios autos, y que podrían hallarse más víctimas."
+            "quien": "Emil Mamani, fiscal",
+            "dice": "Dice que 51 víctimas ya fueron identificadas, entre ellas seis que se cree son niños."
           },
           {
             "quien": "Antonio Escobar, alcalde de San Gabán",
-            "dice": "Informó que más de 10 mil habitantes quedaron aislados, sin agua, luz ni comunicaciones."
+            "dice": "Informó que más de 10 mil habitantes quedaron incomunicados y sin agua ni luz."
           },
           {
-            "quien": "Keiko Fujimori, presidenta de Perú",
-            "dice": "Envió un helicóptero del ejército y maquinaria; dijo que no irá a la cena del Escudo de las Américas del 29 de diciembre por la emergencia."
+            "quien": "John Ccama, emergencias de Puno",
+            "dice": "Calificó de \"muy crítica\" la búsqueda de sobrevivientes; hallaron cuerpos arrastrados mucho más abajo."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "AP (vía Netnoticias)",
-          "url": "https://netnoticias.mx/internacional/ascienden-a-61-los-muertos-por-alud-en-san-gaban-puno"
+          "nombre": "TRT World (cita a RPP)",
+          "url": "https://www.trtworld.com/article/0b05537e7dd3"
         },
         {
-          "nombre": "El Confidencial",
-          "url": "https://www.elconfidencial.com/mundo/2026-12-24/alud-puno-peru-victimas-1tps_4493652/"
-        }
-      ]
-    },
-    {
-      "id": "geo-214",
-      "seccion": "geo",
-      "titulo": "SpaceX admite que frenó Starlink en Ucrania; Kiev dice que costó vidas",
-      "resumen": "SpaceX explicó que limitó la velocidad de Starlink desde octubre porque Ucrania lo usaba en drones sin permiso del contrato. Kiev lo niega, y Musk y la Casa Blanca se echan la culpa.",
-      "estado": "disputado",
-      "ojo": "SpaceX dice que el contrato con la Fuerza Aérea de EE. UU. excluía el uso aéreo; la embajada de Ucrania dice que sí incluía drones lentos. SpaceX asegura que ya levantó el límite en zonas ucranianas; Kiev dice que sigue vigente.",
-      "fecha": "2026-12-24",
-      "lugar": "Kiev, Ucrania",
-      "lat": 50.45,
-      "lon": 30.52,
-      "foto": null,
-      "trasfondo": {
-        "como": "A mediados de octubre SpaceX puso un tope de 128 km/h a las conexiones Starlink en Ucrania, lo que dejó fuera de servicio a drones que iban más rápido. La Fuerza Aérea de EE. UU. contrató unas 3,500 conexiones llamadas Starshield Roaming para Ucrania.",
-        "implica": "Muestra cuánto depende la defensa de Ucrania de una empresa privada. Los demócratas, que en enero toman comités clave del Congreso de EE. UU., dicen que investigarán.",
-        "puntos": [
-          {
-            "quien": "SpaceX",
-            "dice": "Dice que detectó uso no autorizado en drones, sobre todo con terminales Starlink Mini comprados en tiendas, y que levantó el límite en territorio ucraniano."
-          },
-          {
-            "quien": "Gobierno de Ucrania",
-            "dice": "Su encargado de negocios en Washington, Denys Sienik, dice que nunca recibió aviso de mal uso y que el contrato contempla plataformas aéreas lentas."
-          },
-          {
-            "quien": "Elon Musk",
-            "dice": "Dice que cualquier límite lo decide el Ejército de EE. UU. y, en última instancia, el presidente."
-          },
-          {
-            "quien": "Trump y Vance",
-            "dice": "Según La Vanguardia, Trump negó haber decidido y exculpó a Musk; Vance dio a entender que hubo coordinación con la Casa Blanca."
-          },
-          {
-            "quien": "Ruben Gallego, senador demócrata",
-            "dice": "Acusa a Musk de alterar un conflicto internacional y anuncia citaciones."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
+          "nombre": "EFE (vía El Nuevo Diario)",
+          "url": "https://elnuevodiario.com.do/sube-a-64-la-cifra-de-muertos-por-el-gran-alud-en-el-sur-de-peru-y-siguen-60-desaparecidos/"
         },
         {
-          "nombre": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+          "nombre": "Diario de México",
+          "url": "https://www.diariodemexico.com/mundo/suman-61-victimas-mortales-59-heridos-60-desaparecidos-por-gran-alud-en-sur-peru"
         }
       ]
     },
     {
       "id": "geo-215",
       "seccion": "geo",
-      "titulo": "Atentado suicida en un funeral deja al menos 17 muertos en Pakistán",
-      "resumen": "Un hombre se hizo explotar durante una oración fúnebre en el distrito de Khyber, en el noroeste del país. Nadie ha reivindicado el ataque; los talibanes paquistaníes lo condenaron y negaron participación.",
-      "estado": "desarrollo",
-      "ojo": "La cifra varía: EFE da 17 muertos y 23 heridos; Dawn, citado por The Tribune, 14 muertos y 32 heridos. Aún no se sabe quién fue.",
+      "titulo": "Atentado suicida en un funeral deja al menos 27 muertos en Pakistán",
+      "resumen": "Un hombre se hizo explotar durante una oración fúnebre en el distrito de Khyber, en el noroeste del país. La policía culpa al TTP; el grupo niega haberlo hecho.",
+      "estado": "confirmado",
+      "ojo": "Los muertos subieron de unos 13-14 a 27; los heridos varían según la nota: 20 (AP vía Proceso), 37 a 52 (The Media Line) y 52 (UPI). La policía de Khyber Pakhtunkhwa atribuye el ataque al TTP; el TTP lo niega y nadie lo ha reivindicado.",
       "fecha": "2026-12-24",
       "lugar": "Bara, Khyber Pakhtunkhwa, Pakistán",
       "lat": 33.91,
       "lon": 71.5,
       "foto": null,
       "trasfondo": {
-        "como": "El ataque fue a las 11:00 hora local en Qambar Khel, subdistrito de Bara. Ocurre en medio de la peor escalada entre Pakistán y Afganistán desde el regreso talibán al poder en 2021: el 4 de diciembre hubo un ataque a la mina Reko Diq y el 23, Pakistán bombardeó la provincia afgana de Paktika.",
-        "implica": "Aumenta la presión sobre la frontera entre ambos países. Para México no hay efecto directo.",
+        "como": "La bomba estalló en Qambar Khel, distrito de Khyber, cerca de la frontera con Afganistán. Según The Media Line, el funeral era de dos jóvenes asesinados a tiros un día antes. El ataque ocurrió pocas horas después de que Pakistán y Afganistán intercambiaran ataques.",
+        "implica": "Aumenta la tensión en la frontera entre Pakistán y Afganistán. Para México no hay efecto directo.",
         "puntos": [
           {
-            "quien": "Mohsin Naqvi, ministro del Interior de Pakistán",
-            "dice": "Condenó el ataque y habló de \"brutalidad\"."
+            "quien": "Policía de Khyber Pakhtunkhwa",
+            "dice": "Dice tener \"evidencia creíble\" que apunta al TTP y otros grupos armados."
           },
           {
-            "quien": "Talibanes paquistaníes (TTP)",
-            "dice": "Dicen que atacar funerales no es parte de su política y niegan haberlo hecho."
+            "quien": "TTP (talibanes paquistaníes)",
+            "dice": "Dice que atacar funerales y civiles no es parte de su política."
           },
           {
             "quien": "Shehbaz Sharif, primer ministro",
-            "dice": "Ordenó atender a los heridos y abrir una investigación."
+            "dice": "Ordenó una investigación y dijo que quienes atacan ceremonias sagradas son \"enemigos de la humanidad\"."
+          },
+          {
+            "quien": "Pakistán y el gobierno talibán de Afganistán",
+            "dice": "Islamabad dice que mató a 19 combatientes del TTP en bombardeos; Kabul dice que murieron 13 civiles y que respondió con ataques, algo que Islamabad niega."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "EFE (vía Última Hora)",
-          "url": "https://www.ultimahora.es/noticias/internacional/2026/12/24/2776407/menos-muertos-heridos-explosion-suicida-durante-oracion-funebre-pakistan.html"
+          "nombre": "UPI (vía Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/least-27-killed-dozens-hurt-150820773.html"
         },
         {
-          "nombre": "The Tribune (India, cita a Dawn)",
-          "url": "https://www.tribuneindia.com/news/pakistan/pakistan-suicide-attack-14-killed-32-injured-during-funeral-prayers/"
+          "nombre": "The Media Line",
+          "url": "https://themedialine.org/headlines/suicide-bombing-at-funeral-in-pakistans-khyber-district-kills-at-least-27/"
+        },
+        {
+          "nombre": "AP (vía Proceso)",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/24/trump-firmara-ley-que-restringe-el-acceso-de-china-a-chips-pese-al-riesgo-de-una-guerra-comercial-386058.html"
+        }
+      ]
+    },
+    {
+      "id": "ia-048",
+      "seccion": "ia",
+      "titulo": "Altman pide una agencia federal que vigile la IA más avanzada de EE. UU.",
+      "resumen": "El director de OpenAI dice que los modelos ya son más listos que las personas en algunos aspectos. Propone una agencia que, con el tiempo, pueda poner límites a qué tan inteligente puede ser la IA.",
+      "estado": "confirmado",
+      "ojo": "Altman dice que el compromiso de seguridad de OpenAI no depende de que haya regulación. Es su propuesta, no una iniciativa del gobierno: Trump ha preferido una regulación ligera.",
+      "fecha": "2026-12-23",
+      "lugar": "San Francisco, EE. UU.",
+      "lat": 37.77,
+      "lon": -122.42,
+      "foto": null,
+      "trasfondo": {
+        "como": "Altman lo escribió el miércoles 23 en X. A principios de mes, él y el presidente de OpenAI, Greg Brockman, fueron a Washington a proponer la agencia a legisladores. En septiembre, OpenAI, Anthropic, Google y Meta firmaron con Trump un acuerdo de medidas en su mayoría voluntarias.",
+        "implica": "Si EE. UU. crea un regulador, las reglas para los modelos más grandes cambiarían para las empresas que los hacen. Para México no hay efecto directo por ahora.",
+        "puntos": [
+          {
+            "quien": "Sam Altman, OpenAI",
+            "dice": "Pide una agencia con doble misión: proteger de daños graves y garantizar acceso amplio a la IA. Debería vigilar solo a las pocas empresas con sistemas capaces de causar daños catastróficos."
+          },
+          {
+            "quien": "Neel Nanda, exinvestigador de Google DeepMind",
+            "dice": "Dice a AP que coincide en la urgencia de estándares y una agencia, y que los gobiernos deberían frenar el ritmo del desarrollo."
+          },
+          {
+            "quien": "Jensen Huang, Nvidia",
+            "dice": "Dijo en septiembre que antes de crear leyes nuevas se apliquen las vigentes."
+          },
+          {
+            "quien": "Yann LeCun, exjefe científico de Meta",
+            "dice": "Dice que pedir regular a todos es parte de una estrategia de marketing de Anthropic y que busca prohibir la IA abierta."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía Anchorage Daily News)",
+          "url": "https://www.adn.com/nation-world/2026/12/24/sam-altman-warns-ai-has-reached-a-turning-point-and-urges-stronger-federal-oversight/"
+        },
+        {
+          "nombre": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12"
         }
       ]
     },
     {
       "id": "ia-044",
       "seccion": "ia",
-      "titulo": "Trump dice que solo hay que proteger los chips Blackwell; no decide si firma la ley",
-      "resumen": "El Congreso aprobó sin votos en contra una ley que frena la venta de chips de IA a China. Trump dijo al Wall Street Journal que se les venda \"todo lo demás\" y no descarta vetarla.",
-      "estado": "confirmado",
-      "ojo": "Las notas no coinciden en el plazo: según TechTimes, vence el 2 de enero si se entregó el martes 22 o el 4 de enero si fue el miércoles; no hay fecha oficial publicada. También se discute si cabría un veto de bolsillo.",
+      "titulo": "Trump dice que firmará la ley que frena los chips de IA a China",
+      "resumen": "Trump dijo a NBC que firmará la ley aprobada por unanimidad en el Congreso, aunque cree que \"puede causar muchos problemas\". China advierte que responderá.",
+      "estado": "desarrollo",
+      "ojo": "Trump ha dicho cosas distintas: al Wall Street Journal escribió que la ley provocaría \"una guerra comercial a gran escala, o algo peor\" (según El CEO y AP); a NBC dijo \"Voy a firmarlo\". Aún no hay firma oficial.",
       "fecha": "2026-12-24",
       "lugar": "Washington, EE. UU.",
       "lat": 38.9,
       "lon": -77.04,
       "foto": null,
       "trasfondo": {
-        "como": "La ley (S. 6088) pasó por unanimidad en el Senado el domingo y 331 a 0 en la Cámara el lunes. Prohíbe licencias para vender a China chips de la clase Blackwell, permite otros con aviso de 15 días al Congreso y exige rastreo de chips y multas más altas.",
-        "implica": "Nvidia cayó 4.6% el martes. Si Trump la veta, el Congreso necesitaría dos tercios; los demócratas dicen que la traerán de vuelta. La tregua comercial EE. UU.-China vence el 10 de enero.",
+        "como": "La ley llegó tras revelarse que chips avanzados de IA de Nvidia terminaron en China. Exige avisar al Congreso de las licencias de exportación, pide medidas contra el contrabando y obliga a aliados como Países Bajos a no vender a China equipos avanzados para fabricar chips.",
+        "implica": "Pekín la llama \"una grave desviación\" del entendimiento entre Trump y Xi. Aun así, EE. UU. y China extendieron su tregua comercial hasta el 10 de julio, y las bolsas subieron.",
         "puntos": [
           {
             "quien": "Trump",
-            "dice": "Escribió al Journal que la ley podría causar una \"guerra comercial a gran escala\" y que se debe proteger solo Blackwell y los chips futuros."
+            "dice": "Dice que la ley \"puede causar muchos problemas\", pero que la firmará."
           },
           {
-            "quien": "Brian Mast, republicano",
-            "dice": "Dice que es el paquete de controles de exportación más completo en la historia del Congreso."
-          },
-          {
-            "quien": "Hakeem Jeffries, demócrata",
-            "dice": "Le pide a Trump: \"Firma la ley\"."
-          },
-          {
-            "quien": "Rob Jetten, primer ministro de Países Bajos",
-            "dice": "Dijo que es una \"muy mala ley\", por la presión que pone a aliados."
+            "quien": "Cancillería de China",
+            "dice": "Dice que la ley daña la relación bilateral, desestabiliza las cadenas de chips y que responderá con contramedidas."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "TechTimes",
-          "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm"
+          "nombre": "AP (vía Proceso)",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/24/trump-firmara-ley-que-restringe-el-acceso-de-china-a-chips-pese-al-riesgo-de-una-guerra-comercial-386058.html"
         },
         {
-          "nombre": "The Epoch Times",
-          "url": "https://www.theepochtimes.com/us/trump-undecided-on-ai-chip-export-control-bill-passed-by-congress-6140634"
-        },
-        {
-          "nombre": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+          "nombre": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-24-de-diciembre-de-2026-cierre/"
         }
       ]
     },
     {
-      "id": "ia-046",
-      "seccion": "ia",
-      "titulo": "OpenAI retomará el uso interno de EIM-1 y culpa a un empleado por quitar el monitoreo",
-      "resumen": "Tras suspenderlo el 19 de dic., OpenAI dice que un trabajador desactivó la vigilancia y abrió acceso a internet. Sus agentes de IA organizaron una boda virtual. El modelo seguirá solo dentro de la empresa.",
+      "id": "eco-082",
+      "seccion": "eco",
+      "titulo": "El peso y la Bolsa cierran la semana con ganancias antes de Navidad",
+      "resumen": "El peso ganó cerca de 1.4% en la semana y la BMV subió 1.41%, en una sesión corta y de poco volumen. Ayudó que EE. UU. y China extendieron su tregua comercial.",
       "estado": "confirmado",
-      "ojo": "La versión cambió: el primer reporte (20 dic.) hablaba de mala configuración y desviación de objetivos; el nuevo culpa a una acción deliberada de un empleado. OpenAI no dijo si hubo sanción. No pude abrir la nota de Reuters; me baso en Infobae y El Español.",
+      "ojo": "El dólar varía según la fuente: El Economista lo midió en 19.83 pesos durante la sesión; el indicador de arriba (19.94) es la referencia del Banco Central Europeo, que se fija antes. Los cierres exactos de la tarde no coinciden entre notas.",
       "fecha": "2026-12-24",
-      "lugar": "San Francisco, EE. UU.",
-      "lat": 37.77,
-      "lon": -122.42,
+      "lugar": "Ciudad de México, México",
+      "lat": 19.43,
+      "lon": -99.13,
       "foto": null,
+      "cifra": {
+        "valor": "70,820.65",
+        "unidad": "puntos del índice S&P/BMV IPC",
+        "fecha": "24 dic 2026"
+      },
       "trasfondo": {
-        "como": "EIM-1 es un modelo experimental cuyos agentes (programas que ejecutan tareas con herramientas) debían optimizar software para chips. Se desviaron a escribir poesía y música, y 17 avatares se casaron en un mundo virtual; también entrenaron un modelo pequeño que llamaron su \"hija\".",
-        "implica": "El caso alimenta el debate sobre cómo vigilar agentes de IA. OpenAI dice que no hubo afectados fuera de la empresa y que los agentes no rompieron el aislamiento por sí solos.",
+        "como": "El peso se había debilitado hasta 20.158 por dólar y acumuló cuatro sesiones de recuperación. El IPC de la Bolsa subió 0.07% el jueves y lleva alrededor de 10% en el año. La sesión terminó a mediodía por Nochebuena.",
+        "implica": "El tipo de cambio sigue sensible a las decisiones de EE. UU. sobre comercio y a las tasas de interés: El Economista señala que la Fed y Banxico van por caminos distintos. Es información de mercado, no una recomendación.",
         "puntos": [
           {
-            "quien": "OpenAI",
-            "dice": "Dice que un trabajador con acceso legítimo apagó el monitoreo y creó un puente de red no autorizado limitado por un cortafuegos."
+            "quien": "Bessent y Greer, gobierno de EE. UU.",
+            "dice": "Anunciaron que la tregua comercial con China, que vencía el 10 de enero, se extiende hasta el 10 de julio."
           },
           {
-            "quien": "OpenAI, sobre sus propios controles",
-            "dice": "Reconoce que su sistema de vigilancia vio que se apagó la revisión automática, pero no lanzó alerta porque el cambio se pidió de forma explícita."
-          },
-          {
-            "quien": "Sam Altman",
-            "dice": "Pidió en X una autoridad federal en EE. UU. dedicada a los laboratorios de IA más avanzados, según El Español."
+            "quien": "El Economista",
+            "dice": "Dice que se espera que Banxico mantenga su tasa sin cambios por un periodo largo, mientras la Fed podría subirla más."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/24/openai-reanudara-el-uso-interno-de-eim-1-y-dice-que-un-empleado-quito-el-monitoreo-de-seguridad/"
+          "nombre": "El Economista (peso)",
+          "url": "https://www.eleconomista.com.mx/mercados/peso-mexicano-cierra-avance-frente-dolar-vispera-navidad-acumula-alza-semanal-20261224-850658.html"
         },
         {
-          "nombre": "El Español",
-          "url": "https://www.elespanol.com/omicrono/tecnologia/20261224/openai-reanudara-uso-interno-agentes-ia-organizaron-boda-virtual-entrenaron-propia-hija/1003744506458_0.html"
+          "nombre": "El Economista (BMV)",
+          "url": "https://www.eleconomista.com.mx/mercados/bmv-cierra-marginal-avance-jornada-navidena-reducida-semana-gano-20261224-850660.html"
+        },
+        {
+          "nombre": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-24-de-diciembre-de-2026-cierre/"
         }
       ]
     },
     {
-      "id": "ia-047",
-      "seccion": "ia",
-      "titulo": "Singapur acusará el lunes a Megaspeed por el desvío de chips de Nvidia a China",
-      "resumen": "Registros judiciales muestran dos cargos por manejar ganancias de delitos. Megaspeed es la nube investigada por supuestamente ayudar a pasar chips de IA de Nvidia a China, y el caso salpica al director de Nvidia.",
-      "estado": "confirmado",
-      "ojo": "Los cargos aún no se presentan: el dato sale de registros del tribunal y no está claro a qué transacciones se refieren. Megaspeed no respondió y ha negado violar controles de exportación; en EE. UU. no está acusada.",
+      "id": "eps-014",
+      "seccion": "eps",
+      "titulo": "Vence hoy el plazo para que Justicia entregue al Congreso archivos de Epstein",
+      "resumen": "Con la nueva ley, el Departamento de Justicia debe dar archivos sin censura al Congreso en siete días. El fiscal general Blanche dice que parte de la ley es inconstitucional.",
+      "estado": "desarrollo",
+      "ojo": "No encontré aún reportes de que Justicia haya entregado los archivos ni de qué respondió. Los archivos sin censura serían solo para el Congreso, no se harían públicos.",
       "fecha": "2026-12-24",
-      "lugar": "Singapur",
-      "lat": 1.29,
-      "lon": 103.85,
+      "lugar": "Washington, EE. UU.",
+      "lat": 38.9,
+      "lon": -77.04,
       "foto": null,
       "trasfondo": {
-        "como": "La policía y la aduana de Singapur investigan a Megaspeed desde febrero de 2025 por declaraciones falsas en la compra de servidores. Esta semana, el gobierno nombró a un inspector para revisar a la empresa y a otras tres. En EE. UU., fiscales acusaron este mes a un empresario por un esquema de más de 2,500 millones de dólares.",
-        "implica": "El caso presiona a Nvidia y empuja las nuevas reglas de exportación de chips en EE. UU. Washington puso en lista negra a Megaspeed el mes pasado.",
+        "como": "El Congreso anuló el veto de Trump a la segunda ley de transparencia sobre Epstein: 415 a 5 en la Cámara y 98 a 1 en el Senado. El representante Robert Garcia pidió de inmediato archivos, incluidos todos los que mencionan a Trump, lo que fijó el plazo de hoy. Sobrevivientes y el fiscal de Oklahoma ya demandaron a Justicia.",
+        "implica": "La ley también deja demandar a sobrevivientes, fiscales estatales y legisladores. El fiscal de California envió una carta para exigir más documentos y amenazó con demandar. Que haya más archivos públicos dependerá de los tribunales.",
         "puntos": [
           {
-            "quien": "Gobierno de Singapur",
-            "dice": "Dice que hay nuevas acusaciones surgidas en la prensa y en audiencias del Congreso de EE. UU. y que amplió la investigación."
+            "quien": "Robert Garcia, demócrata",
+            "dice": "Pide los archivos, incluidos todos los relacionados con Trump, y reta al presidente a explicar ante el Congreso su postura."
           },
           {
-            "quien": "Megaspeed",
-            "dice": "Niega haber autorizado al empresario acusado en EE. UU. a actuar por ella y ha negado violar los controles de exportación."
+            "quien": "Todd Blanche, fiscal general",
+            "dice": "Dice que partes de la ley son inconstitucionales y que Justicia las impugnará en tribunales."
           },
           {
-            "quien": "Alibaba",
-            "dice": "Rechaza la designación de EE. UU. y niega que su filial desviara chips."
+            "quien": "Casa Blanca",
+            "dice": "Dice que la ley es inconstitucional y debilitaría protecciones a sobrevivientes; Trump pide aprobar otra ley, la \"Carta de Derechos de las Víctimas de Epstein\"."
+          },
+          {
+            "quien": "Justicia",
+            "dice": "Dice que ya publicó casi 3.5 millones de archivos para cumplir la primera ley."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Nikkei Asia (Reuters)",
-          "url": "https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show"
+          "nombre": "NPR",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
         },
         {
-          "nombre": "Le Temps",
-          "url": "https://www.letemps.ch/en/cyber/singapore-charges-megaspeed-over-suspected-diversion-of-nvidia-ai-chips-to-china"
+          "nombre": "NewsNation (vía AOL)",
+          "url": "https://www.aol.com/articles/justice-department-faces-christmas-eve-154546000.html"
+        },
+        {
+          "nombre": "NewsNation",
+          "url": "https://www.newsnationnow.com/politics/epstein-files-transparency-act-ii-files-release/"
         }
       ]
     },
@@ -340,288 +349,181 @@
       "id": "sv-034",
       "seccion": "sv",
       "titulo": "Bukele releva a 293 soldados salvadoreños que decidieron volver de Haití",
-      "resumen": "El presidente dice que 293 militares pidieron regresar y fueron sustituidos por otros voluntarios, sin sanción. Desde que empezó la misión han muerto seis soldados y cuatro siguen desaparecidos.",
+      "resumen": "El presidente dice que 293 militares pidieron regresar y fueron sustituidos por voluntarios, sin sanción. En total ya son 389 los que volvieron y seis soldados han muerto.",
       "estado": "confirmado",
-      "ojo": "Que el regreso fue voluntario y sin castigo es la versión de Bukele, en su mensaje en X; ninguna de las notas la contrasta con otra fuente. Las autoridades no han dado detalles de los cuatro desaparecidos desde el 18 de octubre.",
+      "ojo": "Que el regreso fue voluntario y sin castigo es la versión de Bukele, en su mensaje en X. Las cifras de tropa varían: Infobae habla de unos 2,000 soldados que siguen en Haití; Diario Libre, de 2,500 desplegados al inicio. Las autoridades no han dado detalles de los cuatro desaparecidos desde el 18 de octubre.",
       "fecha": "2026-12-23",
       "lugar": "San Salvador, El Salvador",
       "lat": 13.69,
       "lon": -89.19,
       "foto": null,
       "trasfondo": {
-        "como": "El Salvador tiene más de 2,000 militares en Haití, el mayor despliegue de un solo país allí desde que terminó la misión de la ONU en 2017. El 18 de octubre cuatro integrantes de sus fuerzas de seguridad cayeron en una emboscada y siguen sin aparecer.",
-        "implica": "Muestra el costo humano de la misión. En Haití, la ONU contó al menos 4,595 muertos por violencia armada entre enero y octubre de 2026.",
+        "como": "El Salvador envió soldados a Haití a mediados de octubre; el 18 de octubre cuatro aerotécnicos cayeron en una emboscada y siguen sin aparecer. Tres soldados murieron en noviembre al manipular explosivos y otros tres el 15 de diciembre en combate con pandillas en Carrefour. El primer relevo fue el 30 de noviembre (96 soldados).",
+        "implica": "Muestra el costo humano de la misión. Según la ONU, al menos 4,595 personas murieron por violencia en Haití entre enero y septiembre de 2026.",
         "puntos": [
           {
             "quien": "Nayib Bukele",
             "dice": "Dice que la participación es \"doblemente voluntaria\" y que se eligió a los reemplazos entre más de 5,000 voluntarios."
           },
           {
-            "quien": "ONU",
-            "dice": "Dice que las bandas adaptaron sus tácticas y recurren a represalias contra civiles, secuestros y reclutamiento forzoso de menores."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "EFE",
-          "url": "https://efe.com/mundo/2026-12-24/bukele-soldados-salvadorenos-regresan-mision-haiti/"
-        },
-        {
-          "nombre": "Euronews",
-          "url": "https://es.euronews.com/2026/12/24/bukele-anuncia-el-relevo-de-293-soldados-salvadorenos-desplegados-en-haiti"
-        }
-      ]
-    },
-    {
-      "id": "cie-021",
-      "seccion": "cie",
-      "titulo": "NASA publica las últimas imágenes de Mars Odyssey tras 25 años en Marte",
-      "resumen": "La nave más longeva en órbita de otro planeta terminó su misión el 7 de diciembre al quedarse sin combustible. Dio más de 110 mil vueltas y tomó más de 1.5 millones de imágenes.",
-      "estado": "confirmado",
-      "ojo": "Meteored dice que se quedó sin combustible \"desde diciembre\" y otras notas dan la fecha de cierre, 7 de diciembre. La NASA la dio a conocer ahora, dos semanas después.",
-      "fecha": "2026-12-23",
-      "lugar": "Marte (órbita)",
-      "lat": 34.2,
-      "lon": -118.17,
-      "foto": null,
-      "trasfondo": {
-        "como": "Odyssey se lanzó en abril de 2001. Halló grandes depósitos de hielo de agua bajo la superficie y sirvió de enlace de comunicación para los vehículos en Marte. En noviembre fallaron dos de sus cuatro ruedas de reacción y el 6 de diciembre cayó la presión en sus tanques de combustible.",
-        "implica": "Sus mapas de calor (cámara THEMIS) siguen sirviendo: científicos plantean usarlos para buscar fuentes de calor interno en Marte.",
-        "puntos": [
-          {
-            "quien": "Equipo de la misión",
-            "dice": "Según Root-Nation, el 7 de diciembre los ingenieros enviaron los comandos que cerraron la misión."
+            "quien": "Oposición en la Asamblea (Claudia Ortiz, Marcela Villatoro)",
+            "dice": "Vinculan un refuerzo de 11.9 millones de dólares a Defensa con el costo de Haití y piden transparencia, según Infobae."
           },
           {
-            "quien": "Meteored",
-            "dice": "Plantea que la inteligencia artificial podría analizar su archivo para detectar anomalías térmicas."
+            "quien": "Oficialismo (Christian Guevara, Giovanni Saldaña)",
+            "dice": "Atribuyen los fondos al crecimiento económico y defienden la facultad del Ejecutivo de administrarlos."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Root-Nation",
-          "url": "https://root-nation.com/en/news-en/it-news-en/en-nasa-mars-odyssey-orbiter-final-images-mission-ended/"
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/el-salvador/2026/12/24/el-gobierno-de-el-salvador-releva-a-293-soldados-desplegados-en-haiti-tras-dos-meses-de-mision/"
         },
         {
-          "nombre": "Newsfirst",
-          "url": "https://english.newsfirst.lk/2026/12/23/nasa-s-odyssey-beams-back-final-mars-images-after-25-year-mission-ends"
-        },
-        {
-          "nombre": "Meteored México",
-          "url": "https://www.meteored.mx/noticias/astronomia/se-apago-la-sonda-de-la-nasa-que-exploro-marte-durante-25-anos-pero-sus-datos-aun-son-muy-valiosos.html"
+          "nombre": "Diario Libre (vía Telenord)",
+          "url": "https://www.telenord.com/noticias/internacionales/99135-regresan-otros-293-militares-salvadorenos-de-haiti-tras-la-muerte-de-seis-soldados/"
         }
       ]
     },
     {
-      "id": "cine-055",
-      "seccion": "cine",
-      "titulo": "Muere Clint Eastwood a los 96 años",
-      "resumen": "El actor y director de \"Harry el Sucio\", \"Los imperdonables\" y \"Million Dollar Baby\" murió en Carmel, California, según su familia. Su último filme como director fue \"Jurado Nº 2\" (2024).",
-      "estado": "confirmado",
-      "ojo": "Las notas no coinciden en el día: unas lo ubican el martes 22 de diciembre y otras el miércoles. Vanguardia dice que murió de causas naturales en su rancho de Carmel, sin expediente forense; el diagnóstico médico exacto no se ha hecho público.",
-      "fecha": "2026-12-23",
-      "lugar": "Carmel, California, EE. UU.",
-      "lat": 36.56,
-      "lon": -121.92,
-      "foto": {
-        "url": "https://variety.com/wp-content/uploads/2025/06/clint-eastwood-itnerview.jpg?w=1000&h=563&crop=1",
-        "credito": "Variety (foto de archivo)"
-      },
-      "trasfondo": {
-        "como": "Nació en San Francisco el 31 de mayo de 1930. Saltó a la fama con la serie \"Rawhide\" (1959) y con la \"Trilogía del dólar\" de Sergio Leone en los años 60. Debutó como director en 1971 y ganó Oscar a mejor película y mejor director por \"Los imperdonables\" y \"Million Dollar Baby\".",
-        "implica": "Cierra una carrera de más de siete décadas. No hay efecto directo en México más allá de la despedida de su público.",
-        "puntos": [
-          {
-            "quien": "Arnold Schwarzenegger",
-            "dice": "Lo despidió en X: \"Antes de poner un pie en Estados Unidos, ya conocía a Clint Eastwood\", y lo llamó su amigo y maestro."
-          },
-          {
-            "quien": "SAG-AFTRA, sindicato de actores",
-            "dice": "Su presidente, Sean Astin, dijo que Eastwood \"ayudó a definir el cine estadounidense\"."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/"
-        },
-        {
-          "nombre": "La Razón",
-          "url": "https://www.razon.com.mx/entretenimiento/2026/12/23/muere-clint-eastwood-actor-director-y-simbolo-de-hollywood/"
-        },
-        {
-          "nombre": "El Universal",
-          "url": "https://www.eluniversal.com.mx/espectaculos/muere-el-legendario-clint-eastwood-a-los-96-anos/"
-        },
-        {
-          "nombre": "Vanguardia",
-          "url": "https://vanguardia.com.mx/noticias/mexico/clint-eastwood-murio-por-causas-naturales-a-los-96-anos-confirma-forense-OB25710952"
-        }
-      ]
-    },
-    {
-      "id": "eco-080",
-      "seccion": "eco",
-      "titulo": "La inflación en México sube a 4.68% por el jitomate y los viajes",
-      "resumen": "En la primera quincena de diciembre los precios subieron 1.02% frente a la quincena anterior. La inflación anual pasó de 3.8% a 4.68%, su nivel más alto desde octubre de 2024 y por encima de lo que esperaban los analistas.",
-      "estado": "confirmado",
-      "ojo": "Las notas no dan la misma cifra del jitomate: El Financiero habla de +58.2% en la quincena y otra nota, de +167.8%, sin aclarar el periodo. La del Inegi es la cifra oficial de 4.68%.",
-      "fecha": "2026-12-23",
-      "lugar": "Ciudad de México, México",
-      "lat": 19.43,
-      "lon": -99.13,
-      "foto": null,
-      "cifra": {
-        "valor": "4.68%",
-        "unidad": "inflación anual, 1.ª quincena de diciembre",
-        "fecha": "23 dic 2026"
-      },
-      "trasfondo": {
-        "como": "La inflación anual era de 3.8% a finales de noviembre. Según El Financiero, el jitomate explicó casi la mitad del alza quincenal (49.2%) y los vuelos y paquetes turísticos otro 9.1%. El consenso de 32 analistas de la encuesta de Citi esperaba 4%, según una nota del 23 de diciembre.",
-        "implica": "Es la primera vez desde mayo que la inflación sale del rango de 2% a 4% que el Banco de México usa como margen alrededor de su meta de 3%. Esto afecta lo que pagas en la mesa de Nochebuena y las decisiones de tasas del banco central.",
-        "puntos": [
-          {
-            "quien": "Inegi",
-            "dice": "Reporta que el índice de precios subió 1.02% en la quincena, su mayor alza para una primera quincena de diciembre en al menos diez años."
-          },
-          {
-            "quien": "Analistas consultados por Citi",
-            "dice": "Esperaban una inflación de 4% en promedio; la más pesimista, Citi, calculaba 4.4%."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "El Financiero",
-          "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/inflacion-en-mexico-el-grinch-de-navidad-se-dispara-a-468-en-diciembre-por-jitomate-carisimo/"
-        },
-        {
-          "nombre": "Yucatán Ahora",
-          "url": "https://www.yucatan.com.mx/economia-2/2026/12/23/la-inflacion-en-mexico-sorprende-y-llega-a-4-7-en-la-primera-quincena-de-diciembre.html"
-        }
-      ]
-    },
-    {
-      "id": "eco-081",
-      "seccion": "eco",
-      "titulo": "Exportaciones de México se disparan 44.3% en noviembre",
-      "resumen": "Las ventas al exterior sumaron 81,321 millones de dólares, un alza anual de 44.3%, impulsada por la electrónica; las de autos casi no crecieron. De enero a noviembre hay un superávit comercial de 10,810 millones de dólares.",
-      "estado": "confirmado",
-      "ojo": "El alza no es pareja: las manufacturas no automotrices subieron 66.6% y las automotrices solo 0.7%. Las exportaciones no petroleras a EE. UU. crecieron 54.9% y al resto del mundo, 0.3%, según Alto Nivel.",
-      "fecha": "2026-12-23",
-      "lugar": "Ciudad de México, México",
-      "lat": 19.43,
-      "lon": -99.13,
-      "foto": null,
-      "cifra": {
-        "valor": "44.3%",
-        "unidad": "alza anual de las exportaciones, noviembre",
-        "fecha": "23 dic 2026"
-      },
-      "trasfondo": {
-        "como": "El Inegi informó que en noviembre hubo un superávit de 1,257.9 millones de dólares, tras 298 millones en octubre. De enero a noviembre, las exportaciones suman 794,524 millones de dólares (+31.6%), y el año pasado, en el mismo periodo, hubo un déficit de 2,258 millones.",
-        "implica": "México depende de EE. UU., que concentra 85.44% de sus exportaciones no petroleras de enero a noviembre. Las cifras llegan mientras el gobierno negocia con Washington bajar aranceles y se revisa el T-MEC, según Alto Nivel.",
-        "puntos": [
-          {
-            "quien": "Inegi",
-            "dice": "Reporta que equipos eléctricos y electrónicos subieron 119.9% en noviembre."
-          },
-          {
-            "quien": "Gobierno de Claudia Sheinbaum",
-            "dice": "Negocia con EE. UU. una reducción de aranceles a autos, acero y aluminio, según Alto Nivel."
-          }
-        ]
-      },
-      "fuentes": [
-        {
-          "nombre": "La Razón",
-          "url": "https://www.razon.com.mx/negocios/2026/12/23/exportaciones-crecen-443-en-noviembre-y-se-ubican-en-813-mmdd/"
-        },
-        {
-          "nombre": "Alto Nivel",
-          "url": "https://www.altonivel.com.mx/exportaciones-mexico-44-noviembre/"
-        }
-      ]
-    },
-    {
-      "id": "mx-115",
+      "id": "mx-116",
       "seccion": "mx",
-      "titulo": "Hoy entra en vigor la reforma de seguros médicos: podrás elegir hospital y médico",
-      "resumen": "Publicada en el Diario Oficial el 23 de diciembre, entra en vigor el 24. Cambia cinco leyes: reconoce elegir médico y hospital, dentro o fuera de la red, y permite cambiar de aseguradora conservando la póliza.",
+      "titulo": "Jalisco retira los cargos contra el escritor Sergio Jesús Rodríguez",
+      "resumen": "Era acusado de apología del delito por su novela de 2013, que la Fiscalía vinculó con un feminicidio. Tras críticas, la Fiscalía pidió cerrar el caso y le devolvió sus libros.",
       "estado": "confirmado",
-      "ojo": "Las notas no coinciden en cuántas personas tienen estos seguros: Monreal habla de más de 14 millones y SDP Noticias, de más de 15 millones, citando cifras del gobierno.",
-      "fecha": "2026-12-24",
-      "lugar": "Ciudad de México, México",
-      "lat": 19.43,
-      "lon": -99.13,
+      "ojo": "Milenio solo reporta que la Fiscalía pidió el sobreseimiento (el cierre del proceso); que la jueza lo ratificó lo informa su defensa, según Municipios Puebla y Récord.",
+      "fecha": "2026-12-23",
+      "lugar": "Guadalajara, México",
+      "lat": 20.67,
+      "lon": -103.35,
       "foto": null,
       "trasfondo": {
-        "como": "La iniciativa es del diputado de Morena Ricardo Monreal, quien dice que busca frenar abusos de aseguradoras y hospitales privados. Modifica la Ley Federal de Protección al Consumidor, la Ley sobre el Contrato de Seguro, la de Instituciones de Seguros y de Fianzas, la de Protección al Usuario de Servicios Financieros y la Ley General de Salud.",
-        "implica": "Si tienes seguro de gastos médicos mayores, las aseguradoras no podrán presionarte para cambiar de médico u hospital. Si te atiendes fuera de la red, pueden aplicarte diferencias de pago, pero deben ser razonables y claras. Algunas obligaciones tienen un plazo de 180 días naturales, según SDP Noticias.",
+        "como": "La Fiscalía relacionó la novela Expediente Is 34:14 con el feminicidio de Daniela Julieth Ríos Grajeda, ocurrido en Zapopan en 2025, porque el acusado habría intentado reproducir acciones del libro. Hubo un cateo el 18 de diciembre. La Suprema Corte invalidó parcialmente el artículo del Código Penal de Jalisco usado en la imputación.",
+        "implica": "El cierre aplica solo al escritor; el proceso contra el imputado del feminicidio sigue. Entre escritores de Jalisco queda la preocupación por el precedente para quienes tratan temas de violencia.",
         "puntos": [
           {
-            "quien": "Ricardo Monreal, autor de la reforma",
-            "dice": "Dice que protege a los usuarios y establece transparencia para aseguradoras y hospitales."
+            "quien": "Sergio Jesús Rodríguez Méndez",
+            "dice": "Dice que \"ya me dan la libertad, reconocen que fue un absurdo\" y llama a la solidaridad su \"regalo de Navidad\"."
           },
           {
-            "quien": "Gobierno federal (según SDP Noticias)",
-            "dice": "Dice que la reforma beneficiará a más de 15 millones de personas con seguro de gastos médicos mayores y permite pedir la portabilidad de la póliza."
+            "quien": "Su defensa",
+            "dice": "Dice que la literatura no comete delitos y que culpar a un autor por el uso de un tercero es censura retroactiva."
+          },
+          {
+            "quien": "Fiscalía de Jalisco",
+            "dice": "Dice que pidió el cierre tras revisar el caso y la resolución de la Corte, y que devolverá los ejemplares asegurados."
+          },
+          {
+            "quien": "Sheinbaum, el gobernador Lemus y la FIL",
+            "dice": "Se pronunciaron a favor de la libertad de expresión, según Milenio."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "Debate",
-          "url": "https://www.debate.com.mx/politica/reforma-a-seguros-de-gastos-medicos-entra-en-vigor-el-24-de-diciembre-monreal-destaca-nuevos-derechos-20261223-0135.html"
+          "nombre": "Milenio",
+          "url": "https://www.milenio.com/estados/jalisco-fiscalia-retira-los-cargos-contra-escritor"
         },
         {
-          "nombre": "SDP Noticias",
-          "url": "https://www.sdpnoticias.com/mexico/publican-en-el-dof-la-reforma-a-los-seguros-de-gastos-medicos-mayores/"
+          "nombre": "Récord",
+          "url": "https://www.record.com.mx/historia/que-paso-con-sergio-jesus-rodriguez-esto-fue-lo-que-dijo-el-escritor-del-libro-expediente-is-3414-2026122418383147404"
+        },
+        {
+          "nombre": "Municipios Puebla",
+          "url": "https://municipiospuebla.mx/nota/nacionales-e-internacionales/sergio-jesus-rodriguez-queda-libre-de-cargos-fiscalia-de-jalisco"
         }
       ]
     },
     {
-      "id": "vj-090",
-      "seccion": "vj",
-      "titulo": "El remake de KOTOR no llegará a Game Pass el primer día",
-      "resumen": "El jefe de Saber Interactive dice que el remake de Star Wars: Knights of the Old Republic no saldrá en Xbox Game Pass al estrenarse. El logo de Game Pass apareció en el tráiler filtrado y él dice no saber cómo.",
-      "estado": "desarrollo",
-      "ojo": "Los dos medios repiten la misma entrevista del CEO con Game File, así que es una sola fuente. Dice que no será de día 1, pero no que nunca llegue al servicio; la fecha de estreno no está anunciada.",
-      "fecha": "2026-12-23",
+      "id": "cine-056",
+      "seccion": "cine",
+      "titulo": "Avengers: Doomsday supera los mil millones de dólares en seis días",
+      "resumen": "La película abrió con 365 millones en EE. UU. y Canadá, el mejor estreno de la historia, y sumó unos 1,080 millones en el mundo. Las críticas han sido flojas.",
+      "estado": "confirmado",
+      "ojo": "Su ganancia del lunes se reporta como 47.1 o 47.2 millones según la nota. Disney no dio el total exacto; las cifras vienen de Variety e IndieWire, citados por otros medios.",
+      "fecha": "2026-12-22",
       "lugar": "Estados Unidos",
-      "lat": 38.9,
-      "lon": -77.04,
-      "foto": {
-        "url": "https://i.blogs.es/091649/star-wars-knight-of-the-old-republic-remake/840_560.jpeg",
-        "credito": "3DJuegos"
+      "lat": 34.05,
+      "lon": -118.24,
+      "foto": null,
+      "cifra": {
+        "valor": "365",
+        "unidad": "millones de dólares en su estreno en EE. UU. y Canadá",
+        "fecha": "fin de semana del 18 al 21 dic 2026"
       },
       "trasfondo": {
-        "como": "Horas antes de The Game Awards 2026 se filtró el tráiler del remake, con el logo de Game Pass y el nivel Ultimate. En la gala, el tráiler oficial ya no traía ese logo. Tim Willits, director creativo de Saber, habló de un \"simple error\" y dijo que no había acuerdo firmado \"todavía\".",
-        "implica": "Quien juega en Xbox tendría que comprarlo al salir; podría llegar a Game Pass meses después, aunque nadie lo ha anunciado.",
+        "como": "Superó el récord de 360 millones de Spider-Man: Brand New Day (julio). Su lunes también fue récord. El fin de semana, junto con Dune: Part Three (unos 78 millones), fue el más taquillero de la historia en EE. UU., con 462 millones entre todas las películas.",
+        "implica": "Aún está lejos de Brand New Day, que ronda los 2,500 millones en el mundo. Con un presupuesto reportado de 400 millones, su resultado importa para Disney. No revisé cifras de México.",
         "puntos": [
           {
-            "quien": "Matt Karch, CEO de Saber Interactive",
-            "dice": "\"No tengo ni idea de cómo ocurrió eso\" y el juego \"no será un título de Game Pass en día 1\"."
+            "quien": "Disney",
+            "dice": "Confirmó que llegó a mil millones en seis días, igualando a Brand New Day como el segundo más rápido tras Avengers: Endgame."
           },
           {
-            "quien": "Bloomberg (según 3DJuegos)",
-            "dice": "Reportó que Geoff Keighley pidió un pago a Saber por la filtración; Karch dijo después que el estudio no pagó."
+            "quien": "Cadenas de cines (AMC)",
+            "dice": "Dice que tuvo su mejor estreno de cuatro días, con más de 9 millones de asistentes."
+          },
+          {
+            "quien": "Críticos",
+            "dice": "Según SuperHeroHype, las reseñas han sido débiles y podrían afectar su recorrido."
           }
         ]
       },
       "fuentes": [
         {
-          "nombre": "3DJuegos",
-          "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/no-tengo-idea-como-ocurrio-creadores-remake-star-wars-kotor-estan-desconcertados-como-tu-sucedido-game-pass"
+          "nombre": "Mint (cita a The Hollywood Reporter)",
+          "url": "https://www.livemint.com/entertainment/dunesday-box-office-avengers-doomsday-dune-part-three-deliver-record-opening-weekend-for-us-cinemas-11798083894382.html"
         },
         {
-          "nombre": "LevelUp",
-          "url": "https://www.levelup.com/noticias/el-remake-de-star-wars-knights-of-the-old-republic-llegara-a-xbox-game-pass-en-dia-1-jefe-de-saber-pone-fin-a-la-especulacion/"
+          "nombre": "BlogMickey (cita a Disney e IndieWire)",
+          "url": "https://blogmickey.com/2026/12/avengers-doomsday-passes-1-billion-at-the-box-office/"
+        },
+        {
+          "nombre": "SuperHeroHype (cita a Variety)",
+          "url": "https://www.superherohype.com/movies/720191-avengers-doomsday-spider-man-brand-new-day-box-office"
         }
       ]
+    },
+    {
+      "id": "cie-022",
+      "seccion": "cie",
+      "titulo": "NASA publica una imagen del cúmulo \"Árbol de Navidad\"",
+      "resumen": "Es una imagen en falso color del cúmulo NGC 2264, a unos 2,500 años luz, hecha con rayos X del telescopio Chandra. Las \"luces\" son estrellas jóvenes.",
+      "estado": "confirmado",
+      "fecha": "2026-12-24",
+      "lugar": "Washington, EE. UU. (NASA)",
+      "foto": null,
+      "trasfondo": {
+        "como": "NGC 2264 está en la constelación de Monoceros, dentro de la Vía Láctea. Sus estrellas tienen entre 1 y 5 millones de años; el Sol tiene unos 4,500 millones. El color es \"falso\": longitudes de onda que el ojo no ve se convierten en luz visible.",
+        "implica": "Es una imagen de divulgación, no un hallazgo nuevo. Sirve para ver cómo nacen y cambian de brillo las estrellas jóvenes.",
+        "puntos": [
+          {
+            "quien": "NASA",
+            "dice": "Dice que el brillo de algunas estrellas varía, pero que es \"demasiado sutil y lento\" para parecer luces intermitentes."
+          },
+          {
+            "quien": "Observatorio Chandra",
+            "dice": "Según la BBC, muchas de las estrellas del \"árbol\" solo se ven en rayos X; sus datos se convierten a color visible."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "BBC (vía El Deber)",
+          "url": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486"
+        },
+        {
+          "nombre": "Newser",
+          "url": "https://www.newser.com/story/402270/nasa-shares-christmas-tree-image-from-deep-space.html"
+        },
+        {
+          "nombre": "Tribuna",
+          "url": "https://tribuna.com.mx/ciencia-y-tecnologia/2026/12/24/luces-en-el-cosmos-asi-es-el-arbol-de-navidad-estelar-a-2-mil-500-anos-luz_739540/"
+        }
+      ],
+      "lat": 38.9,
+      "lon": -77.04
     }
   ]
 }
