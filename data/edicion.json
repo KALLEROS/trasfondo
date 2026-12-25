@@ -1,6 +1,6 @@
 {
-  "edicion": "2026-12-24T14:00:00-06:00",
-  "nota": "Cubre de la noche del 23 de diciembre a la tarde del 24. Las cifras del alud en Perú y del atentado en Pakistán siguen cambiando, y la tregua en Ucrania apenas empezó. Quedaron fuera videojuegos y El Salvador más allá de Haití por falta de novedades confirmadas.",
+  "edicion": "2026-12-24T21:00:00-06:00",
+  "nota": "Cubre del mediodía a la noche del 24 de diciembre. Lo nuevo: la advertencia de Trump sobre Cuba, su amenaza a Irán y el primer mexicano capturado por Ucrania. Las cifras de Perú y Pakistán no se actualizaron desde la edición de las 14:00; sigue sin verificarse lo de videojuegos.",
   "indicadores": [
     {
       "id": "usd",
@@ -24,12 +24,102 @@
   },
   "noticias": [
     {
+      "id": "geo-216",
+      "seccion": "geo",
+      "titulo": "Trump dice que en dos semanas decidirá si interviene en Cuba",
+      "resumen": "Trump dijo a NBC que \"en un par de semanas\" sabrá si ordena una intervención militar en Cuba. El mismo día Trinidad y Tobago retiró a sus diplomáticos de La Habana.",
+      "estado": "desarrollo",
+      "ojo": "Trump manda señales mezcladas: a NBC le dijo que lo sabrá en dos semanas, pero un día antes dijo al Wall Street Journal que Cuba le interesa menos que Venezuela porque \"no tiene petróleo\". Según el WSJ no ha decidido y sus asesores piden cautela. Sobre Trinidad y Tobago: Cuba y DW hablan de ruptura de relaciones; el comunicado trinitense (según Infobae y Latinus) dice que reduce las relaciones diplomáticas, mantiene los servicios consulares y no las rompe.",
+      "fecha": "2026-12-24",
+      "lugar": "La Habana, Cuba",
+      "lat": 23.13,
+      "lon": -82.38,
+      "foto": null,
+      "trasfondo": {
+        "como": "En enero Trump declaró a Cuba \"amenaza inusual y extraordinaria\", lo que en la práctica cortó la llegada de combustible y dejó apagones de más de 30 horas. A mediados de diciembre Colombia rompió relaciones con Cuba y Nicaragua. Esta semana el Comando Sur hizo ejercicios navales y anfibios en el Caribe, incluso cerca de Guantánamo.",
+        "implica": "Es una amenaza, no una orden: funcionarios de EE. UU. aclararon que no hay orden de intervención. Las notas que abrí no mencionan efectos directos en México.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "Según NBC, dice que no sabe si Cuba fabrica armas pero \"lo averiguaremos\" en dos semanas; afirma que Marco Rubio ha hablado con Cuba."
+          },
+          {
+            "quien": "Cancillería cubana",
+            "dice": "Acusa a medios de EE. UU. de ayudar a construir una \"sensación de agresión inminente\" y llama \"sumisión total\" a la decisión de Trinidad y Tobago."
+          },
+          {
+            "quien": "Gobierno de Trinidad y Tobago",
+            "dice": "Anunció la reducción inmediata de sus relaciones diplomáticas y el retiro de su personal; mantiene lo consular y no dio motivos."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "La Prensa Gráfica (EFE)",
+          "url": "https://www.laprensagrafica.com/internacional/trump-definira-en-las-proximas-dos-semanas-si-habra-una-intervencion-militar-en-cuba-20261224-0024.html"
+        },
+        {
+          "nombre": "Clarín",
+          "url": "https://www.clarin.com/mundo/donald-trump-puso-plazo-definir-intervencion-militar-cuba-comparo-situacion-iran_0_56u6O3UKRo.html"
+        },
+        {
+          "nombre": "El Economista (AFP)",
+          "url": "https://www.eleconomista.com.mx/internacionales/trinidad-tobago-rompe-relaciones-cuba-habana-acusa-subordinacion-politica-eu-20261224-850691.html"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/"
+        }
+      ]
+    },
+    {
+      "id": "geo-217",
+      "seccion": "geo",
+      "titulo": "Trump amenaza a Irán en Nochebuena: \"No estarán mucho tiempo\"",
+      "resumen": "Trump dijo que si Irán \"no se porta bien\" no durará mucho. El NY Post añade que EE. UU. e Israel dicen no tener un plan inmediato de nuevo ataque.",
+      "estado": "confirmado",
+      "ojo": "Trump dijo que hay \"una gran victoria en proceso\" en Irán y que EE. UU. controla el petróleo y el estrecho de Ormuz; no dio pruebas. La acusación de que Irán busca armas químicas viene del primer ministro israelí, Gadi Eisenkot, y las notas no la verifican.",
+      "fecha": "2026-12-24",
+      "lugar": "Palm Beach, EE. UU.",
+      "lat": 26.71,
+      "lon": -80.04,
+      "foto": null,
+      "trasfondo": {
+        "como": "Trump hizo el comentario a reporteros en Mar-a-Lago, entre llamadas navideñas con niños y militares. Un día antes se reunió por primera vez con Eisenkot, nuevo primer ministro de Israel. Según el NY Post, los combates en la región se redujeron a choques locales y el petróleo se estabilizó.",
+        "implica": "Es una advertencia verbal, sin anuncio de ataque. Un conflicto abierto con Irán mueve el precio del petróleo, y con él la gasolina y el peso.",
+        "puntos": [
+          {
+            "quien": "Trump",
+            "dice": "\"Si no se portan bien, no van a estar mucho tiempo\"; quien diga que atacar a Irán fue un error es un \"necio\"."
+          },
+          {
+            "quien": "Eisenkot",
+            "dice": "Dice que Irán intenta desarrollar armas no convencionales además de las nucleares y que Israel lo impedirá."
+          },
+          {
+            "quien": "EE. UU. e Israel",
+            "dice": "Según el NY Post, no tienen \"ningún plan inmediato\" de nueva acción militar."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía U.S. News)",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-24/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve"
+        },
+        {
+          "nombre": "New York Post",
+          "url": "https://nypost.com/2026/12/24/us-news/trump-issues-chilling-christmas-eve-warning-to-iran/"
+        }
+      ]
+    },
+    {
       "id": "geo-211",
       "seccion": "geo",
       "titulo": "Primera tregua de Navidad entre Rusia y Ucrania: sigue, con acusaciones",
       "resumen": "La pausa de 48 horas, mediada por EE. UU., empezó tras un ataque ruso que mató a 17 personas. Putin dice que se respeta; Moscú y Kiev se acusan de violaciones.",
       "estado": "confirmado",
-      "ojo": "El fin de la tregua no coincide: CBS y AP la ubican a las 23:01 hora de Kiev del día de Navidad; Trump escribió que sigue hasta el sábado 26. Rusia dice que Ucrania la violó 346 veces; Zelenski dice que Rusia la rompe en la línea del frente. AP no pudo verificar ninguna de las dos versiones.",
+      "ojo": "El inicio y el fin de la tregua no coinciden: CBS y AP la ubican de las 23:01 (hora de Kiev) del miércoles a la Navidad; France 24 y EFE hablan de 00:01 del 24 y 48 horas; Trump escribió que sigue hasta el sábado 26. Rusia dice que Ucrania la violó 346 veces; el Estado Mayor ucraniano cuenta más de 100 infracciones rusas. AP no pudo verificar ninguna de las dos versiones.",
       "fecha": "2026-12-24",
       "lugar": "Kiev, Ucrania",
       "lat": 50.45,
@@ -68,6 +158,10 @@
         {
           "nombre": "AP (vía Chicago Tribune)",
           "url": "https://www.chicagotribune.com/2026/12/24/rusia-y-ucrania-se-acusan-mutuamente-de-violar-la-tregua-navidea/"
+        },
+        {
+          "nombre": "France 24",
+          "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
         }
       ]
     },
@@ -524,6 +618,88 @@
       ],
       "lat": 38.9,
       "lon": -77.04
+    },
+    {
+      "id": "mx-117",
+      "seccion": "mx",
+      "titulo": "Ucrania captura a un mexicano que peleaba para Rusia",
+      "resumen": "Ucrania dice que capturó en Járkov a Osvaldo Ponce Casillas, de 29 años y vecino de Tijuana, reclutado por redes sociales. Sería el primer mexicano prisionero de guerra.",
+      "estado": "desarrollo",
+      "ojo": "Todo viene de una sola fuente: el proyecto ucraniano \"Quiero vivir\", que depende del gobierno de Ucrania. Los medios que abrí repiten su comunicado y no encontré confirmación del gobierno de México ni de Rusia.",
+      "fecha": "2026-12-24",
+      "lugar": "Kupiansk, Járkov, Ucrania",
+      "lat": 49.71,
+      "lon": 37.61,
+      "foto": null,
+      "trasfondo": {
+        "como": "Según Ucrania, un reclutador ruso lo contactó por redes con una oferta de trabajo bien pagado; viajó vía China, firmó contrato con el Ministerio de Defensa ruso el 29 de septiembre y el 2 de noviembre ya combatía. Lo hallaron a inicios de diciembre tras un mes dentro de un gasoducto.",
+        "implica": "Ucrania dice que ya hay al menos 60 mexicanos identificados en el ejército ruso en 2026, frente a cuatro en todos los años anteriores. United24 recuerda que Sheinbaum anunció semanas atrás una investigación por reclutamientos con ofertas de empleo falsas.",
+        "puntos": [
+          {
+            "quien": "Proyecto \"Quiero vivir\" (Ucrania)",
+            "dice": "Afirma que 2,410 latinoamericanos firmaron con el ejército ruso en nueve meses, cuatro veces más que en todo 2025, y pide a los reclutados que se rindan."
+          },
+          {
+            "quien": "Gobierno de México",
+            "dice": "Según United24, investiga reclutamientos con ofertas de trabajo engañosas; no encontré su postura sobre este caso."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "United24 Media",
+          "url": "https://united24media.com/war-in-ukraine/russia-sent-a-tijuana-security-guard-into-a-gas-pipeline-he-became-ukraines-first-mexican-pow-25547"
+        },
+        {
+          "nombre": "XEVT",
+          "url": "https://www.xevt.com/internacional/por-primera-vez-ucrania-reporta-la-captura-de-un-mexicano-reclutado-por-rusia/457751"
+        }
+      ]
+    },
+    {
+      "id": "mx-118",
+      "seccion": "mx",
+      "titulo": "Monreal anuncia reformas contra abusos de aerolíneas y bancos",
+      "resumen": "El líder de Morena en Diputados dijo que impulsarán leyes contra abusos de aerolíneas, plataformas y bancos. Lo anunció al entrar en vigor la reforma de seguros de gastos médicos.",
+      "estado": "desarrollo",
+      "ojo": "Es un anuncio en video de Monreal; no hay texto de iniciativa ni fecha. Los tres medios que abrí reportan el mismo mensaje.",
+      "fecha": "2026-12-24",
+      "lugar": "Ciudad de México",
+      "lat": 19.43,
+      "lon": -99.13,
+      "foto": null,
+      "trasfondo": {
+        "como": "La reforma a seguros de gastos médicos mayores entró en vigor el 24 de dic.; modifica cinco leyes y beneficia a unos 15 millones de asegurados. Se revisará en febrero, y en enero se instalará una mesa con hospitales, aseguradoras y gobierno.",
+        "implica": "Si prospera, cambiaría las reglas para quien vuela o usa servicios de bancos y plataformas. Por ahora solo hay una promesa.",
+        "puntos": [
+          {
+            "quien": "Ricardo Monreal (Morena)",
+            "dice": "\"Ya es hora de legislar en favor del ciudadano\"; la reforma médica es \"el inicio\"."
+          },
+          {
+            "quien": "Rubén Moreira (PRI)",
+            "dice": "El 17 de dic. propuso 12 medidas para aerolíneas, como prohibir la sobreventa de boletos y limitar alzas de tarifas."
+          }
+        ]
+      },
+      "fuentes": [
+        {
+          "nombre": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nacional/2026/12/24/impulsara-morena-reformas-contra-abusos-de-aerolineas-758052.html"
+        },
+        {
+          "nombre": "La Paradoja",
+          "url": "https://laparadoja.com.mx/2026/12/reforma-sobre-seguros-medicos-un-avance-va-el-congreso-contra-abusos-de-plataformas-aerolineas-y-bancos-advierte-monreal"
+        },
+        {
+          "nombre": "XEVT",
+          "url": "https://www.xevt.com/nacional/revisaran-en-febrero-impactos-de-reforma-de-gastos-medicos-monreal/457676"
+        },
+        {
+          "nombre": "Crónica (PRI)",
+          "url": "https://www.cronica.com.mx/nacional/2026/12/17/pri-propone-12-medidas-para-frenar-abusos-de-aerolineas-entre-ellas-prohibir-sobreventa-y-regular-tarifas/"
+        }
+      ]
     }
   ]
 }
