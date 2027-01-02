@@ -1,0 +1,1244 @@
+{
+ "actualizado": "2027-01-02T01:32-06:00",
+ "nota": "Titulares tal como los publican las fuentes. Todavía sin trasfondo ni verificación de Trasfondo.",
+ "dolar": {
+  "valor": 20.03,
+  "fecha": "2026-12-31",
+  "fuente": "Banco Central Europeo (vía Frankfurter)"
+ },
+ "sismos": [
+  {
+   "mag": 5.4,
+   "lugar": "80 km WNW of Kirakira, Solomon Islands",
+   "lat": -10.24,
+   "lon": 161.22,
+   "prof_km": 49,
+   "fecha": "2027-01-01T22:43+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": "green"
+  },
+  {
+   "mag": 5.2,
+   "lugar": "117 km SSE of Pangai, Tonga",
+   "lat": -20.78,
+   "lon": -173.89,
+   "prof_km": 10,
+   "fecha": "2027-01-01T20:35+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 5.1,
+   "lugar": "Southwest Indian Ridge",
+   "lat": -31.27,
+   "lon": 58.47,
+   "prof_km": 10,
+   "fecha": "2027-01-02T04:35+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.9,
+   "lugar": "19 km NNE of Nanxi, China",
+   "lat": 28.99,
+   "lon": 105.09,
+   "prof_km": 10,
+   "fecha": "2027-01-01T23:45+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.9,
+   "lugar": "202 km NW of Oula Xiuma, China",
+   "lat": 35.46,
+   "lon": 99.46,
+   "prof_km": 10,
+   "fecha": "2027-01-01T21:47+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.6,
+   "lugar": "203 km S of Burica, Panama",
+   "lat": 6.2,
+   "lon": -82.71,
+   "prof_km": 10,
+   "fecha": "2027-01-02T05:03+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.6,
+   "lugar": "257 km WNW of Houma, Tonga",
+   "lat": -20.32,
+   "lon": -177.6,
+   "prof_km": 483,
+   "fecha": "2027-01-01T08:21+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "8 km SSE of Piedecuesta, Colombia",
+   "lat": 6.91,
+   "lon": -73.02,
+   "prof_km": 142,
+   "fecha": "2027-01-01T21:16+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "9 km N of Coihueco, Chile",
+   "lat": -36.55,
+   "lon": -71.84,
+   "prof_km": 82,
+   "fecha": "2027-01-01T19:55+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "92 km SE of Vilyuchinsk, Russia",
+   "lat": 52.26,
+   "lon": 159.22,
+   "prof_km": 75,
+   "fecha": "2027-01-01T19:43+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "south of the Fiji Islands",
+   "lat": -23.54,
+   "lon": 179.96,
+   "prof_km": 543,
+   "fecha": "2027-01-01T17:39+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.5,
+   "lugar": "297 km ESE of Katobu, Indonesia",
+   "lat": -5.59,
+   "lon": 125.3,
+   "prof_km": 10,
+   "fecha": "2027-01-01T07:57+00:00",
+   "enlace": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+   "fuente": "USGS",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.0,
+   "lugar": "55 km al SURESTE de CRUCECITA, OAX",
+   "lat": 15.533,
+   "lon": -95.685,
+   "prof_km": null,
+   "fecha": "2027-01-02T00:39+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.533&longitud=-95.685&prf=17.4 km&ma=4.0&fecha=2027-01-01&hora=18:39:39&loc=55 km al SURESTE de  CRUCECITA, OAX&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  },
+  {
+   "mag": 4.0,
+   "lugar": "22 km al SUR de OCOZOCOAUTLA, CHIS",
+   "lat": 16.564,
+   "lon": -93.42,
+   "prof_km": null,
+   "fecha": "2027-01-01T23:07+00:00",
+   "enlace": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.564&longitud=-93.42&prf=64.5 km&ma=4.0&fecha=2027-01-01&hora=17:07:13&loc=22 km al SUR de  OCOZOCOAUTLA, CHIS&evento=1",
+   "fuente": "SSN (UNAM)",
+   "tsunami": false,
+   "alerta": null
+  }
+ ],
+ "titulares": [
+  {
+   "seccion": "ia",
+   "titulo": "Italia apaga la web y la app de varios bancos hasta el lunes por miedo a un ciberataque",
+   "enlace": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+   "fuente": "Xataka",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:21+00:00",
+   "foto": "https://i.blogs.es/843cc7/banca-d-italia_-mantenimiento-digital-1-/1024_2000.jpeg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "🗞️ PORTADAS: 2027 comienza con derbi catalán y lesiones de peso",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzdMVDBfZEtNWmd0Z3hyMDQ0clhFallsd1JPeXlJNDZYdVZQOURqSk5ETGVyYWVxWkdIeUZlOHhZMGtyYTJzemR4WldCUThBSmJlekdZcVZlLThQMnFVa1l2ZVhIcC1GY2xkUnRzMEV5VUxsbmxfSldYNmVaejZVeUhZXzh1SDVrbmNrUExzYmduSXg5bGlidkVCaV9Mdk0?oc=5",
+   "fuente": "Yahoo",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:18+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "¿Adónde se fueron los profesores de computación?",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXFCNloxb3BWLWRWMU95VkRreGlIQWpzclJORG1SWXFIUXBqRno3TlM3T3NaMWx4dE5HTTBDNi1MOFdsSXcxRENSdFVOR0g3ZVlpYjdNVlppd1J5WVVNQkJXRGs4eF9Ya1F3Z2hQLURrWnBLLVE4czN0V3NOczAxd1dsbXFQS29kRFoxVW1FR0FSa2R3VUx4S2VZc1ZRTTlCa3BoX2pEMWdBd9IBqgFBVV95cUxQeG1IWTlqNHg0aFRDeEtlTGNfdWhOMHNqd09QT3UwUTRVTk1OTUt4MnNOeExVZzFnZ1M4RkYtR3p4X3ZnQmlxZmVxcFBrbmRHMzFoU1N5RDVOc21qaEt6ejU4NU5Uc2ttZ1c4SDlfRzRBbzFvdUI4c3ZSNUZVVlNoT2Z1d0lneFRfLVd3UHhYdThUOU5ZY1lXOEo5QzMyalBJOEVBQmVWam9Ydw?oc=5",
+   "fuente": "MILENIO",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:16+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "El Partido Demócrata ha declarado que intentará contener al presidente Trump en el conflicto con Irán.",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZWUyR0pEX1llWGtNREpadlhJUXFHbjFjWXpFZVY2Y3NiVUplOTAyb0tnUnM2RlBZMDkxYWtFUV90ck1aN0ZwTWxDQm1pR1d2LS1VaEoxM1hRcXBqeWdLNnJnaDFOOU5zRGtHUGxnQV9ucGdHWXphamJ6cTRTcG5aSWthZF9xOUlfUGJpYlFqakU3b2F0bnBnNUZxTkxzNkE?oc=5",
+   "fuente": "Vietnam.vn",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:16+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
+   "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:07+00:00",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af68/live/02b2cb90-067c-11f2-8230-fbd81835ad29.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Peso, entre divisas más depreciadas del 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORF8xUXBUVHRYNXB4N3FEXzVsT1JMX2FCLVliQWJrSEVCMktzU3AzRzU1UjB3NFpRTUk1MUlZeVZfUUNCaHFnUWRRUGtCX0ptS3pOak9mT1lyUWxYR3pMYVZBRXB6UkpYTmVXSnBHWjI5MlBzcU9kMmZ2OWtKOG44cmdHbHMxa0ZlV2RWeXF1dFZQRmvSAa4BQVVfeXFMTlFhSl9qeFhQaTJwWGRzb0RSUVNYWEVqSnQ0MXlFbV9QUmZ2RkVtOXBaUm55YUhtMVhta2pqNVZJYm4wZ0xnZ256Z2Z6ZDZfRHBGTFljS0s2YURkOUZtT1VZSUZoWXlhTk9tR2FJTlZsdkU0RHJWLU10SC1KNGlSazEzRXlXQWM3ZWJQSy1kazlMLS1KMUQ5OFZPcEZUZF9xWXpiaUpIRE03dE1NMDB3?oc=5",
+   "fuente": "La Razón de México",
+   "idioma": "es",
+   "fecha": "2027-01-02T07:06+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "🚨 #AlMomento | Demócratas presentarán artículos de juicio político contra Trump por guerra con Irán, dice legislador 🇺🇸",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ1VzWXl5T2xzYzJSaVQ1cEljTi1XTUttYl83SHhuc2JNWTYyLWlORW9Tc3JZclJJdzBSM04zS1JmT2ViQzlEUG5OQUFOY1BSbUpweV9CQzhxQTI2cHVTY2NRdXUyc1BpQWRmU3pOMTBGd2NuQWZmampYNjNrQ29fTHBwSWhHd3B2MHp4YjZGZWFjSE5TMGxjemhsTVl0NVN5MWJIVWNZSEdPeEd5akVvVGZGWEdBVVpBNHI1ZUdBSDllbTE4d0Q3RzRCclNKUUxySmo0dUtXbldYdF9WRU5YdnVlNS04SnNkUVBTMWhaRkJlWS1NWWc?oc=5",
+   "fuente": "Facebook",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:45+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Navier-Stokes: OpenAI reclama una falla sin fuerza externa",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOE05cTF0bHlQMy1hbkRkY0VsNUwzNF9LUUhnb1l4ZmVZZl9HTG1pcjlqX2QzZ2FYbE1ZMi1IdFo4VXdkamhYUmhjUVRlS0liMjFVbWRVNkMyVUxlU25ucnpDLTZpWWpIdzZncmVXSWEtTWVqbnZlSmIxM1k0QUh1UEVrbjcwQUFJUW5ha3dB?oc=5",
+   "fuente": "Enter.co",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:33+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+   "enlace": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:30+00:00",
+   "foto": "https://i.blogs.es/99c3de/crisol/1024_2000.jpeg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Mercados financieros arrancan 2027 bajo presión: peso arriba de 20 por dólar, petróleo al alza y bitcoin desplomado",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUdjcUFqQzc2Q1VTV2xOZlgyQTJjNEw2cEcwbVdIYWNnQkhwbnc2Vlo2NWktSVpETm9odGdNWWFReWVHb2FqYVM1YmpWT2U2RXRmNC1zZmUyeG5kR05lQld2dTBaWU9BbzU4S3ViT29DUTJrSjNIS3k2aGd4RnNONU9ocHhpQW5lemZRZE5rN3JMTVlMWTFnUjVmRmZkN0NfQjM0RU51NWlpVEN4dVJiYUxGLTlGQXdzc1NlcXdFb1VpSXFVbGJEcjdoNVVwTnNnVHlEZVVjd2tCUzJRNEs3VUF3dTkyaEE?oc=5",
+   "fuente": "Cadena Politica",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:22+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "La guerra vuelve a estallar en Irán tras nuevos ataques de EE. UU. e Israel",
+   "enlace": "https://www.france24.com/es/medio-oriente/20270102-la-guerra-vuelve-a-estallar-en-ir%C3%A1n-tras-nuevos-ataques-de-ee-uu-e-israel",
+   "fuente": "France 24",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:12+00:00",
+   "foto": "https://s.france24.com/media/display/389df36a-0672-11f2-8287-595a5dbdf734/w:1024/p:16x9/AP27002147591840.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Peso Mexicano: ¿Cuál Es la Cotización del Dólar Estadounidense Este Sábado?",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEZKZnpHS21rSENnVjRPRkdpQlh2MExTVS1oZ2E5eTNkOUlMOWlOdEhFQ3p1WkdLdUJEWTVfTmpielJIalhyUndoNzNpb0o3bFdPUTZNN3hZbHR1SGtkdWNibzZJSFFuZWZHSkFOajNpNmJ2Vk5kZjZzek91VG5Ua0ctUWtEUzF3VGJPS0VoakkyM0piSHRKR20xWFU0dlp4dmdRb0JleXRHREtBblU1amE5YjItYUlWOUwtZWYybWt0Vm8?oc=5",
+   "fuente": "N+",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:11+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "La Niña en 2027: qué es y por qué aumenta la probabilidad de que se forme",
+   "enlace": "https://es.euronews.com/2027/01/02/la-nina-en-2027-que-es-y-por-que-aumenta-la-probabilidad-de-que-se-forme",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:02+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Últimas noticias | 02 enero 2027 - Mañana",
+   "enlace": "https://es.euronews.com/video/2027/01/02/ultimas-noticias-02-enero-2027-manana",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Artemis III, Gaganyaan y más: así se perfila 2027 en el espacio",
+   "enlace": "https://es.euronews.com/2027/01/02/artemis-iii-gaganyaan-y-mas-asi-se-perfila-2027-en-el-espacio",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Los 7 grandes eventos deportivos de 2027 por los que merece viajar",
+   "enlace": "https://es.euronews.com/2027/01/02/los-7-grandes-eventos-deportivos-de-2027-por-los-que-merece-viajar",
+   "fuente": "Euronews",
+   "idioma": "es",
+   "fecha": "2027-01-02T06:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Embajada de Irán en México condena con \"amargura\" los ataques de EU e Israel",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUpRRi01R0U4VEFBdVZuRFpOYk04UDEtV2ZTU3hkcG5tNXZ6TTI5REpMYVp3U3hwWlh0dXlpYmNQVFZFcnB6dUJ1aWUwaW9tdWZRaXhQa0dCT3J1VXB6djNDS0ctWHhZWGoyTTNGcnpQbEktUVlReUZtejBvRGdQNWxFZnQ1ZXhkTFhhTC1ZT2tKRG9vd1ZOQ2ppdlBTVk9OSm9FU1J0Y1lLSWN0emo0bUdIYWRLSG40RDRGOXNZMWllX1dn?oc=5",
+   "fuente": "La Jornada",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados Unidos",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUtlNkZMM0ozYVlMNmYya1FMeHdiOVZOZWdTS1FKTUl0TFhSNGtGQUI0aWowTXRseGVWZHdybFZDMFBWNFFWdHlZU1d1bTdOS3VfYm1JcUhYUGJERW52LUw0Znh3WkxXZzRDWTh3eGJPSHRHcFNBbjQ4X3pqQ0x3cktRRldMOUlvTnBkWXpVSzRPSkJ3bXVXSTFZVElvakF2RS1BeU1GUDF5TllmemJFZmFyXzVKaTVZNk92NTMteFltajFQTDBtbHFfRHpKaDBDSm1mWXBnamdOUDB6SC1GSmROcE3SAf8BQVVfeXFMT3VJRUJ4eFIyTjJVZXgwWGdYNlVDNF9PVmFRTFhyeTJ0YmVmLTRvbmFXSFNKTGw0dk5SNWdRdjRqSjlZWXFYdGRFNERTNExfcjRSTkM2dnlmeWtYX2RsLXN4bWljT2M4SXd5cnJFcGFBLWtsd2dxSEp1TTQ1OUhqU0FBMmRCM3R1bng4R280bEpSZEtSWjhhaW54WWR2SWZEenpQWTRabVpjX1l0clZVQzIweV9kTlJXSW9RUEZRQWZ3TzdVRHJhZGk5MTNrWXhDWjhzbHBMMXJZYWU4QjZ5MjJTdWpmcEdrRjR2cUlESmg3U3hPWEVBMXdnTFVNNEpN?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "EE.UU. e Israel confirman reanudación de ataques aéreos a gran escala contra Irán",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2NrSE1lVHdjM2ZCWjVLZlpoWXV1anBfUGV3NFNMWjlqNEFCNFI1Znd4aXY0U1pUR3M3RzNLZkFTdmd0MTJXRkIxU2Job3A0ZE5NRjJYRlU2SzlSa3pFMm9fekw0QnpGTWNsN2Z3ajJIT3pmaTBsblNwNm0temZBemExNmo3Zldsa2hkUDVnWGdDcjhtOXVBaHV3emdKcjUxNkdxenIwZThmNG_SAasBQVVfeXFMTjhpWko5T3NpajA3UVFSZTA3eXl2cmk4UWk3el9ESDBRWFdlOW9RREZzS2k0SjNMQWJkNnE2bzNyN09UMm8zcDVwaVdaVVhvT3pEODByVXBvR05XTGk1WjJoTkFtb2hfZDh3U1BITUYxQnByVzNxbjdIblpMR19KUzd6c0ZHQVJxTFVYdGhHbEgzZXRaVlpzWWFFeEpoOWs4WE42aVJhdnVNeS0w?oc=5",
+   "fuente": "DW.com",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:57+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Quién es quién en la carrera por la IA y qué sigue: líderes, inversiones récord y el avance de China",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOem1JalB6Y0htcUt6bGV3MnRybk9wNGttMXhzdXRVWTIyaExEdlJ2R1U1TXBSeVhBcUZ5WDR3emE3Z2RqRTZUTHJ2dFBCVGZDOWhmam55RGZoTzVMbFVIXzhxaWJGazE3OVVtQ0R6MmNNVFpxTWJHaWtQbUxNZWVmLXBoZS1Oc1ZVOWFLanhpUktNMkc4RDRiSnBDQTNxaFE5YzZuMjlBMkRlOTRSU0h0NU1fUVItbk5IREhhMk1NaWdqYTFZTVBxYkJBeV8tSmlzcGNEOdIB7wFBVV95cUxNRmFiNEFoMVU2amQtRUx2amFGVk5wOEN5dzFNYVFVOHh4bEtjSVVSTEI4eVBQa1dTYWtiVUhjWHlCMzFCV3gtWHRLZkt0Q0o2dklHN0xrRnJWUW5jVlFpMlVTQVp6VUlJVlpLUjRLOXlSek56YnBMN1k1UVhmQjhzN1VRa3FhN0k1LVRBdFRWX3JWT0w0QllqcGN5OFVGdmNKdS0zVktTVG9IMHhwNjRMV0s2Skc5WUpkYzRaVERROHZhVFNIX0hSSC01WkU5WXN6Mk85aVpEZWloMjV4cUdyY3ZzR0ZDRWc5ZTBKaUozTQ?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:57+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Apple vuelve a ser la empresa más valiosa del mundo y Nvidia cae al cuarto puesto",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcU9hbzJzLWNhbFpWRU1ISjJOUzlzUEtKd3hfNnZXQ0JaVmpjUkpMOG5hVXRSdFBORHFsU3dlb1BZREhmV3c4a29uazl6VTJ3SE1XM0Y1bm9lVXgzS25Ta2taaXN3RV9icHV0b21sTEdMSXl3WExPbEcwdzVCQUVzRFdJZTBQbXZUVWpsLWZsZU1xY3NJOW0wWEhIUEIxV3dqZ196aEtvczV1ZUp2Q1luM1duZnhZa01MZDk3UTdYVnU?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:55+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Sirenas antiaéreas suenan en Israel tras ofensiva contra Irán; ciudadanos pasan la noche en refugios",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQV96RFpOTk5XQkpSaW1zWFp0U09CWHlaaVZDc2g1ZDVXamN0dVNjSEZjcHF6aTBrQ2gzQ3d0X0pEOHY5Q2U0X2tqY0htTFlIbmlEZl82OFB5am1FQ011MWktOGU5VjYycENyV0kwZDBDUWtOa0RTcWRJRzRJaFJsQnhaRTZEZjdoRXlBUlI0RVdPVTZoZ2pjMUlzdFlRRUpIbndmNFZmclZaSUFHRmw1VmFLVjF6aXI1a25pV180VzZVa25KeExMZWNLTTE1bG9NWmd3?oc=5",
+   "fuente": "El Universal",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:43+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Inteligencia afirma que Irán desarrolla armas químicas para usar contra EE.UU., pero no muestra ninguna amenaza inminente",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzI5VHRCajE5cFBndFhBOEJRN2ZrZktLTDRSSEJfcEZGT3N3ODY1OVVQVGJyZzdta3AtbHVHMHlKcjZIZXdWZ0tyeU04LVB1MHhWYlU5c3MwemlJYnNjQkZHU0sxcFluaUF1aTNXc0ktVnNDX0M5WWE3RlBObEQzWnZQOS13ejBkb0N2NGtOc1Q?oc=5",
+   "fuente": "CNN en Español",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:37+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Cathie Wood recorta Nvidia y apuesta más de USD 1.000 millones por la IA y el espacio",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3hlbnZGTHRGdENxZFEzSUNTQjl1N0dnVTlKWFpVd3BtOExDT0xWMjh0dDR6YnBySWxFT2MtMmJoN0poSTUxZHNBQ3R6bEtKUmJvYmlxaGZnUVhHVHlUbnYzUkRNTEhiSWFZUjZXUnVsQkhSUlI2NHdsZWI5aG05S2FVNXVaRnlqT1ZKUVB5NzBXRlh6MlZieGF3QkxLMU1BRjJVMGZiSENmUWFGWUdDUkxOdW5nV1pkNWhiZXExNF9kLW8td2c?oc=5",
+   "fuente": "DiarioBitcoin",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:12+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Estados Unidos e Israel lanzan intenso ataque contra Irán, que amenaza con \"guerra transfronteriza\"",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd25kTWxFUTZuOTl1amhhWjNlSXdoTzN3MzlVblkyc05NRFZLd3J6UF9XNnhCWUJ4Nmhld21GT1JHYm9WRGx6SUFBaTBHVENJSm1PYUZZTTNMY1RROUZWTFRNQWt4QjZvcWFOZ3g4cHJ3QTRRVm5vUzlGcEhIMXliMDVVQ1ROSDk5QWl3MjU4Umh1MDhjUVhiclBlREdKVlpKb21PTGExVENDcDI1UGc?oc=5",
+   "fuente": "DW.com",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:11+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en Washington",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdFJiMzlpS3BudnFwbTFMN3ZaMWdHLVllTDZzOS1uMVg5V0hramNfM3FudWwyV2JJVTRKaUpVbjJmY3RILS1RTVBoZG40QnI4ZTUzQngwcXd5UVVvSFNDSDNSNmFsTVpVcUNRbjUySWh5MmtwMmwzR0FGVHhSZG1melQ0cllKY3hheVZZUGRQaUZRbXNwT0plclNxSENxekhwbnpwbUNBNDhwWWV2bXNLSXRzWkMwQjdiRmx4WmdhYUJTWnlYLUMwMGlMRHlRNXRr0gHkAUFVX3lxTE1UNmFVd0NiYWtpSkMyOFpRTC05X1IwbUFBc0lOWVByN2JITUlzNDlCb2FNcjBTUDFoNF9nOElqV0dhXzZySjZZVVVCY0VvNmlMT1EydGFoeUVOSS1oV2gzR2d0aUJLdDlfZmF1VXVZajhqWU1RUmRqSkdXWFNCUzhhUmFmTFczTDVBX3B2ZkJVVDdtTS0zc2VmSWRkTlYtQ0V5bnJYaDhLeEZ3T21RRk9ZblBiVEI1em1HZlMtYXZRb3E4ZU1NRVNCaUNyUGZPOFFmdW1mVmdkSmdPOEtUaFFKZXE5Rg?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:09+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "geo",
+   "titulo": "EEUU e Israel lanzan una campaña militar conjunta contra Irán y guerra se intensifica de nuevo",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOGpZLWZNTkIybFptUDVzWDdpdDFJRmRSMlZfbUo2djdtbFBpdVlxTEJ0YS1qVU1XTExVc3N6cG43VGJRejIwNVVoU0NoNlh3OEVBM2tvSHJHTExrLWpUaWJmdVBhU2JrbVRxb3NPQ3pYby0xLTZzRk1nQWtwcHFibXZrUjZXaXFhLXF5VXVkYmI1UGdFM1BJQnItMkMtMTR2YjFOUW1tdHZqb0NDZmdwcjVyRGdEQUN1YS1oWjdKWWFyRl9mTUNHeWVOMXZ5anVzdUFuS2ZWVzhCWUphbTN4NmFYV3V6c2ZIUXo2bXlnQjdrUlIz?oc=5",
+   "fuente": "Los Angeles Times",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:07+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo",
+   "enlace": "https://www.3djuegos.com/playstation/noticias/cuando-memory-card-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar-paso-visitar-pequeno-museo-que-se-ha-perdido-tiempo",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:06+00:00",
+   "foto": "https://i.blogs.es/44fddb/cuando-la-memory-card-de-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar.-y-de-paso-visitar-un-pequeno-museo-que-se-ha-perdido-en-el-tiempo/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "México, seis claves del año",
+   "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MeXVIR1B2SkpmN3BhemRBcWtXeHIwcWVJQm04c2RVNVNUM0NSWDBrQnVlRHRHUnc0Sms2Mm5qcWx5WDNxS1ZyODhnNTU3ZkxLd19NajczV1dKSDM0MW50eF85R1Fva1dUeVZpTlR0dnV1aExvT2c?oc=5",
+   "fuente": "www.p24.com.mx",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "El Ibex pierde el liderazgo de bolsa más rentable de Europa a favor de Italia",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWZCUjduSmpSR01jMUFqNU95VERwTUpaUFI3SFY3T0x5SkpYTlBLbExoTHdCRTZtZjhabWZVQ2g0T0FmS3ZRODluZFdpUjdfT3d4VUdIVnFYTUt2YS1LdEtzQU4xRTNicTZjeFo4ckxndXRBNGJURi0yaF9XeXZWOXFZVElhU2F3Vkt6SkhmR3ltVTJKTS1zZGhtOTg2LWFhbHJSMmR6QUFoSEtCWVRnSFBXSk1zZmZnY3JZWlJn0gHDAUFVX3lxTE91TDdNYy1CTVVfcU5nLVFYUkhTYVZRTFE4QWR3b0RzZldlQTFBREt1dHBQS1lkMGhvN1l2SzQ2YU9nRkJFNVU1ZFNYQ1JDZ2pSRnQwTEJ2UlFQMzEwSDNWMUtHRmstN2hOMEY4azhTUzlYYnpSSHBpRWZtT0lBSUtEWEZlRHJGMmdWb0xWZU5lUWhQcTd3SWtJaG9UVUtEQmM0N2YwUG0wOF9lM2hfdTUyN1lIR1ppaWdERVI5QU11Ykx4TQ?oc=5",
+   "fuente": "La Vanguardia",
+   "idioma": "es",
+   "fecha": "2027-01-02T05:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2ZnRUpUZ1JjMXBSRTVENHlMU1NkeEg5QVRCczh2cWItLUlBZnRraXprTjI4Q01jd09qQmw0NzlDWGtVT0JYdl9VWnJYd25tU1diRTFEMURTb0hnc0xPUGNZbkZMUkJ3Qjl4WlBIeDZFYlYyUktkT3RtWlVPeUtKWnZuNTNzSlluS1UwN2VRZ01JYnNwOWRSM1BkeUxCdjcwREJZRVlPMklPZWJUVkFhMDFTTFgyTFFJZjJOQXdZbXBHSUJabV9j0gHbAUFVX3lxTE1IZDJvNjJvM2t1VDFQRUhESURLS3FtUzQ2OWh4ZzU2bDJYekdsTFZHb0daYVRXWFphWHRuUHdoT0h0RzFSR0hVUGh1WGVmaUR3UUZJQXBEQl9kZ2d1eERnRUNIQmJqY2JFRXJrUjNEeG9Mb2U4VnJFdnRDNVJENFRLMS1mUjF6bVV4RDY3NDhoenJ3dUU1X1dCc1kzZkRiSHlIbHZaZ0QxT2FydnV4SFlaU1ZyMmJfNjJtSmgxMEZCUmVYbVIxekVlQ3hJTnUxaG9YbzNIN09nVzZBWQ?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2027-01-02T04:45+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "¿De qué murió Ana Gabriela, esposa de Julián Quiñones? Representante revela causa de muerte",
+   "enlace": "https://www.elfinanciero.com.mx/deportes/2027/01/01/de-que-murio-ana-gabriela-esparza-causa-muerte-de-la-esposa-de-julian-quinones/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2027-01-02T04:34+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6e0VqRtPGxgY9TLHUbi5IGs7ayE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LUPOWVYDJJDL5NMT34TELVD32I.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "EU lanzó bomba masiva contra una isla iraní utilizada por la Guardia Revolucionaria en el estrecho de Ormuz",
+   "enlace": "https://www.eleconomista.com.mx/internacionales/eu-lanzo-bomba-masiva-isla-irani-utilizada-guardia-revolucionaria-estrecho-ormuz-20270101-851558.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2027-01-02T04:06+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2027/01/01/6b387766aa383.jpeg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "La sed de capital en Wall Street está a punto de intensificarse aún más",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlJQaldyNHViTFpLM3kzNEl2b3hlQTR6cE0ybnEtSW8td1lGYnhqZHp3OElhT0F5MFVCWG9MbElfcDl2MEpVRnVicnpsejgtaU1YSFU2TG5iMkdYdnkzTExIeHBoQlkwSmZTdk5DSTM5d19tY1hhMXplV1pWMFVBTTI2OGE3dkMxTHZiRm9YcFdKemt2MjF0bVl4OGRfN2dULVE2anhKVmlPQ3NnT3RsOWI1dGhJVFJDYlRZS2hQMVlzQ2M?oc=5",
+   "fuente": "El Confidencial",
+   "idioma": "es",
+   "fecha": "2027-01-02T04:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "¿Qué pasó detrás de ChatGPT? Andrew Garfield interpreta a Sam Altman en 'Artificial': fecha de estreno en Méxi",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlh6eDhHT2VTZWlBNWlKakxoaC1MQTZaTm15d1l0eFJiSC04Rkw0UzBhczdvaGxLNnl2VjItak9TMWI0cEtjTzlhbFltZy1ITHZOOTJWbGVqaExoYXFCVjBPNEpDLUFEYWVRY1dYSGFBY3ZoT0xPamcxTFlidkRYemYtQnpyS2dwV3hLT3pWSHdjM25mS0R1V0tR0gGaAUFVX3lxTE5ZMW5nSTlDTTZYcFRpMEVPd1NNb255cVVTQzJzcFhNYXlTak1pQUR2a3A0VlFGbnpHMHB0blhUdnNhUTVpVHpNekdwSHdKMmZ4RFhJU0M5VmhaYnhOSWFrdzdpNmgxVEZDZ1FIdEFqd1hBaEhuQ1dHVjV2TzBtandPYkZaeENPQjhnVW9hTENpbElOWUIzRVJPaVE?oc=5",
+   "fuente": "MILENIO",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:53+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Previsión de las acciones de Anthropic para 2027: Cómo podría influir la subida en una salida a bolsa de OpenAI",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT2wtOVp3ZjRMMUU4OERHNnJaOHVVQ0w4OEdzVHBFVWJrQ1BDd0xkSDRoUEsxbDFWZjJBektWZlRTNERZZnVxbEJYT0hiXzNRUFhvT3lqUldwYlBkZTFFX3k1Q1ZJUUt0MVJjX1lkNHA3OG1IVG1wdzhqREl3bXE4OHBWSFJyT09UMk5pYWF6Q1h5WXo4RTNXdVA3LVhVOFVacjAxb0Q5MlpkaUo2N1dQSlpyQnFfLWdRY2ozdVFZbkZ2WG1UbXBYRGVYSlhVM3FfTkFQLWpJQmZtTzNGdDV5M2toQXJrYnFXTlZQbHd0blU?oc=5",
+   "fuente": "FXEmpire",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:50+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Las 5 tendencias que más impactarán los negocios y la creación de empleo en 2027",
+   "enlace": "https://www.eleconomista.com.mx/capital-humano/5-tendencias-impactaran-negocios-creacion-empleo-20270101-851186.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:44+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/02/6b10bc0588286.png"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "El mensaje de Bukele a Haití por el aniversario de su independencia: “Ningún pueblo nació para vivir encadenado”",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMmZZOG5maTE2WmhZRjRHNXNrWkFOSm5sRzBNb08zRC10bEtNSFBjRVdCVTVtRVN0TVRPcGJWQVNrUVFfallrdUtsUXZRb1B3T1VmS0hBdjlyaVNyVFBqVXhZS292YWlRVUdOTmt1VjAtSkZCQUhZY0dJUDJNTXpsaElWVGl6ZGQxSDlDb0dkV2tEay1OUlA2VUdZcFRtUTlZRFdiSkp1LVJocmdNT19mYWFTb2x4b2ZsTFFJT3hfaWlQTEVwN0pxVE52b2tJZDVIWkFlTEZDMFAtSmR5QU5LckFxaTRkU1E4UHg5NUFn0gGIAkFVX3lxTFAwTmFJWEdxcmpYQXNadHZJbzBpTGhGYTJYaXRUQXVSTUxqajJvRXhfb2psNlh5WHhfUWg4b1Z6N3ZPOVE0VkUzYUlfVzVEWW1MYWZkaVE1cGdRblZRTlRsdWFtTGFuVXI1TFh1c1IybTB1emw2Yl81a3BjdmJ3M0Y5bUtUZTdjU1l6cWZBNGt2YWN2SEEyVUIyQ1d4WkpmMjc4cEtpNFN5YWlBN18wMldXOGJCSHJxTDZxdGlKTTRTRExDanNnQkhhRjVzaVBQSUloX0E4aDktUkxrOEpGeFJKWFhYbFgzaEE5R0dBV3NPMWN5SE9kQlNGZVRjZmgwbGZEWnc3a3VUcg?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:43+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic, Google y OpenAI se suman al registro de seguridad de IA de Nueva York",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNnYyZzZIOUh1VHNHWDBIV0Q2MGZfNzJyWWhlcGZPdjM5Q3JmcHdpLUNfTmxmVG85eTdmLW9RRkdmci10a3hyN290Qm51SEg4WHlZcXZOUGRQY2Qzak5yT0J3SmlnQzQtRld4MGQxN1V6SXduLXhmTktGVUhMMXF2Yy1SVDFFaUZzOU9PY2RkRVV5V2VzbUZrcU9jVjBQOEhZU0s4eW9MdEE1azVLSnBYVl9SRl9PbnBoNlM0MkRB?oc=5",
+   "fuente": "DiarioBitcoin",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:42+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Merino Monroy viajó a Haití y compartió una cena de fin de año con tropas salvadoreñas",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM05CaUZtSVNiUW50YUhFVTZ6ZFowb1pOY3hSckpmVmhKNUozaUVaeHF2dDRqeC1mb3NTeVJtV0xOSWxzSnR0TnNNYnlxSXJSREtNWWx0UnJzZEotLXozeW5ta21tZktrM0Jzc3FOLTVZaDRudVVyVG4zUkRCYzlGRkl5Zml5cVUyQ1ZVTFBOZXVwMUFRRTBVWU9WSnJicTc0dVpoOHdLT0JET3l2NUxwcWpHd3pNSmxCeUtQdVpycXlUaHRIZjk2TlFhQm5uaDDSAeoBQVVfeXFMTV82NU8xX2ItQk9kb21XU0JmMkJ0bE9xZnFyMGJ1X1lVN2xxM09TYzZweTFvdVh0VzNnT1R3alVIc1c5SXk1QkI2Q3U1OC1TbWJydUFwUkh5U3pmWnpOc1FNenlkZ1NKTU5BZ2xBdUpqZXNvdkhURllDT21NdVpRbzZjWWpuQURNRXNPczcxMlBjTGU5c0U1TkVrdE9zVE1oUW1BejN2eDlCbmNDNVJvN1BWdG5ieExlWHRRc3liWTNMZW43eHppc3JEU2FCdGhuYndOUnBrQTlFVV9iTURlM0Ftdm15ZE9ib0V3?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:41+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Globos de Oro, Grammy y Oscar: las fechas clave de la temporada de premios 2027",
+   "enlace": "https://www.eleconomista.com.mx/arteseideas/globos-oro-grammy-oscar-fechas-clave-temporada-premios-20270101-851556.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:39+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/16/6a82457e39f59.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "El voto, las reglas y el poder: una reforma que abre un nuevo debate democrático",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdndCblNaMWVkN2s3ZjlDSkJJRXBObDBSak1xd2paVkM5NjhXVVFzMXNuUi1pU0hkOHRHcWZlMXZxaTZWOVhuaEd3MWdvVldIc3ZtYXhFSWxpQlJYeFVWMEp1MzBaODhvWjBjM3p2ekdvSEZKWjY1VHJJMEhzRjNZVXFFN3VOX2x0V2FMODRBZUFiTXFjWW1XTGF2NWlrM3ZGejhJTXNMdDBpdjZHelp4SHdNNXdRN0kza2w3czNXb2E?oc=5",
+   "fuente": "Los Andes",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Una meta viable para el 2027",
+   "enlace": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2027/01/01/una-meta-viable-para-el-2027/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:30+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/II_J2iVePixoW3c18mE3t50ATUA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WUC7UY3BWZFHFN57JFEX3WPGOM.jpg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Presidente Bukele envía cena especial a militares salvadoreños desplegados en Haití",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3B6WkN4OGxkaV90ZW04ZHNNOXhCRDN2NlhRR0hUVEtZekVKT2l1cXVGc21tLXJlNUFhMTZ5TWVyZy1wLTNzaWZZOGJMU055czYwYlVQQkZzaXZZejg3UDhacjIzS19KdWlUTTRHSkNPcFY0YnM5S3BKSXNlUlc1YU9ZZFNmelNuLURqeTNwZEdLRnBNSUU0c2lRVHRKM3dLeGhOWWNWOHJzMC1hNjFtZURXWVZyaHZ5M1M0V1hFWkhQemt3amNHVw?oc=5",
+   "fuente": "Diario El Salvador",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:21+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic admite que envió durante más de dos años títulos de chats de Claude a Sift, su proveedor antifraude",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFdOVVdVanZ3SVhrdVpESWplQzlfaFQ2R2dSc19tbktBYXp0UkdKTUlqWGFhakd3S0c1YllNci1fVkE3alBCdVhJRGQzak94R3ZSOW8zeVhWajlzWUQtNDVGMEdGNF9xY1N1ZDJmMmJlR3YtSk85Wmw3MkJxQ3VnWWZZak5HckZKX3VoUWJGQnFCSDRjTWJQcVR4VXZKNWlCTWVSb1BCUQ?oc=5",
+   "fuente": "WWWhat's new",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:09+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic admite que envió títulos de chats a Sift 2 años",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGtURkZxekNPazU4MW1qQ1hSa0c3NXllMkhXbkJwLXZTVmFNaHBKZ0V3YUlnN05mbklJbE96eVJyVlhqdnBidkxBa3Fla2FIdWttcnpveXdOUzh4WnU1X2MtSUdUWFo5VVlTaEtaSWhfV1lSYnNIMmdDd1FDWE9nOW4wMnhhQ19HeF9Jdk1XbFVSdw?oc=5",
+   "fuente": "El Ecosistema Startup",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:06+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Cuba pide apoyo a la OACI tras restricción de vuelos de EU sobre la isla por ataques militares",
+   "enlace": "https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-pide-apoyo-a-la-oaci-tras-restriccion-de-vuelos-de-eu-sobre-la-isla-por-ataques-militares/",
+   "fuente": "El Financiero",
+   "idioma": "es",
+   "fecha": "2027-01-02T03:01+00:00",
+   "foto": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TJAU9Vqrnk4F4WHOD0YrJBqJteo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FCHJDQNHJRDZ3PVYQD4HSBU45M.jpg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "Suspenden la contingencia ambiental en la ZMVM: ¿Qué vehículos no circulan el sábado 2 de enero?",
+   "enlace": "https://www.eleconomista.com.mx/estados/suspenden-contingencia-ambiental-zmvm-vehiculos-circulan-sabado-2-enero-20270101-851555.html",
+   "fuente": "El Economista",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:54+00:00",
+   "foto": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/17/6b24a3015bedb.jpeg"
+  },
+  {
+   "seccion": "eco",
+   "titulo": "¿Qué hay en la bolsa de regalos de casi un millón de dólares de los Globos de Oro 2027?",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2NEYTRVaVJPRHQxdVFlclZSaUlWbDk3ajYxTkYtTFBlb0lMMXRGSmZvX1FQc01pUVdTeVJLSFlnbkpBN0dVaFFkdEE3MGszZGlhSmNlbm9NNHIwNzVxZE9sOGNuR3ZFQUl3a3JYNS1LUkdfX2YyT1VRdi1RdkhLNjR2RmFROVJzT1BN?oc=5",
+   "fuente": "CineMedios",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:45+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Ministro de Defensa visita a soldados salvadoreños desplegados en Haití",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1AtQnpEa2ZxcmdZMVlzT1dILWVQQ1paZnBRMXQwcHRQeHNtMU1aeEk2amVRMmg5MzZUcVRhd0JwN3BldXZlbFNQNXlNSmhKSmtVNXR4bUs3dTF3V2hhUGN3VmFpVEFFc1hWOHRxd0UtTWcwN2UwbnQ0OUpteG1wVTlhcVpVLWszelB6VW1jdWlvQTQ0d1V0QlNPNTdqSUhxSktueVhSLU5oOTE20gG0AUFVX3lxTE5rZ1pSSDBqWEgtV2NUczdkbDNtY2s3b25oU3JkT3Q4blRHdFptNDZDMmcwcjdzelpMWndqeWZDVnpMaFJrd1dMSGdtbzNPRnppOTZYaU5IR2xyVm1MMEx2eEF3M1hsM3pnUzRvNXU2Sm90bi1JT08tbXlpbFNrQmZwSGxySjhRcEtiSUNqTTJUT0JFUWVBYVVRMmZqeW51S3BfdkhZWjZEOVR1dHZDeUJpbDR1ag?oc=5",
+   "fuente": "Diario El Mundo",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:44+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Anthropic compartió por error datos de chats con Sift",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWM4N0dFZzRyNUdEemJWdjEzZjkzWDQtdlg3N2R2TUhfUzJTQlJaNmJBTHZWdXAwd0dHSHY1MXlnZWl5U0FYVmJSLXJBWm9tUnJLTk9zb2JaSFZYNVlLdkZfVXlOZV96bk1WXzNXSmhHSmx5ZWx0WjB1NTZJb0ZBajhR?oc=5",
+   "fuente": "Infosertec",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:36+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Presidente Bukele envía mensaje de solidaridad al pueblo haitiano en el aniversario de su independencia",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN1VCb3Z1ZlRtMWhRRGZPR052WFA0Rk9vd1VCTTdSUlpFOHd5VFVfYkQyMnlXOFVmVEw5eVljY1kzMVlXZWRDXzRBWGY4c2tHbTBEd2w2Q0E2Q1p6TmdTOHY1SzZvYVQ3U3JCZDMxQldYNVoyNW5RYlUzZWQ5ZmMweE13Zjl4VjBBWGFoN1Znc1E1ck9rekJvNlNKVVNjbUF1alE3UWlZMXNQMVpIR3BGbGh6M0NXbjVMRmVFbTJ1NDZuczJoMGh4TjYtNGszazVRMXh4ZFNhaWtVSXdGeUR3?oc=5",
+   "fuente": "Diario El Salvador",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:28+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Bukele envía mensaje de esperanza a Haití por independencia",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX284Yk94V2Z6Unk2NUFQSEVldHJ5ZU5yX0hxQ0hZTXV5aXdBTmJSb3BuZVlHUWl3SXc0Uy1CRzVwM2lhRkVla1ZYcGV1cUNMTzVVd1ZPZTdGVHF0bUtUejhtdXhmVTZHd05WbFZPZEdSRlFuN3AxWEZfOWxoa1EtNnU4RnhhXzh0dnhsaE9VV0ZiRjhfLU5NWWhn0gGkAUFVX3lxTE1CUVZJZGt6NzFEVUJmWm5md1VMS0RDQVlIeVJfZEdKd2VjclNSTjBTMGpwSHBOZFdoRENDVUZCNUhDX0VJQnVSUndiRTRYYnIwS2c1YlMwUzM3X3R3MXJfZ0NaUjVkQmgxc1ZaNFRNelhnc0M0eVZSaTFuNGhGOHFqWEtKZGI1ZWJ1a2JLeldrTEZGY0VOMzF0MDFtR1VRanNHSVFy?oc=5",
+   "fuente": "Diario El Mundo",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:26+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Acciones de Nvidia hoy: ceden un 0,00% hasta 134,85 dólares",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDY2cURPdDZTZi1aeWlnV0cwVEtEMGVRNmRzcmJCU2kzZHRrTklwZnAtbUN1NlVxUEpJSWVmM3Z0NmljbXNwNUtxTnk1aGpwcmxqQVNBM2tOTU9ydEM1aHkxXzdJdF9kdTJYV3RUUE05MDdhZXdRd3JaSTJEWkNzOXNUR2k?oc=5",
+   "fuente": "The Officer",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:01+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "La Tierra estará más cerca del Sol este 2 de enero: ¿por qué seguimos en invierno en México?",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUtQcDhKdjA4a3lZc09rU0FFOTlzbTdaa1BlX3VYNjlLN1B5X29EVFp1QnN4MTlCRU5PSThtTzcxMlNQbHBqR0Z2RFlQNkw2WV9KZlJSVk9nWEZDQkJlSlIyejBWeFdPSFZXMThVY3YteGI4blFpeHcwWVhqX1M5bFFlOG9ucWJuU2VtVndJbFlERWc1ejBlWW4wZmJuVzV3QnRHc1p6ZGExN3A3MXNUMTBPcUJxcjh3T2YyX3BPVFNGRDY0bndndnM0bkxLS3NPSGRPa1owMHpqYzQ0WDVacUJuRzJVQQ?oc=5",
+   "fuente": "Meteored México",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Basada en una historia real que parece inventada: el drama biográfico en Netflix que te mantiene pegado a la pantalla durante 94 minutos",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000239325/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2027-01-02T02:00+00:00",
+   "foto": "https://mx.web.img2.acsta.net/img/18/3e/183efd6f2941ffa5ea6e69bb5f22a65b.jpg"
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Estuvo a punto de ser cancelada dos veces antes de convertirse en el clásico animado favorito en Disney+",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238987/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2027-01-02T01:00+00:00",
+   "foto": "https://mx.web.img3.acsta.net/img/cd/07/cd0750f0d184274115760e7a938e4d57.jpg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "¿Te negaron un crédito por culpa de un algoritmo? Proponen en el Senado que puedas exigir explicaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFZYYlFMTzhsYUROdGo2Mi14ci1XcTdmd1llcU5FeUFLT0tzVzgzU0F4dWlyV2JWMENHZ1FqVV9MZjM2MXJTWTgxWmVsV0dOOHUwV3BRLUxWY1NUQzRBS3FNcmg2dW05UWRnNmlaenNhWnZkQkxfaHhncTFmS19LZ1BQNTAtb0ZHaEw1R0RNZWRXZmUxel9uNUVROHFrWWxwRklrZw?oc=5",
+   "fuente": "Maya Comunicación",
+   "idioma": "es",
+   "fecha": "2027-01-02T00:01+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Dura 108 minutos y está protagonizada por dos ganadores del Oscar: el drama criminal en HBO Max que pasó bajo el radar",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238936/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2027-01-02T00:00+00:00",
+   "foto": "https://mx.web.img2.acsta.net/img/f4/ef/f4ef10f23a2998b0e5d1b52063227d15.png"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Murió a los 82 años António Damásio, el neurocientífico que explicó por qué las emociones son clave para tomar decisiones",
+   "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY0kzaHhXWlprRmpzbHZIYW1OWFB0cGZndTVwODVNUHdhbWlqY0ZGNHBWeFZ0QjlVRGNkU3lmUlk0VlYzS2hHQzRZNVBxaXh2X1Jtbl8wejBZdnRicmxEaWprR0x4TFJPODVteUFBQzFqb0NVWnlPbWdXZWdiSHlkdjFyVlNBR25ab3FIRzRXSFNSSms5WE9DeUhTck1FQTdOZFFGWld4QzNYa3dPSEVidGZiclRPdWc3WDBVZmdIUy1RZU9sWkFsY1RVRzZVNDNicm40X1hudFBCOFJUaG5tbTRWQXUxZHpHcnF5cU01X1h5SGtxQjJJa0cwUTB1QXR1NEpETWZSN0I0SjJW0gGnAkFVX3lxTFB0eVhQYXFuTTJjbFZmVUZfVm8tRDcxdjJCaF8yRTktTXhGNi1wejA3X3BQVXdYV3pwdjMxd2RIRTZBRkZOUmJUWnZyMjladkhHMGp0VTVMeFZnUzAwdFY2eVA1NE5ZcXYxUERTUFZvMUppVmFBWmV4N3IxN2pyeUpDeGJ5N2ZQSmdIQVRJS0MxVGNja2FCWTNoTGVWYWtxY2NoMHZKX094SUZFZHFJclJzbTQ0MExQVUhuWjhvYVFobnN3SlV6R1BSNmVPZlctS3VqS2dOV0wycmVCcVZrWlYzcXZtaUZ0QWlMVksyR3BNaERBNHhIekRBX2pLemJadWE2TjJHMm53aTJuR2taRjFjVF82eW1EREFfeHpZUW5TcE1qVFIyNHc?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-01T23:40+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "De Asia a Latinoamérica: pequeños comerciantes en países emergentes se suman a pagos sin efectivo",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2RxbU1qT05nQmtqUldUNnVWXzNCLXpBNEJuNUJDZTFxNFhvU1R1UTEwSUd0UXJ4UVE1Rm5kVjk3RE9RV2VsRzBSRk43SF9TMTFTLVB0d3VlTGppUWFNZUx4TVhad1E1dnRhRlMtWUFPcTZOejV0R3JGT0ZCbTR1YkxmcVJMMkMzSjJCTFhaLVg2UXNCQ3FRcTZ0WE1NV2ZkZEZzZzhOQ0U5RUVkclpNaUxpN0hSSXlqVDRyc0k0dlotTGpBZG51OEZ2LXBmMzI1cHhkNzJDMy14dTZBY2FJ?oc=5",
+   "fuente": "LatinUS",
+   "idioma": "es",
+   "fecha": "2027-01-01T23:05+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Video: Así se vio la llegada del 2027 desde el espacio; astronauta de la NASA comparte épico momento",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY1NRZE5ObHlnRnRrY1pYWWpNcEhKNDdTaUZlNWdRdjBCQnVrcW8yWmprSG9uNTY1cEVoRGJLVFFkRFVTTFJjajRrZzYwNlpFOWVlVkVndUpBXzhOcjIzNE0tNUZaVk9DUXk3dmdqLWc5dDFuaUVjNTNraGNUcnFIWVZQRXRDeVdsVTRnVnFvcmw4blhhd0o2LUMxUnNTVlV3X1FQNFFSSWRNcVV3REVXX1NULTUwMVBHdzZ6VUxVOS12OUNnU3hwbFVGMzcyZkhCRjItdjZPd0E?oc=5",
+   "fuente": "El Universal",
+   "idioma": "es",
+   "fecha": "2027-01-01T23:03+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "El valor de las reservas de bitcóin de El Salvador cae un 41% en 2026, unos $271 millones",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0hmRmFjemxBXzlVYnMwWEVEWDhSajhOeG9oU1pWbmtOSDJzQTZ5cTBVUVROVHBqSDBUbE5FWnphWFhMWEMzc3RDQVpaWUhobkdsUDU2UzBuallBV3c4Tk9qR3ZLNWEyMGJhZEd6cUhEc2hhTjhoRTNOUER4b04yRUNXNkRZZzhIYm9wempiTWpBME83UmxzNUp4d19GNHF3eElkTzM0OGVfMXBtbDdZLXlNSG5OY1dvc2duMENBdmZleTV1Q0Q0T0h4YTFhYzc1?oc=5",
+   "fuente": "El Nuevo Día",
+   "idioma": "es",
+   "fecha": "2027-01-01T23:02+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "De trabajar en empleos comunes a conquistar Hollywood: 5 actores que saltaron a la fama después de los 30 años",
+   "enlace": "https://www.sensacine.com.mx/noticias/noticia-1000238986/",
+   "fuente": "SensaCine",
+   "idioma": "es",
+   "fecha": "2027-01-01T23:00+00:00",
+   "foto": "https://mx.web.img2.acsta.net/img/62/6f/626f8f472323c1f56ed67ea55e982b52.jpg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Anuario legislativo 2026: las leyes más importantes sancionadas en el Congreso",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdE9aTW1GTnEzRUFFYldxWlJ5VVp1NVNCTVV1WGdDRGVQMnAtZ2REclBJdDJoUThEX3BEc3VMeXNRRVlYOEdRSzhaRVcyUDJscExDS3VzNlBCTUY4aHF1bF96Y0NjVkdfbkltb0k2U2FHUTA0WTlGcllLVklWMzFJZ3o3WDk3LXp2SnRTbG1HY002TWVlcnpVcFZkVDhPbGlwMFp1V0lDdUxmY3lxZXpj?oc=5",
+   "fuente": "Así es nuestra vida",
+   "idioma": "es",
+   "fecha": "2027-01-01T22:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "«Yo no era su amigo»: lo que Trump ha dicho de Epstein y lo que muestra un video de 1992",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbURHcFBkeDFFOHgySkhGYV9sUWhJYkdmWlNrTnVfUHhxajdwV3ZlUWdfZFFtVGRYUjBhdWZ3WWExRDVRVFdzbHlXazBTOThjV043R3h1R1QyTzNKUXRjeW1zdENRaW9RWGt4R21tZm8tZm0tQm9EbXBURTZlTlRPRENYcw?oc=5",
+   "fuente": "Acento 21",
+   "idioma": "es",
+   "fecha": "2027-01-01T21:42+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Relevo en la Suprema Corte para 2027 abre disputa legal: dos artículos de la Constitución chocan sobre el turno de Lenia Batres",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRE1ndmhyU0pSLUVuTUZyMkxTamJiVzl1SXFybUhSdUk5RTdZYW9KMmxVd3JvREpydEQwc19YX0FGTmZpUlNheHd3QkFSa1p3aERmbnAwZExzMVJrN2p0N3hYaEowTVljSU91ZWdHdjZyb3diZVpKNXpBQWk1MUFqSzZYQVJaOVc2R3RJRWUyQUplcVZlQTFTNHBUb2xPbmVwTkpNZWluenFtYVdxRFowRjlJbERwd3ItQ1B6VWZibkJnWklBM2hCeDJGeFVkUWNXUWVKYXRRcjh1WGRvLTBibF85VUZ3LVJkOTg2NW1qZU9BbzNPZGtoUm83Y2ZOUdIBmAJBVV95cUxORG5ncFg1WUdQN1VqOXB2X3VoQzUtOUttaDNXLTFXZE4tc3BiazI5MWoxcjFRaGpoeUJURmZwZTRTd0N1UW1WZGtXa3E5VldsQWh4NmRPQU5ManMwaUpIZURkT1NWc1dNSzBKSlhPMUdfZm9tdjUxdndGbTd0Qy1vS2NzTVBqaEpITVdIQVNMempxZnNYSlNkTnM3RXBqTDZUZDZHeTgxczJKeEpjSlpsazVDLW1Gb3JTWV8tNHpSdHJ0Wks2OEtUS1oxTEE0RVhoVkFjOTl1VjViYUNqZnBCbS1laE43YjFXU0hUVU42cU5WX01sSF94ZHRUTl9faWhESjFXQ0F3TDdoREs3aFJZN2U0bV9yN0Vs?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-01T21:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "El mayor fracaso de James Cameron es un precedente directo de 'Avatar' y él mismo reconoce que 'Titanic' sería peor sin esta espectacular película de ciencia ficción",
+   "enlace": "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2027-01-01T21:00+00:00",
+   "foto": "https://i.blogs.es/bfcfc2/james-cameron-pelicula-ciencia/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Senado reactiva iniciativa para crear ley general y registro nacional de desplazamiento forzado interno",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOU0pLczY3Wkt2dWtNQUlhUDJDNjV3ZzYxdDFhWkQwMzQzcFFkT0ZnWVIxWjczQV9iLVltQVFuR1M4X1lJZUs2OS1NcGtweU9JMXp0UExCY0ZtUGQ5Tks4aFVzN2VuYVlkeGhXZ2E5UGlwSWFibVh6RDR3eUtVZw?oc=5",
+   "fuente": "CRprensa.com",
+   "idioma": "es",
+   "fecha": "2027-01-01T20:28+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Ley General de Salud, Reforma Fiscal y Ley de protección a los animales: los cambios que llegan a partir de este 1 de enero de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRTIwX3cteG4wZEhhVnRKdnJpMldhalJuZVpMSXZTc1ZOSW5jSFktc2V5aEtJQ3FqaFN1b0VzcWl4MHp5VWoxa2l3c0hrYlc2WGpiUW83TzVBd1ZOaFdqZkR0RlliSEgwbkJsLTJuVGx1VnRQQXpKamJvTG15VXdKUjgxaWZyZE9VU0dZVFBycUdaOE5sNEpfTGVRM3NvU1BZMzlmMmQxc3BMMmdHS2Z2dmtBY3pGMjcxUFpkZ0ZxWEJnMkNDRV9CX0pOMXNCdzdvME9HclctX00yeHZhTENHNUNNZWI5OWhodzM3TEpxalZwX2xvNWFFRDg5YWV6bjZWOGfSAZwCQVVfeXFMTmZQeFFNMDBkWklwVmR6QnpEN0FzaldHZ0pPdHNhY2FWajZSbndHeGRkdjFGTjFGbVEtUWhFMEhOVTVUZ2xGOTN3ZEgwblpFT3Q1aG5peThKVmtHa3ZxNnQtbklfWVoyc3pBVVNtVXJ2NUlfei1LYkNTdi02d1dFNlp4eTNmT0ZYc1J0eXFHWWNkQnItcERveGJ5dGVjTzVJLUhaMms3OFpVeHNmeVdEbHJ3WkR1Q1dLaXE2TXI4bFJIWGd3VTVOZjJqOFFza3FpMDhvOFVPRXJGNFlSUGZBYW9lZWhVcjRMY2pQWHY1Z2d6Ul9wcm0tV1FaMGpqSWpxemhNWUc4cnp0MmJMMVRIWGlESk9VR1hMRkJiSHk?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-01T20:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "SENADO ANALIZA PROYECTO QUE BUSCA FACILITAR EL USO DE LA FIRMA ELECTRÓNICA EN CHILE",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQay1GRWNTRFkxSVk1UHdhTHRwajBuV3JTd0EyMWp1MXB6c3RuSWdKLTUtal84RFl6U3VyenZXQ2htQVFtNGVhQ2VWNXlsMzdGOVBTUFFfajhuS3E2cEZ0LWdIMG5rYXh6YUZicGdJQ2xIRHRaa2NyWlhuZi1xTGh5c2pPTVMyaGJZUTdab280eFhwYmQ2?oc=5",
+   "fuente": "Radio Polar",
+   "idioma": "es",
+   "fecha": "2027-01-01T20:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "México tendrá nuevos cambios para sus trabajadores a partir de este 1 de enero de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1h5ZEF0ek5RdXBGU2IwRmdjVUxUbjhNclF4MjhsLUNHcDBzU05LWGVzb3VHOTk5a2xJOXJaNVVGYUxENWZ4WnZOUzh5VDBXbUlfcVpYR2pycFNqYkZtREZGUTc3OVBjVVltdWg1ZHYxSTV3Y1FSRkI3dmZYcWpfSldsMXYtVVBiZXBnYjg4YzNud2p6c0NObktnWkItYldyT1ZpWFJLc2Q5MW00TlIwd28zdTFKU1dyWk5sWjFGdFN4cnRDS2VhQdIB4wFBVV95cUxNdW02b3lsUnd5UHg0S2w2Q2dZZVQxVGZYaWtUUnA5dExHTDJZdGxsVFdRTUZFN08zRGFteEQ2UThUeGxURl9QMzZLVjFud2J0M011RmtnbEhOcTJ6SF92MjhEc2tzaGtSRm1pSkE5QlQwb21obnVpOW50SzlnQmRRVzFqOVJINnpfSlF0N3BLX3dJR0tSTEFPOURVR1hVTmZvMmpSNFVCQ2dYYTBlZWhvN3Y3YmZyX2UyS3doQ2x0RjJNOHVCMXlRN1Z0aUFwbHJqMUZLTV9meC1jNmhvY2NOWVdFVQ?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-01T19:48+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Los 11 animes más esperados de 2027",
+   "enlace": "https://www.vidaextra.com/series/11-animes-esperados-2027",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2027-01-01T19:30+00:00",
+   "foto": "https://i.blogs.es/caef88/anime-2027/1024_2000.jpeg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "De Francia a Argentina: las elecciones que podrían cambiar el mapa político mundial en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblRfOEJDSWRjYkhNeFVuelItUl9nVTdDREdVRGJSbzJwLUY5WFdkVWxUX0FVbDVOSUN5MWJzWEU4bDZZd01uV0VUVVJ1NVRjcVRRRkx6d05zR2ducjFXeVFjSWhuQUtIdHMzOUhJaERLejZweGQ4YlB2ampBRXdqZXJxTnNPd2JPNzBKa9IBkgFBVV95cUxPcmpPRDRlWUV1amNzZUpncUtpdW5YaFpWNnFkQ29tUk4wYkRJVkNsMEZlbGF3VG9uYkgyY2hVNmFJOHBwNzlCeWpMVHZUNDJ1dTFaVW55ejMwdGdIRHZpcGVteE56MW00MS1PNS1OdndsS3ZhX0luZHN4SXRNdWNOQUJUX09GT09GNHBwQ2JxNmlaQQ?oc=5",
+   "fuente": "Imagen Radio",
+   "idioma": "es",
+   "fecha": "2027-01-01T19:16+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "Nayib Bukele inscribió su candidatura a la reelección presidencial en El Salvador",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMXB1bl9kcFpEZ1J2dG9sZEFRY2luam5VSmJIRkNNU2c1R0VpNWxNYzB1VlphS0VrSFJjRHdwelRpY2gtRDh5UzdINVhrbGJUbnZvckJhdDlpemhhVFRka0w4c2t0WXlCM0doYXdkdmJ2YU1wcExfTk5KLVc1Nk9qV2dOSF92akRqSUJOLVM1dVdJSW9OQk9yOEh0bTJZREg5SVNMRFJBVzdYWEtUcHFZT3M4SmJBcXJMWllJYnZR?oc=5",
+   "fuente": "tvperu.gob.pe",
+   "idioma": "es",
+   "fecha": "2027-01-01T19:10+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "'Sekiro', 'One Piece', el yuri verde, un último adiós al Harry Potter cachas y más. Los estrenos de anime más esperados de este invierno de 2027",
+   "enlace": "https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2027-01-01T19:00+00:00",
+   "foto": "https://i.blogs.es/35a00a/animes-invierno-2027/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Senado analiza reforma contra ciberacoso escolar",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWm84YWM4QnZsMExMU3JtaFlobWZNb1NOaGRiNUp6LTUxYk8zMEhUQkFpZ0Q3Z0dINVJDa0VKSEIyZTlDR0VnOGlvOUlkb05CRVlFRWd1RjQ5R2EyQjFnQndRaXpKcHVYYnV6VXNfWTdNUnl2UVhiOVF3bFo1VjQxOExNOWRVMXNzMmd3Tmt5S19LN05DcmRULVFyZUJUR0k4a3pOYVE2WGpkWnUyaFJXRHJVRTg1QkFfbXNDdC13QzJTMGt2Q3dWei1oeHBxRnVWY1HSAeYBQVVfeXFMTXJEWHl2R1NKVnktaDNTNVNxS3ViN3l3MmE1cUhZQjcySGRNX290SVg0WTFtVkRsU1RGbU42YkFrWXNSVTR0UHNSN1NvaVRNTlBQclMtQmowb25FTjVibFpodk8yc0Y5THVyNTZtWllxOW53M3pZemF1X0dPZE9tSXdGZWJXRnh3ajZMX3JyZWdzU2ZxUmFtWWpvSVdRVUNKY01HLWxyandKYkxkRFBJVWtpN1VGQlp6UEZnQlNkdlNWLWtOa2FqMENtNHRhX2lsWXVvRnhvaVBMN0x5eVRLN2MtMzU1MkE?oc=5",
+   "fuente": "El Universal",
+   "idioma": "es",
+   "fecha": "2027-01-01T17:51+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDg5akZ5YnB1VWNxbGFvQmFHeGhuc3ViWGI3cW94ekRiR2tHcDFVNGJid0llVGdKTlJnR2JfZmNkS1NhWTlmejEwZFhDVFdLdnZLbmdEdUlPZnF6SXNjR051emM5dnlWdVVsb3lUYXV6dU1nNVJWaFl6YWluSnM4ME9ka19PVFlKZzlRS05aTVFYckdfQ0NDU3dHVklCNEp2SG5ha2MtaUF5VV9IODJTa3otOHM0bmYzR1lpeU9IWXhSTUxZMmg5LTRFM043NHM?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2027-01-01T17:11+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Es uno de los mejores RPG de Star Wars y tuvo un éxito enorme, pero su diseñador aún recuerda uno de los momentos más \"deprimentes\" de KOTOR 2",
+   "enlace": "https://www.3djuegos.com/juegos/star-wars-knights-of-the-old-republic-ii-the-sith-lords/noticias/uno-mejores-rpg-star-wars-tuvo-exito-enorme-su-disenador-recuerda-uno-momentos-deprimentes-kotor-2",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2027-01-01T17:00+00:00",
+   "foto": "https://i.blogs.es/dea8df/star-wars_-knights-of-the-old-republic-2/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cine",
+   "titulo": "15 años antes de 'Vengadores: Doomsday', Marvel se doblegó ante China con un montaje extendido de 'Iron Man 3' para promocionar una marca de leche",
+   "enlace": "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2027-01-01T17:00+00:00",
+   "foto": "https://i.blogs.es/5d874a/647189/1024_2000.jpeg"
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Senado aprueba únicamente uno de los 471 puntos de acuerdo presentados en 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORjNJQkx3c0x2dnVnMDdULWtHMkl6T3R4QjVHVDZCemRYc0dZVGJuY1VTRjlINmhqRUJyRG9TMkhVZFVGeFMwcjhlTlZVTml5TGJhYTh0TG9NTF9DX3Y5MGdrUTlDUEI4UGdJMm9ZbHFETEdqdEZfbjh5cVFpX1RjTXA2NDNYM1BsX0N4Z0ljcnRBemowcDExR21sWEVtRE93VmtJZzlZMndGc2JmUnRHVm83OEdkcG0zOFoxQUhRYw?oc=5",
+   "fuente": "ContraRéplica",
+   "idioma": "es",
+   "fecha": "2027-01-01T16:43+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "mx",
+   "titulo": "Contradicción constitucional abre disputa por la presidencia de la Suprema Corte",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEU3QkZHMkdmaDhPbWprd3U5UE51WDFESXd5c3BYWTduQnRjbWxzNTNwakpESDNqdHcyMDB3UWcwZ2dSWllDZ1NjSTJTZVlESVVTUXUxOFUyOTl1OENGLUs0cWJHTDVISDhKLUttdTdKck41UmFYcEJsNTFqOHBpTC1KYVNKbFVNTlVtRlZsclo0RXVMcnA0UERSaE84QkdOWWpuRG9INEx0NWI1V244dTZPRWs1ck5kaGxmWTZUaU05dw?oc=5",
+   "fuente": "ContraRéplica",
+   "idioma": "es",
+   "fecha": "2027-01-01T16:42+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
+   "enlace": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2027-01-01T16:30+00:00",
+   "foto": "https://i.blogs.es/ad1633/thumb-1920-519082/1024_2000.jpeg"
+  },
+  {
+   "seccion": "sv",
+   "titulo": "La otra cara de Bukele",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTZiTlFSQ1lPYndpWkJIVnpJaTRnNklZT1d6dWR5emJvaDd6b1Q0UDRGX05zTGtMQzBCdVhmVElNVDJoQ25lRVlOTXNKUlBHMlFDazFkVnp3QkJEVmNta2NLbEw2RDF0QzFyVEdGXzB2QUlJQjdodkY0NWlIWXVpV1h5Vng1X3Vqdm0yd0R1dlFkSEptVm84?oc=5",
+   "fuente": "Detona, Real News",
+   "idioma": "es",
+   "fecha": "2027-01-01T16:29+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "¿Quién es Miguel Arrázola, el pastor, embajador y hermano de 'La Nena' Arrázola?",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakJQYXYyS1JkQUdlS29JVnFnNmU4eVJ5aHh2cVpfdEVhLWU3dXJjcnJWWVZneXpyT2w3YzBZdTExSGxha2tSNC1YdDRfX3VtMjM1X3c4SGFTU0czLTkxd2tId1VPY1NfTk9lZjQyaGsyLXJHY3c2SXdZcm9TSWIxa2dkOWdHM2FnYXNOOHU1YVpSWFJvOW5IWXBUekIyUQ?oc=5",
+   "fuente": "Minuto60",
+   "idioma": "es",
+   "fecha": "2027-01-01T16:27+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Así se vio la llegada de 2027 desde el espacio; astronauta capta los fuegos artificiales",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSExLazZkM3pGNFQyR21McDhLcjZmNnF4RE56SmZ3azVTTVFEc1RWLVpaaElmWm1YYlI1cXhPUzZrdnBwS3lKc01VRW0wdXJ2cGJhU2FlR0ZCeFk4TUVfLWF6ZTJPdnJlcFJBZFo3LVE0U3B6WlpoQldkVW9tcHhELWlDMFZhdDN0TGpVVE1NcU1FeG1nZXFxazJsbUtXQVVXTnZ4UWpSMEpvYVVCQk0xQ0dibU5QeGp0ZWhsSktkTENfYUxfVlJaNzVOaw?oc=5",
+   "fuente": "UnoTV",
+   "idioma": "es",
+   "fecha": "2027-01-01T15:57+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Muere el neurocientífico portugués António Damásio, premio Príncipe de Asturias",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTNQRFNEOENTNmllYlBrQjVMaUdIb2RWVEk0Umw4RTFyR2ZXYno2eTZmV05yVUlmQWdJb0d6VUpWc29XUVNfZm1memRWTUp0ZUtBOTVpQTVJVjQ1T0k2d2JUb2VxZVZUdXJHSXFJUG1zQ2lQcHRJYi1IWTNzamFkVFJwSmVyd2tzSy03VUF3djBlVVJWZTJMS2lRUFJLNWNKVk5wWUhuVEI1Q2lrZGlnM3VnWXNUdy1FeXJiU2J1VVgzNTZndjF6RNIBzgFBVV95cUxQemJFYXFxMEV5YVRLREo0WTFCVGh4N0RUM1QtOUp5cG1uSUtVaFJvWDRxYy1PTzlsbVpmVWV1SFVIRHdWN25haGFhYnA0RFpTMjRWT21nV0poY1hkcnFCdVkybVhGSVVQNy1oSDJqSTVfMm9wOXZmRUQwS2NmXzhEenFDUHZkekw4N3JfeGt2NnVqWG1JTmloRUZfaVE0N2RWVm15akJyNS1IT2MzcTNUdy1qWG51bjhMNGotVDA5OWtIcjg5TEhCOTVreXpaZw?oc=5",
+   "fuente": "La Vanguardia",
+   "idioma": "es",
+   "fecha": "2027-01-01T15:08+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cine",
+   "titulo": "Un año después se estrena en Netflix la versión definitiva de una de sus mejores películas de terror y ciencia ficción",
+   "enlace": "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
+   "fuente": "Espinof",
+   "idioma": "es",
+   "fecha": "2027-01-01T15:00+00:00",
+   "foto": "https://i.blogs.es/e60e24/frankenstein-2025-guillermo-del-toro/1024_2000.jpeg"
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Un informe revela que Jeffrey Epstein cometió actos contra mujeres y niñas traficadas al Zorro Ranch",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkw5RklwTHk1SDlpSmVWUXI2aS1CeTlHSnZlRVBWcUg1bjVnSng4V0gxSkl6WEw4YlhfWXVybmRRcllNSmpUcGs2QXBlM3NxUEJhU3hUV0pERnNlaF9MUmZZaEYzNXpVM01peHZ6V0FENkdzWUtWcVdHUjJYNS1TaHVva09FZkJlbmZFa0JmRVE0UnJ6aUE?oc=5",
+   "fuente": "Yahoo",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:47+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "De Vertières a Carrefour: Bukele en el laboratorio haitiano",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2VZZUxrMUY5TDBHOTRxbXUzWnE1clhlTG0xT1duX0hBU1NHZGl2ajJxTnJzaS12b05udXJsOU5KMWRweDh3elRBczR5aEpSMGRGMHY4WmU4ZHB1Y3YtNEpvOXAteHFwQW9uWlJXNkwtc1dRUWdCbndZRzZ6TW95Tzk2YklxWTFCbUg2U0NCN1M5OHB2ZWdIMw?oc=5",
+   "fuente": "teleSUR",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:37+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Richard Harris aceptó el papel de Dumbledore en las películas de Harry Potter tras de recibir \"amenazas\" de su propia nieta: \"No te volveré a hablar nunca\"",
+   "enlace": "https://www.vidaextra.com/cine/richard-harris-acepto-papel-dumbledore-peliculas-harry-potter-recibir-amenazas-su-propia-nieta-no-te-volvere-a-hablar-nunca",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:34+00:00",
+   "foto": "https://i.blogs.es/308b53/harry-potter/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9objJCY08xLUF3blBwOVVlTTZBV1VUekFodkRhb0UxN0dldDJYak04QURNM2c3NG05bUVoRWh1MGNzQW5BaDQySTE0WXBPZU1weFVldmZxTjQ4bkJo0gFiQVVfeXFMUHpDS2JuVnRpV3k3MTJUbW5QY0ZVV0Ywa3NfRkpLSWV4WUNPWFpUS1lrZUFlZXI4QzZ0UmxSMDB6RXpLZG5VTWdMa2pHX05xNmlXSlE1clgtN3NCRktLUjZ1Ync?oc=5",
+   "fuente": "BBC",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:32+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Por primera vez un robot filmó en el Golfo de California chimeneas submarinas a 3 800 metros que escupen agua a casi 300 grados",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSFoxbk5nQXFjWnBYZFI0WllwMkRjdTZZSDFZbWdKQ0k1S1hlTW4yNzBaUWtURlg3MGdaUXpfaDlVWTAzT1FZX1RiSEh4SUNfYnNLdjVCU0lKSE9LX0JoZnpmVExlZXp2d3hfWTNoY0drQjlrb29PU2FWeHF3cnA4ekRLdUJCUWgxaURkbzZFWW9LVV9YWWZtXzE4Ui1tLW9NbDlQd1ZxRnNLNG94RDhMNU5DOE5oX2tMMW9MUXhxcEZpeEN4MS1BaFRjb1g3cGVIN0w4eW83ZVdZV01mU3NxdGRRcFQ?oc=5",
+   "fuente": "Expo TNT",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
+   "enlace": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+   "fuente": "3DJuegos",
+   "idioma": "es",
+   "fecha": "2027-01-01T14:00+00:00",
+   "foto": "https://i.blogs.es/58c480/system-shock/1024_2000.jpeg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "¡Atención, productores! Caades advierte que el frío intenso seguirá en enero y febrero en Sinaloa",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNmlJTVF4TExiVW9raTBwZV95WWFLSE9QaUIwZVRVNzBmVnd6N0dJQlNGS2poR3pNUGhmNU8yTkhDRTdTdk5SUmpvc3E1NkJOM3I2UVF2U19sdHRvTHlkWk9hWENSSVREZ08xTDI5N182dFdsUHZ6TFBNc2NNajk4SW41NzMyQVJ1NksyVFQzS0UzMnFtVlBQN2NacnRiSHNSRGZNQnZQTUQzMmxTUmZDMnpid09pZEoxdmRWNDNXaDlwWFRrNVV2QS1ZeFB1dXNOOXlkeDJFeVVybnE5SEVBY01ULU9EZDNR?oc=5",
+   "fuente": "Línea Directa Portal",
+   "idioma": "es",
+   "fecha": "2027-01-01T13:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Así funcionan las cabañuelas, tradición para predecir el clima del año",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWktbllnZm8wRlp3dDNpWVJGb24wOVhUNG5GVVNEcmp3WFg0RVRfNGdJOS1yeV95TERha1JSZlduMXBHQWg0bC1xV1h2RkQ1LVp2elpEYkdrODF3NWp1T2ZwaWh6Wms1cHZjVnRlNllzSmx3NGFKUlBkeVZ0bzJqdm83TTZVbkVOTmJHUVkwNVdvQXd0ZHhzN01YVGRXR0ZBeFhnVEhucm5DYlk?oc=5",
+   "fuente": "Quadratín Michoacán",
+   "idioma": "es",
+   "fecha": "2027-01-01T13:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Sepulta a 65 alud en Himalaya",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzdGZFc3ZTNkX3BCRGViUUpJUlhneGp0V3VqTkVnOEh1cmVYa0p5c0hHTFoxSVdnS3FwRWRWWVNkalI0REt5Y1BfMzJ1ZzNsQmdVQmkxLWxVN0VhVktBeVNyQlB1WnFfM2xza19fVVF3NEdUVkQtRDRDazJheEp3MFhhUXJMU0NsTEtZSmV2RdIBlAFBVV95cUxQdXJlbEJaRVFvTF9NUmJzWlNGUlRXR2pyTnlnZ0JNLUJqVHBSQUtQX2VPdFBaRUw5OXdXOVRMMy0ta2VJbVBHQUZHdGRWUlpYb1hEai1taWExQ1hJVnh5SENFbWVHMHFnc0d4LTRjbk54b2ZERmh4U0NvbWFhbndWS2t6eGRxMmh2RnIyVzVhNkd1Ty1N?oc=5",
+   "fuente": "El Diario",
+   "idioma": "es",
+   "fecha": "2027-01-01T12:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "El Salvador suma más de 93 mil detenidos bajo el régimen de excepción de Bukele; 3 mil fueron arrestados en 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeUJsZ3pqa0VDbU0wa1FwaG9yUVJlbjBLbDVRNXc4Nmo4OUhJQnl3cEE1NHE3WWdEajNzUnNCcTZHMEV4M1lSaExfQzJfczlmRll4b2txVllQc2dvVzFhVkFzS1l5UWVqNXhxRXFhdUtBZGxGRFE4WEU5eVg3MmJHSmZUOTY2bS1kX1pwSzg1Nkx2Z2R1MFdWSGFXLUxuclVBTVY1dGlhbTdZSU84UzdFd3E4U2NIU0RTVDgySlc5QVdaNmd0RnlPaGpZNzE3MFlzanZfbFVucEt4RkpmZ0hpTkdjRlQ5SHR0SlRGdkVn?oc=5",
+   "fuente": "LatinUS",
+   "idioma": "es",
+   "fecha": "2027-01-01T12:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "sv",
+   "titulo": "En fosas y con signos de violencia: los muertos...",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHRuSWFEYjBqRlZuczg3aDNBR1NzVk9PODBiNVRGV25xUGpoQUpDel9Zd3MyNzVOTmkwU2YwQk1oVWlZMU11STVxejVTVlBpMWNZSXZfMHR3eWpEMlZCQTVfeFg2blpILTg2MnlkeEllMng5bjMzbmZJSzNFQzdmbUZ6a3N2YS1aN2UyMmZCWUM5NDk1dE1pNNIBngFBVV95cUxNZmE1dk8wZWNrTjhrM013dWd6d2JKRktYUFVkS0ZQdXllOXMxa04xU3M0dDhVNHh2MlhwaHJzVFJtUDBCbGVNTnFrMV80Wm9qOWd4dmNMWFBQam1XcmJRSUVHMnBvR0tQajJKai15R284UXd2WkUxdjFBaWd3V3doOXV1bVNvZ0ZYc2gyaW5RN3dVbXhWSUcyU3g2UHJjQQ?oc=5",
+   "fuente": "Panamericana TV",
+   "idioma": "es",
+   "fecha": "2027-01-01T11:57+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "El ex príncipe Andrés despide 2026 sin escapar de la sombra Epstein: los testimonios que lo sitúan en el ra...",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMy1wMnBLTzFHNmhaNTAySU8tM3FJaEpJNVRuZTlHUU5abTNlYWY0anRkaWRoWEtUcGhrYjFFdnE0UVgtaFpndG1TTl9CZUxodU4tcGQtbnNnNjRlS3M1WTJzWjBSNHdUeXhWdHZLa181OUtqYnpLV1BYVEhXcVVEQXF6TU5PYjF6bndiMm5YYUM0MHF2SVNXbEFBYnFBUFEtcGlQSTZEOE5kdEFoWE80bGZsSGR5OHY1ZnZwRjNjMmYwUm5OSURzeTBxUWQ3VU9wY3otelk0aV9KY2_SAeABQVVfeXFMUEdMcHNLTkxIZ2dUUE94OHBiNGpXSXNtcG54Vk1fNk5zMW5NM1BVZlJhR21id1BUTk9tOVI0Q2RWTFNXU2VTRExTbnFKWUNHZUdZOTFrSkRJNkdKemFRN3Zfc0ROSmcwQ21HVy1tbk5obWVwcDFvU3FzcGVXT2dlSjlOTlNYUjNKTkJGeFVjdWtsTExJZ2dyRWtpd094RVJlb2lKaTNsampKVlQyS19QeWVGM1pEVkRjaXVKZENjSDV3dERvMkV1QlpqdjRxV0Vxb0REa3YwRW1oTlRVZzd1Tno?oc=5",
+   "fuente": "OkDiario",
+   "idioma": "es",
+   "fecha": "2027-01-01T11:53+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
+   "enlace": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
+   "fuente": "VidaExtra",
+   "idioma": "es",
+   "fecha": "2027-01-01T11:32+00:00",
+   "foto": "https://i.blogs.es/be65b6/metro/1024_2000.jpeg"
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Todo lo que sabemos de Project Helix, la nueva Xbox: fecha de lanzamiento, precio, especificaciones, juegos...",
+   "enlace": "https://vandal.elespanol.com/noticia/2027001003/todo-lo-que-sabemos-de-project-helix-la-nueva-xbox-fecha-de-lanzamiento-precio-especificaciones-juegos/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2027-01-01T11:30+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/29/2026122915533534_1.jpg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Dieta y salud mental: lo que sabe la ciencia",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3RDQVNIWURpMFJFcUE4MHhqR2c5MnFURjRHMDJjR0xqNF9HeDkzcWNKS1JrQVB0aFlSLWRCSnJFRzM3R25oQ3JYV2lRak1WMnVNQWlDaEEtOVc5eUlGbFFyeHdZWFl2MDlmbmxlV0lGSlp1bTVTMEluYkhPTGRTX2MzZU9fTnkzX0ozc2RieE5XTXEy?oc=5",
+   "fuente": "The New York Times",
+   "idioma": "es",
+   "fecha": "2027-01-01T10:01+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Está inspirado en Stardew Valley y acaban de rebajarlo en Steam a su precio mínimo histórico: menos de 7 euros",
+   "enlace": "https://vandal.elespanol.com/noticia/2027001002/esta-inspirado-en-stardew-valley-y-acaban-de-rebajarlo-en-steam-a-su-precio-minimo-historico-menos-de-7-euros/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2027-01-01T09:45+00:00",
+   "foto": "https://media.vandal.net/m/18/187361/sun-haven-2025121214496_1.jpg"
+  },
+  {
+   "seccion": "cie",
+   "titulo": "De los descartes de batata a un bioplástico que podría volver a la tierra",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTM4Q01LaGdhUExZQmFqNWtDd2U2VGxkeEdFMUMtNE54VHBnSGI3NmJBMU9WVTluN1cwUEdtaUNQUHhKc2RvRzljT2t1Yjk4LXpiUkVpcXRWWkZta1l1UDhiN1llVUhEUmo2LUxtdy1femZxMkRDbUZJTWRRNDlXeVBRMXc0QUJZMnFLQVRoSEllTnRpa250WVc3dVZmdTY1R1FSNHBGanNRbG1xZC01RFJWa3FTV1VJdmRRaFBnd0PSAdQBQVVfeXFMTTJ3MHd6LV83QmJJa2dZMk81SXRzRkZMY19aWnBBb2FvUVJNV01VQ3ZId3NOai16X0ZiRTVqVjlCX19MUmJqamR5QlpSNGNwWlFZNWZITWZOdHlnRkRuM3lLNEg1MEtCVXlkc19LMnlwcl9HQVBaMzBSemlhUmdCRHV3SldtbU43X2hIYUdVS3laZTUzQVR0THMyY1cxVVJuZzhiSkxoRDd6bExWVWZ5bk13TWh6SUE5a3diSmJWMk5lQXctOEowQ2ZDZEJVTV9iekV3WVU?oc=5",
+   "fuente": "EL PAÍS",
+   "idioma": "es",
+   "fecha": "2027-01-01T09:30+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "cie",
+   "titulo": "Cómo un fósil de 50 millones de años y el tamaño de un ratón podría reescribir el árbol genealógico de los mamíferos modernos",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeThXM1VIZjRITURjX054VTFBdkFlVDMxVXVXVmN1eUlXb3plY2NLdVNmOGpoRXhfVVk5TFllWGotUlNfb21zUkFCcDBWSHNXLTljaUNSWUVHdDJPdmVWeTh6Z09rT1hsZms1MVdGVzZocDljRTJSMmVXMVJIdTZ3bHdnbE51MVBhY1JSY2w2eXAxNEZESk9tUVY0YUt4NVUzc1ZreFlGVVlGTzBjbUR5cDNyVmw1azVsU0gtM2RwRW13UUR1RUluRFNLWm83eVNsMVF4UHZPb0pXbDdMZjNaR2JoYTlHYkpQRjNQUzloWmpDaG9rM1p4X3hpbndDUlg4djd4UVl30gGgAkFVX3lxTE82MWZYdmFtWXI3SXRQSWZzSThWMm9sS1kySWM0VWJuMTFJRzlpNDRUandmOXBZLVFDWlhubEk4c0IzTWpEcTJGMXZuMHhxVzdYcHVobVV4anAyVlcxUUtPSFhselhUVm9fZ1lRM0s5MXc4VGxFNnJjQzhuQ2d4emVmOXRmNWxzWXpWLTFiWDBYQUpac0JmLU9ZYU1RMDBqZzZhc2lva3ptZ3RzRnZlUXlhSzdEQldjbW92VnZsSTVSOVZHZ0JZYnVyUEZHYnh0WHlwN29CZVBoaHJHem11OUNCV3ZDZ3c5ZGo2Z1VJYi1KSlg3X1lGc1BCTTEyQ0k2bTQ5d1UxbmZHcFJxSHJxV09yZWNwTjVUZW12SDktX1kyUQ?oc=5",
+   "fuente": "Infobae",
+   "idioma": "es",
+   "fecha": "2027-01-01T09:00+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Todo lo que sabemos de PS6: fecha de lanzamiento, precio, rendimiento y juegos de la nueva consola de Sony",
+   "enlace": "https://vandal.elespanol.com/noticia/2027001001/todo-lo-que-sabemos-de-ps6-fecha-de-lanzamiento-precio-rendimiento-y-juegos-de-la-nueva-consola-de-sony/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2027-01-01T08:30+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/28/2026122810521158_1.jpg"
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Informe sobre el rancho de Epstein documenta abusos y fallas en la investigación",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlBtMHBqajFfR1htMk1UYzkwUUdwQnczSElRSjNUUHV1MU1zc0hycno0QUZNLW1OemJQWktKcU1QOFhRc2o5OHNrVDkwUWNTQS1HOEl4ZVE0U1F6X2UzZjItWFM4MzNialFxYy1HMDBwZUpDSGpYTHlLZmpRWjdlR2RCT0V4V0k?oc=5",
+   "fuente": "Directorio Cubano",
+   "idioma": "es",
+   "fecha": "2027-01-01T05:33+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "MILENIO. . 🗣️ \"Con la pata de los gringos desde hace años en el cuello ¿y es un peligro Cuba? Espero que los demócratas, desde el primero de enero le apliquen algo al señor Trompas porque hace quedar en ridículo hasta al propio Tio Sam\" 📺 La opinión de Jairo Calixto en #MILENIOAlMomento",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2YtdW9YTDdaRlpZak1GNnlEV0pCNTBvNmdWbWo4SUZtUlVkNDNlZjFzM3RhU1RqZ2NiWWVDRmtKMVQ4blJzektHNVVBMnF1MFFuM0pYbFZiREZ3NG9paXNzSXN4WmpfNWZmQzNYenRKVDdEckFvNUFsRG90UUtIaHhQOFMxLThsekcycUhDZ0NQcnU1bmJIalY4RWlkNGNUMTY0ZnhyZktlQ2R3YVg1XzR2dmhqRU5ZWG16MWVQRUU1ZlVPb1prRE1UOVlmRmZJMFZpM1lrVE9tMUgteEoxc0VnUQ?oc=5",
+   "fuente": "Facebook",
+   "idioma": "es",
+   "fecha": "2027-01-01T00:40+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Cierre del 2026 de la pandilla de Jeffrey Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8za1RVZWNSbGU3U184ckJGVGNKc2dPRXlDcjlQVXZYNVNaTUctVnZ2MzhUTTkyRXFjZTB6VWpwUXhCZ3VSaVhUYUloek95Vmhhd2drcmZneVhoZkU1SzhvY0hB0gFnQVVfeXFMUGJLdF92QU54R3RsTUpTaC00Y2lVWjcyaHFuV0pUaU1abFQ2U214eVJxX3d6RVNFdWI2dWlmQ1otUC1mZDRUeFZ4TmtxUEdJTkRFTDcyT2FNN1FMd1hvWXRSSDZDdTBuMA?oc=5",
+   "fuente": "Aporrea",
+   "idioma": "es",
+   "fecha": "2027-01-01T00:12+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Trump lanza ataque contra Cuba mientras busca desviar la atención de los archivos Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDZmdVJ2OWZYV3QtTm5FdHg4d05kZC1PM3kwTHh4V3QzeElBaFhLOEZESGF3dmNVOVVveE51X3ZqS3d5QUNXV0dRZjcyVzJWUUhQcG5Ra2NGa1lxZ1Jtck9nQUp6bHBNQUlvbWRITEpnYk9xdy1NdzBrbk4wY3NyY2tCQ1ZFR1JjWXZLT1psVmFmcWpqaWdGMkhfWWFpMk1WT0wwS2czV3Bhc29hRGg0ZUg5WEpIOE9XZUNYQTh4NFlJcHJSSWQw?oc=5",
+   "fuente": "Prensa Comunitaria",
+   "idioma": "es",
+   "fecha": "2026-12-31T23:47+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "¡Epstein vive!",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3ZGMwd2RQYWJDeFgzTGZ2LWJfZHVvNk1OVklwSmVBRUdXZzBKY3NYcWhlU1VQOWl5SWV5clZOVUVPa3pDdVhIXzgxTURfNWZIYlJmRUFHSmNpSG05YXZlZDI3NGhlN3VCdHNudjB3ZENFdEZacXc3Yzl30gF_QVVfeXFMUEJuYnp3aFFfRUVnOVNsdkJfckxzc3VYcDFWQTdtSnp4U0xlQjF3UEdOVm5iQzJkRnlVVHZOeUEyang0WGw2TFl1UENtel9oeVVtNFlZZ2FwZ2YyVVY4aExlWVpvTkdFa0tPT1ZTclRLVWZaRVU3UHF4Nm9sbWJtaw?oc=5",
+   "fuente": "MUNDIARIO",
+   "idioma": "es",
+   "fecha": "2026-12-31T22:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Informe revela abusos sexuales en rancho de Jeffrey Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkpqV3pwY1k3MXNNUGQ5V0RQZWNQcWV0aWtvQ1dObFdfSzhqTkc5bWxhbzl0clhVSUVvblJ0R1lJUklkRnFkcVoxWC0wenJTMkVRbm8yM2w0ZjdFdmhYVWxwRE5lU2o2bl9URjc4cGdGY3c5RUpkZVRNMXBETi14b0x4YkpYMWNRZWItc29WS0R6QQ?oc=5",
+   "fuente": "Segundo a Segundo",
+   "idioma": "es",
+   "fecha": "2026-12-31T22:15+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Zorro Ranch: qué encontró el informe sobre la propiedad de Epstein",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUdGYTRLcC1rczFOdUtfWEMtSThoNmRiVTV2Qm5rU2VpUS01d1E5OFJsb0JqUld3R05GT1BDVkROTUZOQTljcE1Qel90WG9Fei16SlJ2NmI3cm14ZExfZ1RxNmdJS29rb2hlNC1NZ1J2LUZPeTVwdXItT210TzhyRjdFWnZ3OUJDUUYzejJTU3oxUDI2MXpsaUpSckRwR1I40gGgAUFVX3lxTE5Jb1FhZzFDSGd1djY1NnVRaFJObGE3TlpmNDYwZ09fSnA4cFlXOFRiMkRPRzJBS3JwUVpReVZQU0NEQ3JQcFhnNzlZZE5xNnYyTDl2eGV2U1FyZWN0d1Y4VHB3RXl3S2VvaWRLZHllYzBLY2JSNUliVkllc3JYMFpKRDN2em4xTHpmWEtsMFNqb0c5S25xSWRNU0lZcXN5a2o?oc=5",
+   "fuente": "MILENIO",
+   "idioma": "es",
+   "fecha": "2026-12-31T20:58+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Senador demócrata sugiere que Trump podría estar utilizando el ataque a Cuba para desviar la atención del...",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOTFMem9IT3dZQXVObGZ3VXliZkpjLUx6eDFEVHZMelZGQkczbldBUlhSVE5JejZ6N2hkQ2NMVjdyZFNTZnFBbmZGY2tZZGU5SG9NdjlEeEY2NjVGR1BWcUxwZUZFeVFOeTkyTDRUTllzcVRlZTctcndqQzRHcnVwUE9iRXJMLVNrRl9LOXdQS2gzRUlrNEJJZG40akV4dEZFLXhHTnZCN1FHeXNNSEtrMkhWWXlINkhQemfSAboBQVVfeXFMTzkxTHpvSE93WUF1Tmxmd1V5YmZKYy1MengxRFR2THpWRkJHM25XQVJYUlROSXo2ejdoZENjTFY3cmRTU2ZxQW5mRmNrWWRlOUhvTXY5RHhGNjY1RkdQVnFMcGVGRXlRTnk5Mkw0VE5Zc3FUZWU3LXJ3akM0R3J1cFBPYkVyTC1Ta0ZfSzl3UEtoM0VJazRCSWRuNGpFeHRGRS14R052QjdRR3lzTUhLazJIVll5SDZIUHpn?oc=5",
+   "fuente": "CiberCuba",
+   "idioma": "es",
+   "fecha": "2026-12-31T20:25+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Cuba, Epstein y vetos: lo que le espera a Trump con el nuevo Congreso desde el domingo",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWV95Qm4yZ2VrdWhsZ2tkM01aSWZNUGZiMm95U0xyU1hfZHU3QkI5SlVYOTBBQklsQ2lwR1lBWlA2VTdHajhLSFAwcFc1Si1KLVhPaGlQVzNjeWVqZnRpYW5GTk5qWXpxYTZyT1cydmFWZlRqSXVGdm05OFhVR1Z5Zk9yNnJ1aEtFUEZFTmJ2WEsxUE5sZ1FaSThkMEZlaE1Fa19jc1RVdWUwU2hqNXhCNjFLTkE5Z0QxbEdaSmRnZFBDVUJadldV0gHbAUFVX3lxTE1vVU4zQ3YtaVlzMkFUWFd0TW5OaUtqcnhuNmlOZEk3SDdyb3RhSU1sRmZhc1IwUW1UWFM4Ykt5NVNBclV2cFkzSUJaVGtMYWF3UEhqYkR3SHpEMFpWRUdmVnJsM1Z3ZU1vVlVIX19jLWhfZTJSdGhfV0syZkx5TVVOYXBRaUhfY29ZdUVPdnN1Ql8zOURfSVUydmptUXloU0lHV1BidFJ6TnBlQzdVVVhjWW4zUE41Y0ZUcGpqR1d5eGtfeTZPb3dlMEJoVXZON2Q1ZVI0ZVF1SGJ5bw?oc=5",
+   "fuente": "El Espectador",
+   "idioma": "es",
+   "fecha": "2026-12-31T20:10+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "eps",
+   "titulo": "Nuevo informe revela abusos sexuales contra mujeres y niñas en el rancho de Jeffrey Epstein; ¿qué famosos son mencionados?",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaHZzZVNXRjlVMGY5UllEeDFlT01MY3pWYk5SUmc4cUpCemtjbjM4bXZmajI1cGJ1dDNJOWVYbkpVOXJMUzZ0WUF3YzJRT1hGWUNDRlJiMXBKdGNRNmIxWXYtc3VzTS1wd2xWelBzUTJNLVJxaTVYNVN5T0xjR3JWSU13ZEhkZFVfaTlMUWV0XzM4T2ZFVWtOZjQtbkV3WkFaamdGT3hXRlkwMUZXN0toM0hudW9IeEtwWTg2Z2F2MkdwYUJrQ0JoTmVrR2V0cURSQmFfNERhQm9fRWUwZ1lRbUJlRV9ubktHQVEyYmNTSQ?oc=5",
+   "fuente": "UnoTV",
+   "idioma": "es",
+   "fecha": "2026-12-31T20:06+00:00",
+   "foto": null
+  },
+  {
+   "seccion": "vj",
+   "titulo": "Una marca real se cuela en GTA 6 sin consentimiento y sus responsables reaccionan: 'Tenemos preguntas'",
+   "enlace": "https://vandal.elespanol.com/noticia/2026365022/una-marca-real-se-cuela-en-gta-6-sin-consentimiento-y-sus-responsables-reaccionan-tenemos-preguntas/",
+   "fuente": "Vandal",
+   "idioma": "es",
+   "fecha": "2026-12-31T18:30+00:00",
+   "foto": "https://media.vandal.net/m/12-2026/31/202612311136536_1.jpg"
+  }
+ ],
+ "fallas": []
+}
